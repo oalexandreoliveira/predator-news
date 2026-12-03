@@ -1,8 +1,10 @@
-# Diretrizes editoriais
+# Diretrizes editoriais do Litigante
+
+Litigante é um projeto editorial independente. Sua assinatura é **Direito em perspectiva**. A marca deve falar com o público geral e com profissionais do Direito, priorizando Direito Bancário, consignados e RMC/RCC, sem restringir a cobertura a essa área.
 
 ## Objetivo
 
-O Predator News transforma acontecimentos jurídicos, regulatórios e bancários em material técnico aplicável à atuação em Direito Bancário, com foco na proteção de aposentados e pensionistas do INSS.
+O Litigante transforma acontecimentos jurídicos, regulatórios e bancários em material técnico aplicável à atuação em Direito Bancário, com foco na proteção de aposentados e pensionistas do INSS.
 
 A edição deve ajudar o profissional a compreender o que mudou, qual tese pode ser extraída, onde utilizá-la, quais provas são necessárias e quais riscos processuais precisam ser considerados.
 
