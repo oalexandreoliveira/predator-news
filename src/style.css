@@ -291,9 +291,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 /* Identidade Litigante: editorial, clássica e acessível */
 .brand-icon{width:40px;height:40px}
-.brand-ornament{position:relative;z-index:1;display:grid;place-items:center;width:142px;height:142px;margin:8px auto 24px;border:1px solid color-mix(in srgb,var(--signal) 44%,var(--line));border-radius:50%;color:var(--signal)}
-.brand-ornament::before{position:absolute;inset:7px;border:1px solid color-mix(in srgb,var(--signal) 24%,var(--line));border-radius:50%;content:""}
-.brand-ornament span{font:400 104px/.9 Georgia,"Times New Roman",serif;transform:translateY(-4px)}
+.brand-ornament{position:relative;z-index:1;display:grid;place-items:center;width:142px;height:142px;margin:8px auto 24px;color:var(--signal)}
+.brand-ornament .brand-icon{width:112px;height:112px}
 .hero aside{border:1px solid var(--line);border-radius:2px;background:linear-gradient(155deg,var(--surface),var(--bg-soft));box-shadow:0 18px 50px rgba(59,31,41,.08)}
 .hero aside h2{font-family:Georgia,"Times New Roman",serif}
 .hero h1,.section-heading h2,.edition-body-heading h2,.legal-hero h1,.about h2{font-family:Georgia,"Times New Roman",serif}
