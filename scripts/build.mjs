@@ -413,7 +413,7 @@ const legalData = await loadData(ROOT);
 await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, "assets"), { recursive: true });
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style.css"));
-await cp(join(ROOT, "src", "radar.html"), join(DIST, "assets", "radar.html"));
+
 await cp(join(ROOT, "src", "jurisprudencia-filter.mjs"), join(DIST, "assets", "jurisprudencia-filter.mjs"));
 await writeFile(join(DIST, ".nojekyll"), "");
 
