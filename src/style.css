@@ -1,41 +1,41 @@
 :root{
-  --ink:#060806;
-  --bg:#060806;
-  --bg-soft:#0a0e0b;
-  --surface:#0d120e;
-  --surface-raised:#101711;
-  --paper:#edf3ee;
-  --text:#edf3ee;
-  --muted:#929e95;
-  --muted-strong:#aab4ac;
-  --line:rgba(225,240,228,.14);
-  --signal:#9fe870;
-  --signal-ink:#081006;
-  --header-bg:rgba(6,8,6,.92);
-  --hero-glow:rgba(91,160,53,.14);
-  --question-bg:#0b1a10;
-  --question-text:#edf3ee;
-  --question-muted:#9fe870;
+  --ink:#33272b;
+  --bg:#f4efe6;
+  --bg-soft:#ebe2d5;
+  --surface:#fcfaf6;
+  --surface-raised:#fffdf9;
+  --paper:#33272b;
+  --text:#33272b;
+  --muted:#75676a;
+  --muted-strong:#57474b;
+  --line:rgba(60,37,45,.16);
+  --signal:#742a40;
+  --signal-ink:#fff9f3;
+  --header-bg:rgba(244,239,230,.94);
+  --hero-glow:rgba(116,42,64,.10);
+  --question-bg:#742a40;
+  --question-text:#fff9f3;
+  --question-muted:#f0d7bc;
 }
 
-html[data-theme="light"]{
-  --ink:#edf3ee;
-  --bg:#edf3ee;
-  --bg-soft:#e7eee8;
-  --surface:#f6faf7;
-  --surface-raised:#ffffff;
-  --paper:#071008;
-  --text:#071008;
-  --muted:#6e7b71;
-  --muted-strong:#526158;
-  --line:rgba(7,16,8,.16);
-  --signal:#1f7a22;
-  --signal-ink:#f7fff7;
-  --header-bg:rgba(237,243,238,.92);
-  --hero-glow:rgba(31,122,34,.10);
-  --question-bg:#0b1a10;
-  --question-text:#edf3ee;
-  --question-muted:#9fe870;
+html[data-theme="dark"]{
+  --ink:#f4efe6;
+  --bg:#21191c;
+  --bg-soft:#2b2024;
+  --surface:#302429;
+  --surface-raised:#392b31;
+  --paper:#f4efe6;
+  --text:#f4efe6;
+  --muted:#c1afb3;
+  --muted-strong:#e2d5d4;
+  --line:rgba(244,239,230,.16);
+  --signal:#dbaab2;
+  --signal-ink:#281920;
+  --header-bg:rgba(33,25,28,.94);
+  --hero-glow:rgba(219,170,178,.12);
+  --question-bg:#4f1d2e;
+  --question-text:#fff9f3;
+  --question-muted:#f0d7bc;
 }
 
 *{box-sizing:border-box}
@@ -45,20 +45,13 @@ a{color:inherit;text-decoration:none}
 
 .site-header{height:76px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,calc((100vw - 1280px)/2));border-bottom:1px solid var(--line);background:var(--header-bg);backdrop-filter:blur(16px)}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--signal);border-radius:14px;color:var(--signal);background:color-mix(in srgb,var(--surface) 60%,transparent)}
+.brand-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--signal);background:var(--surface)}
 .brand-icon{width:31px;height:31px;display:block}
-.logo-shell{fill:color-mix(in srgb,var(--text) 92%,var(--signal) 8%)}
-.logo-cut{fill:var(--bg)}
-.logo-radar,.logo-sweep,.logo-core{fill:none;stroke:var(--bg);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
-.logo-core{fill:var(--bg)}
-.logo-ping{fill:var(--signal);stroke:none}
-html[data-theme="light"] .logo-shell{fill:#102016}
-html[data-theme="light"] .logo-cut{fill:#edf3ee}
-html[data-theme="light"] .logo-radar,html[data-theme="light"] .logo-sweep,html[data-theme="light"] .logo-core{stroke:#edf3ee}
-html[data-theme="light"] .logo-core{fill:#edf3ee}
+.logo-letter{fill:var(--signal)}
+
 .brand>span:last-child{display:grid}
-.brand strong{font-size:12px;letter-spacing:.2em}
-.brand small{color:var(--muted);font-size:8px;letter-spacing:.45em}
+.brand strong{font:400 15px/1.05 Georgia,"Times New Roman",serif;letter-spacing:.08em}
+.brand small{margin-top:4px;color:var(--muted);font-size:8px;letter-spacing:.12em}
 .header-actions{display:flex;align-items:center;gap:22px}
 .site-nav{display:none}.site-header nav{display:flex;gap:24px}
 .site-header nav a{color:var(--muted-strong);font-size:12px}
@@ -92,7 +85,7 @@ html[data-theme="light"] .logo-core{fill:#edf3ee}
 .radar-target{position:absolute;left:70%;top:29%;width:14px;height:14px;display:block;border-radius:50%;background:var(--signal);box-shadow:0 0 12px var(--signal),0 0 32px color-mix(in srgb,var(--signal) 60%,transparent);animation:targetBlink 2.8s ease-in-out infinite}
 .radar-target i,.radar-target b,.radar-target em{position:absolute;inset:-24px;border:1px solid color-mix(in srgb,var(--signal) 48%,transparent);border-radius:50%;content:"";animation:radarPulse 2.8s ease-out infinite}.radar-target b{animation-delay:.65s}.radar-target em{animation-delay:1.3s}
 .radar-blip{position:absolute;width:4px;height:4px;border-radius:50%;background:color-mix(in srgb,var(--signal) 75%,transparent);box-shadow:0 0 10px color-mix(in srgb,var(--signal) 50%,transparent);opacity:.7;animation:blipFloat 4s ease-in-out infinite}.radar-blip-a{left:29%;top:35%;animation-delay:.2s}.radar-blip-b{left:80%;top:55%;animation-delay:1.3s}.radar-blip-c{left:43%;top:75%;animation-delay:2s}
-html[data-theme="light"] .radar{background:radial-gradient(circle,transparent 0 22%,rgba(31,122,34,.12) 23% 23.6%,transparent 24% 45%,rgba(31,122,34,.14) 46% 46.7%,transparent 47% 69%,rgba(31,122,34,.22) 70% 71%,transparent 72%),radial-gradient(circle at 50% 50%,rgba(31,122,34,.08),transparent 68%)}
+html[data-theme="light"] .radar{background:radial-gradient(circle,transparent 0 22%,color-mix(in srgb,var(--signal) 10%,transparent) 23% 23.6%,transparent 24% 45%,color-mix(in srgb,var(--signal) 14%,transparent) 46% 46.7%,transparent 47% 69%,color-mix(in srgb,var(--signal) 22%,transparent) 70% 71%,transparent 72%),radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--signal) 8%,transparent),transparent 68%)}
 @keyframes radarSweep{to{transform:rotate(360deg)}}
 @keyframes radarPulse{0%{transform:scale(.1);opacity:.9}72%{opacity:.18}100%{transform:scale(2.75);opacity:0}}
 @keyframes targetBlink{0%,100%{transform:scale(.86);filter:saturate(1)}50%{transform:scale(1.18);filter:saturate(1.6)}}
@@ -295,3 +288,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .hero aside>span{position:relative;z-index:2;color:var(--signal);font-size:9px;font-weight:900;letter-spacing:.12em;}
 .hero aside h2{position:relative;z-index:2;margin:18px 0 10px;font:400 34px/1.12 Georgia,serif;}
 .hero aside p{position:relative;z-index:2;color:var(--muted);line-height:1.6;}
+
+/* Identidade Litigante: editorial, clássica e acessível */
+.brand-icon{width:27px;height:27px}
+.brand-ornament{position:relative;z-index:1;display:grid;place-items:center;width:142px;height:142px;margin:8px auto 24px;border:1px solid color-mix(in srgb,var(--signal) 44%,var(--line));border-radius:50%;color:var(--signal)}
+.brand-ornament::before{position:absolute;inset:7px;border:1px solid color-mix(in srgb,var(--signal) 24%,var(--line));border-radius:50%;content:""}
+.brand-ornament span{font:400 104px/.9 Georgia,"Times New Roman",serif;transform:translateY(-4px)}
+.hero aside{border:1px solid var(--line);border-radius:2px;background:linear-gradient(155deg,var(--surface),var(--bg-soft));box-shadow:0 18px 50px rgba(59,31,41,.08)}
+.hero aside h2{font-family:Georgia,"Times New Roman",serif}
+.hero h1,.section-heading h2,.edition-body-heading h2,.legal-hero h1,.about h2{font-family:Georgia,"Times New Roman",serif}
+.brand strong,.brand small{color:var(--text)}
+.brand small{color:var(--muted)}
+@media(max-width:520px){.brand-ornament{width:118px;height:118px}.brand-ornament span{font-size:86px}}

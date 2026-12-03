@@ -1,6 +1,6 @@
-# Predator News
+# Litigante
 
-Newsletter jurídica publicada automaticamente no GitHub Pages a partir de arquivos Markdown.
+Projeto editorial de informação jurídica. As edições são publicadas automaticamente no GitHub Pages a partir de arquivos Markdown.
 
 ## Criar uma nova edição
 
@@ -37,3 +37,5 @@ Conteúdo da edição.
 ```
 
 Site: https://oalexandreoliveira.github.io/predator-news/
+
+O endereço do repositório e do GitHub Pages permanece `predator-news` para preservar os links já publicados. A marca pública passa a ser Litigante.
