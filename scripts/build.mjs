@@ -184,15 +184,6 @@ function renderNewsDigest(edition, href) {
   return `<section class="news-digest" aria-labelledby="news-digest-title"><div class="section-heading"><div><p class="signal">NOTÍCIAS SELECIONADAS</p><h2 id="news-digest-title">O que aconteceu</h2></div><p>Três acontecimentos conectados pelo fio condutor desta edição.</p></div><div class="news-digest-grid">${news.map((item) => `<article><span class="news-digest-number">${escapeHtml(item.number)}</span><p class="news-digest-category">${escapeHtml(edition.categoria)}</p><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.summary)}</p><div><span>${escapeHtml(item.source)}</span><a href="${escapeHtml(href)}#analise-completa" aria-label="Continuar leitura: ${escapeHtml(item.title)}">Continuar →</a></div></article>`).join("")}</div></section>`;
 }
 
-function insightCard(number, label, title, body) {
-  return `<article class="application-card">
-    <span class="application-number">${number}</span>
-    <p class="application-label">${escapeHtml(label)}</p>
-    <h3>${escapeHtml(title)}</h3>
-    <p>${escapeHtml(body)}</p>
-  </article>`;
-}
-
 function renderApplication(edition, { ctaHref = "", ctaText = "Ler edição completa →" } = {}) {
   const sections = extractSections(edition.body);
   const tese = pickSection(sections, ["Tese do dia"]);
@@ -208,16 +199,18 @@ function renderApplication(edition, { ctaHref = "", ctaText = "Ler edição comp
 
   return `<section class="application" aria-labelledby="application-title">
     <div class="application-head">
-      <div><p class="signal">APLICAÇÃO IMEDIATA</p><h2 id="application-title">Da notícia para a atuação</h2></div>
-      <p>Cada edição reduz o ruído e entrega o que muda na estratégia, na prova e na peça.</p>
+      <div><p class="signal">LEITURA APLICADA</p><h2 id="application-title">O que observar nesta edição</h2></div>
+      <p>Contexto, prova e risco processual em uma leitura organizada para consulta.</p>
     </div>
     <div class="application-grid">
-      ${insightCard("01", "Tese do dia", compact(tese, 78), compact(tese, 180))}
-      ${insightCard("02", "Prova que não pode faltar", compact(prova, 64), compact(prova, 180))}
-      ${insightCard("03", "Risco processual", compact(risco, 72), compact(risco, 180))}
+      ${tese ? `<article class="application-primary"><p class="application-label">Tese em análise</p><h3>${escapeHtml(compact(tese, 170))}</h3><p>${escapeHtml(compact(tese, 280))}</p></article>` : ""}
+      <div class="application-secondary">
+        ${prova ? `<article><p class="application-label">Prova a observar</p><p>${escapeHtml(compact(prova, 190))}</p></article>` : ""}
+        ${risco ? `<article><p class="application-label">Risco processual</p><p>${escapeHtml(compact(risco, 190))}</p></article>` : ""}
+      </div>
     </div>
-    ${renderEditorialStatement(frase, { copyButton: true })}
-    ${pergunta ? `<div class="application-question"><div><p class="application-label">Pergunta da edição</p><h3>${escapeHtml(compact(pergunta, 190))}</h3></div>${cta}</div>` : ""}
+    ${frase ? renderEditorialStatement(frase, { copyButton: true }) : ""}
+    ${pergunta ? `<div class="application-question"><div><p class="application-label">Para continuar a leitura</p><h3>${escapeHtml(compact(pergunta, 190))}</h3></div>${cta}</div>` : ""}
   </section>`;
 }
 
@@ -529,21 +522,40 @@ const cards = editions.map((edition) => `<article class="edition-card" data-cate
   <a class="edition-link" href="${BASE}/edicoes/${edition.slug}/" aria-label="Ler ${escapeHtml(edition.titulo)}">→</a></article>`).join("\n");
 
 const home = shell({
-  title: "Litigante — Direito Bancário no Radar",
-  description: "Informação jurídica clara sobre direitos, decisões e mudanças que afetam a vida real, com atenção a Direito Bancário e RMC/RCC.",
-  content: `<main><section class="hero" id="edicao-atual"><div><p class="signal">EDIÇÃO ${escapeHtml(latest.numero)} · ${dateLabel(latest.data)}</p>
-    <h1>Direito em perspectiva para a <em>vida real.</em></h1>
-    <p class="hero-lead">Entenda decisões, mudanças e direitos em linguagem clara. Atenção especial às relações bancárias, aos consignados e a RMC/RCC — com espaço para outros temas jurídicos que importam.</p>
-    <a class="button" href="${latestUrl}">Ler a edição atual →</a></div>
-    <aside><span>DESTAQUE · ${escapeHtml(latest.categoria)}</span>${radarVisual}<h2>${escapeHtml(latest.titulo)}</h2><p>${escapeHtml(latest.resumo)}</p></aside></section>
-    ${renderApplication(latest, { ctaHref: latestUrl, ctaText: "Ler edição completa →" })}
-    <section class="home-intelligence" aria-labelledby="home-intelligence-title"><div><p class="signal">INTELIGÊNCIA LITIGANTE</p><h2 id="home-intelligence-title">O acervo jurídico em perspectiva</h2><p>Explore decisões estruturadas e os argumentos jurídicos relacionados, sem sair do fluxo editorial.</p></div><dl><div><dt>Decisões catalogadas</dt><dd>${homeMetrics.decisions}</dd></div><div><dt>Tese em acompanhamento</dt><dd>${homeMetrics.theses}</dd></div><div><dt>Fundamentos</dt><dd>${homeMetrics.foundations}</dd></div></dl><a href="${BASE}/jurisprudencia/">Explorar jurisprudência →</a></section>
-    <section class="archive" id="edicoes"><div class="archive-head"><div><p class="signal">HISTÓRICO</p><h2>Arquivo de edições</h2></div>
-    <input id="search" type="search" placeholder="Buscar tema ou edição" aria-label="Buscar no arquivo"></div>
-    <div class="filters"><button class="active" data-filter="Todas">Todas</button>${categories.map((category) => `<button data-filter="${escapeHtml(category)}">${escapeHtml(category)}</button>`).join("")}</div>
-    <div id="edition-list">${cards}</div><p id="empty" hidden>Nenhuma edição encontrada.</p></section>
-    <section class="about" id="sobre"><p class="signal">MANIFESTO EDITORIAL</p><h2>O Direito muda.<br>Entenda o que isso significa.</h2><p>Litigante traduz decisões, notícias e mudanças jurídicas em informação clara, contextualizada e útil para a vida real.</p></section></main>`,
-  script: `<script>let filter='Todas';const normalizeSearch=value=>String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();const q=document.querySelector('#search'),buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.edition-card')],empty=document.querySelector('#empty');function apply(){const term=normalizeSearch(q.value);cards.forEach(c=>{const show=(filter==='Todas'||c.dataset.category===filter)&&(!term||c.dataset.search.includes(term));c.hidden=!show});empty.hidden=cards.some(c=>!c.hidden)}q?.addEventListener('input',apply);buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));apply()}));</script>`,
+  title: "Litigante — Direito em perspectiva",
+  description: "Edições jurídicas em linguagem clara, com atenção a Direito Bancário, consignados e RMC/RCC.",
+  content: `<main class="front-page">
+    <section class="front-cover" id="edicao-atual" aria-labelledby="front-title">
+      <div class="front-cover-main">
+        <div class="front-edition-line"><span>EDIÇÃO ${escapeHtml(latest.numero)}</span><time datetime="${escapeHtml(latest.data)}">${dateLabel(latest.data)}</time><span>${escapeHtml(latest.categoria)}</span></div>
+        <p class="signal">DIREITO EM PERSPECTIVA</p>
+        <h1 id="front-title">${escapeHtml(latest.titulo)}</h1>
+        <p class="front-summary">${escapeHtml(latest.resumo)}</p>
+        <div class="front-byline"><span>Leitura editorial</span><span>${escapeHtml(latest.tempo_leitura || "5 min")} de leitura</span></div>
+        <a class="front-read-link" href="${latestUrl}">Ler a edição completa <span aria-hidden="true">↗</span></a>
+      </div>
+      <aside class="front-cover-rail" aria-label="Nesta edição">
+        <p class="signal">NESTA EDIÇÃO</p>
+        ${extractNews(latest.body).map((item, index) => `<a class="front-brief" href="${latestUrl}#analise-completa"><span>${String(index + 1).padStart(2, "0")}</span><span><small>${escapeHtml(item.source)}</small><strong>${escapeHtml(item.title)}</strong></span></a>`).join("")}
+        <p class="front-coverage">Cobertura contínua de Direito Bancário, consignados e RMC/RCC, com espaço para outros temas jurídicos.</p>
+      </aside>
+    </section>
+    ${renderApplication(latest, { ctaHref: latestUrl, ctaText: "Abrir edição →" })}
+    <section class="research-band" aria-labelledby="research-title">
+      <div><p class="signal">PESQUISA JURÍDICA</p><h2 id="research-title">Decisões organizadas para consulta.</h2><p>Uma amostra catalogada, com teses e fundamentos relacionados. Os dados não indicam, por si só, entendimento consolidado.</p></div>
+      <div class="research-counts"><a href="${BASE}/jurisprudencia/"><strong>${homeMetrics.decisions}</strong><span>decisões</span></a><a href="${BASE}/teses/"><strong>${homeMetrics.theses}</strong><span>teses</span></a><a href="${BASE}/fundamentos/"><strong>${homeMetrics.foundations}</strong><span>fundamentos</span></a></div>
+      <a class="text-link" href="${BASE}/jurisprudencia/">Pesquisar jurisprudência <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="archive" id="edicoes" aria-labelledby="archive-title">
+      <div class="archive-head"><div><p class="signal">ARQUIVO EDITORIAL</p><h2 id="archive-title">Todas as edições</h2><p>Pesquise por assunto ou filtre por categoria.</p></div>
+        <label class="archive-search"><span>Buscar no arquivo</span><input id="search" type="search" placeholder="Tema, título ou número" aria-label="Buscar por tema, título ou número"></label>
+      </div>
+      <div class="archive-tools"><label class="archive-category"><span>Categoria</span><select id="category-filter"><option value="Todas">Todas as categorias</option>${categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select></label><p><strong>${editions.length}</strong> edições</p></div>
+      <div id="edition-list">${cards}</div><p id="empty" hidden>Nenhuma edição encontrada.</p>
+    </section>
+    <section class="about" id="sobre"><p class="signal">SOBRE O LITIGANTE</p><h2>Informação jurídica clara, com contexto e limites.</h2><p>Litigante acompanha decisões, notícias e mudanças jurídicas e explica por que elas importam. Cada página diferencia a informação noticiada, a análise editorial e as fontes oficiais.</p><a class="text-link" href="${BASE}/jurisprudencia/">Conheça o acervo jurídico <span aria-hidden="true">↗</span></a></section>
+  </main>`,
+  script: `<script>const normalizeSearch=value=>String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();const q=document.querySelector('#search'),category=document.querySelector('#category-filter'),cards=[...document.querySelectorAll('.edition-card')],empty=document.querySelector('#empty');function apply(){const term=normalizeSearch(q.value),filter=category.value;cards.forEach(c=>{const show=(filter==='Todas'||c.dataset.category===filter)&&(!term||c.dataset.search.includes(term));c.hidden=!show});empty.hidden=cards.some(c=>!c.hidden)}q?.addEventListener('input',apply);category?.addEventListener('change',apply);</script>`,
 });
 await writeFile(join(DIST, "index.html"), home);
 console.log(`Litigante: ${editions.length} edição(ões) gerada(s).`);
