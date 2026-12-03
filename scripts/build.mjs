@@ -239,7 +239,7 @@ const menu = globalMenuLinks(BASE).map(([label, href]) => `<a href="${escapeHtml
 const shell = ({ title, description, content, script = "" }) => `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">
-${themeInit}<link rel="stylesheet" href="${BASE}/assets/style.css"></head><body>
+${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon.svg?v=roman-l-20261203"><link rel="stylesheet" href="${BASE}/assets/style.css?v=roman-l-20261203"></head><body>
 <header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>LITIGANTE</strong><small>DIREITO EM PERSPECTIVA</small></span></a>
 <div class="header-actions"><nav class="desktop-nav">${menu}</nav><details class="site-nav"><summary>Navegar</summary><nav>${menu}</nav></details><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema" aria-pressed="false"><span data-theme-label>Escuro</span></button></div></header>
 ${content}<footer><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
