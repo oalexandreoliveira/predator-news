@@ -50,9 +50,9 @@ Use o bege como superfície principal e o bordô para títulos, links, marcadore
 
 ### Símbolo
 
-O símbolo é um **L serifado clássico** dentro de um cartucho oval duplo de traço fino. A letra deve ter contraste entre haste e serifas e proporção inspirada em inscrições editoriais romanas. Use-o sem balança, martelo, coluna ou ornamentos jurídicos literais. Em tamanhos pequenos, preserve o L e simplifique o contorno externo se necessário.
+O símbolo é uma letra **L de desenho romano, com serifas em cunha e proporção vertical**. É usado sozinho, sem moldura, cartucho, círculo ou ornamento. A silhueta deve permanecer legível em favicon, cabeçalho e peças sociais; em aplicações pequenas, simplifique detalhes sem alterar as proporções da letra.
 
-Não distorça, incline, contorne ou aplique sombra pesada ao monograma. Use bordô sobre bege e marfim sobre bordô. Preserve área livre equivalente à largura do traço vertical do L.
+Não incline, distorça, contorne ou aplique sombra ao monograma. Use bordô sobre bege ou marfim e marfim sobre bordô. Mantenha área livre ao redor equivalente à largura da haste vertical do L.
 
 ## Aplicações
 
