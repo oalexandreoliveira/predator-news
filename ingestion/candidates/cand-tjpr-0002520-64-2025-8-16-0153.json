@@ -1,0 +1,70 @@
+{
+  "candidate_id": "cand-tjpr-0002520-64-2025-8-16-0153",
+  "batch_id": "onda-2-rmc-2026-12-03",
+  "status": "human_approved",
+  "synthetic": false,
+  "discovery": {
+    "source": "official_portal_manual_research",
+    "discovered_at": "2026-12-03T08:00:00-03:00",
+    "query": "Onda 2 RMC/RCC"
+  },
+  "identity": {
+    "tribunal": "TJPR",
+    "processo": "0002520-64.2025.8.16.0153",
+    "tipo_decisao": "acordao",
+    "orgao_julgador": "2ª Turma Recursal",
+    "relator": "Alvaro Rodrigues Junior",
+    "data_julgamento": "2026-02-24",
+    "data_publicacao": null
+  },
+  "fingerprints": {
+    "source_url": "https://portal.tjpr.jus.br/jurisprudencia/j/2100000036239691/Ac%C3%B3rd%C3%A3o-0002520-64.2025.8.16.0153",
+    "full_text_hash": null
+  },
+  "source": {
+    "natureza": "jurisprudencia_oficial",
+    "url_original": "https://portal.tjpr.jus.br/jurisprudencia/j/2100000036239691/Ac%C3%B3rd%C3%A3o-0002520-64.2025.8.16.0153",
+    "url_inteiro_teor": "https://portal.tjpr.jus.br/jurisprudencia/j/2100000036239691/Ac%C3%B3rd%C3%A3o-0002520-64.2025.8.16.0153",
+    "consultado_em": "2026-12-03",
+    "verification": "Íntegra oficial localizada; metadados e síntese preliminar registrados para revisão técnica."
+  },
+  "deduplication": {
+    "status": "pending_repository_validation",
+    "keys": [
+      "TJPR",
+      "0002520-64.2025.8.16.0153"
+    ]
+  },
+  "classification": {
+    "suggested_products": [
+      "rmc",
+      "cartao_credito_consignado"
+    ],
+    "suggested_themes": [
+      "prova_contratacao",
+      "prescricao",
+      "repeticao_indebito",
+      "dano_moral"
+    ],
+    "suggested_thesis": {
+      "slug": "cartao_consignado_rmc",
+      "status": "pending_technical_review"
+    },
+    "suggested_foundations": [],
+    "suggested_result": {
+      "contrato": "nao_comprovado",
+      "prescricao": "termo_inicial_ultimo_desconto",
+      "repeticao": "dobro_conforme_modulacao",
+      "dano_moral": "acolhido_5000"
+    },
+    "summary": "Ausência de contrato assinado de cartão consignado; prescrição contada do último desconto; restituição em dobro conforme modulação e dano moral de R$ 5.000."
+  },
+  "review": {
+    "decision": "approved",
+    "reviewer_id": "oalexandreoliveira",
+    "reviewed_at": "2026-12-03",
+    "final": true,
+    "checklist_complete": false,
+    "notes": "Revisão humana confirmada pelo usuário nesta conversa; validação técnica, deduplicação automatizada e conversão para YAML canônico permanecem pendentes."
+  }
+}
