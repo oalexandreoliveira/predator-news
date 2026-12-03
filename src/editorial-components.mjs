@@ -2,7 +2,7 @@ const escapeHtml = (value = "") => String(value)
   .replaceAll("&", "&amp;").replaceAll("<", "&lt;")
   .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
-export const EDITORIAL_DISCLAIMER = "Síntese editorial Predator — não corresponde a citação literal de decisão judicial.";
+export const EDITORIAL_DISCLAIMER = "Síntese editorial Litigante — não corresponde a citação literal de decisão judicial.";
 
 export function renderEditorialStatement(text, { copyButton = false, showLabel = true } = {}) {
   if (!text) return "";
