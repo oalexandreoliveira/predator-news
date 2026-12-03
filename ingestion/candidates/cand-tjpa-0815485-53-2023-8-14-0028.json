@@ -52,7 +52,7 @@
     },
     "suggested_foundations": [],
     "suggested_result": {
-      "conversao": "rcc_para_consignado_comum",
+      "conversao": "rmc_para_consignado_comum",
       "repeticao": "dobro",
       "dano_moral": "acolhido_5000"
     },
