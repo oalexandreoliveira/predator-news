@@ -232,7 +232,7 @@ const menu = globalMenuLinks(BASE).map(([label, href]) => `<a href="${escapeHtml
 const shell = ({ title, description, content, script = "" }) => `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">
-${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon-litigante-roman.svg"><link rel="stylesheet" href="${BASE}/assets/style-litigante-roman.css"></head><body>
+${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon-litigante-roman.svg"><link rel="stylesheet" href="${BASE}/assets/style-litigante-editorial.css"></head><body>
 <header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>LITIGANTE</strong><small>DIREITO EM PERSPECTIVA</small></span></a>
 <div class="header-actions"><nav class="desktop-nav">${menu}</nav><details class="site-nav"><summary>Navegar</summary><nav>${menu}</nav></details><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema" aria-pressed="false"><span data-theme-label>Escuro</span></button></div></header>
 ${content}<footer><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
@@ -407,6 +407,7 @@ await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, "assets"), { recursive: true });
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style.css"));
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-roman.css"));
+await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-editorial.css"));
 const faviconMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
   <rect width="96" height="96" rx="18" fill="#F4EFE6"/>
   <path d="M21 16H58L62 23H46V69H70L76 58L82 60L78 80H18L14 74L32 69V23H18Z" fill="#742A40"/>
