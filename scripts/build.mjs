@@ -239,7 +239,7 @@ const menu = globalMenuLinks(BASE).map(([label, href]) => `<a href="${escapeHtml
 const shell = ({ title, description, content, script = "" }) => `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">
-${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon.svg?v=roman-l-20261203"><link rel="stylesheet" href="${BASE}/assets/style.css?v=roman-l-20261203"></head><body>
+${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon-litigante-roman.svg"><link rel="stylesheet" href="${BASE}/assets/style-litigante-roman.css"></head><body>
 <header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>LITIGANTE</strong><small>DIREITO EM PERSPECTIVA</small></span></a>
 <div class="header-actions"><nav class="desktop-nav">${menu}</nav><details class="site-nav"><summary>Navegar</summary><nav>${menu}</nav></details><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema" aria-pressed="false"><span data-theme-label>Escuro</span></button></div></header>
 ${content}<footer><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
@@ -413,6 +413,9 @@ const legalData = await loadData(ROOT);
 await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, "assets"), { recursive: true });
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style.css"));
+await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-roman.css"));
+await cp(join(ROOT, "favicon.svg"), join(DIST, "favicon.svg"));
+await cp(join(ROOT, "favicon.svg"), join(DIST, "favicon-litigante-roman.svg"));
 
 await cp(join(ROOT, "src", "jurisprudencia-filter.mjs"), join(DIST, "assets", "jurisprudencia-filter.mjs"));
 await writeFile(join(DIST, ".nojekyll"), "");
