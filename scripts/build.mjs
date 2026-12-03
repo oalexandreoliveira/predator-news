@@ -226,18 +226,13 @@ const dateLabel = (date) => new Intl.DateTimeFormat("pt-BR", {
 }).format(new Date(`${date}T00:00:00Z`)).toUpperCase().replace(" DE ", " ");
 
 const brandIcon = `<svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-  <path class="logo-shell" d="M32 5 55 18.5v27L32 59 9 45.5v-27L32 5Z"/>
-  <path class="logo-cut" d="M12 34 27 43v13L19 40l-7-6Zm40 0L37 43v13l8-16 7-6Z"/>
-  <path class="logo-radar" d="M19 31a13 13 0 0 1 22-9M14 31a18 18 0 0 1 31-13" />
-  <path class="logo-sweep" d="M32 33 46 15" />
-  <circle class="logo-core" cx="32" cy="33" r="4"/>
-  <circle class="logo-ping" cx="48" cy="28" r="3.2"/>
+  <path class="logo-letter" d="M17 9h29v6H24v34h31v6H17V9Z"/>
 </svg>`;
 
-const radarVisual = `<iframe class="radar radar-frame" src="${BASE}/assets/radar.html?velocidade=6&cor=9fe870&fundo=transparente&aleatorio=1&destaque=1" title="Radar jurídico animado" loading="lazy" aria-hidden="true" tabindex="-1"></iframe>`;
+const radarVisual = `<div class="brand-ornament" aria-hidden="true"><span>L</span></div>`;
 
-const themeInit = `<script>try{const t=localStorage.getItem('predator-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch{}</script>`;
-const themeScript = `<script>(()=>{const root=document.documentElement,key='predator-theme',btn=document.querySelector('[data-theme-toggle]');const valid=t=>t==='light'||t==='dark';function current(){return valid(root.dataset.theme)?root.dataset.theme:'dark'}function apply(theme){root.dataset.theme=theme;try{localStorage.setItem(key,theme)}catch{}if(btn){btn.setAttribute('aria-pressed',theme==='light');const label=btn.querySelector('[data-theme-label]');if(label)label.textContent=theme==='light'?'Claro':'Escuro';}}if(!valid(root.dataset.theme))apply('dark');else apply(root.dataset.theme);btn?.addEventListener('click',()=>apply(current()==='dark'?'light':'dark'));})();</script>`;
+const themeInit = `<script>try{const t=localStorage.getItem('litigante-theme')||localStorage.getItem('predator-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch{}</script>`;
+const themeScript = `<script>(()=>{const root=document.documentElement,key='litigante-theme',btn=document.querySelector('[data-theme-toggle]');const valid=t=>t==='light'||t==='dark';function current(){return valid(root.dataset.theme)?root.dataset.theme:'light'}function apply(theme){root.dataset.theme=theme;try{localStorage.setItem(key,theme)}catch{}if(btn){btn.setAttribute('aria-pressed',theme==='light');const label=btn.querySelector('[data-theme-label]');if(label)label.textContent=theme==='light'?'Claro':'Escuro';}}if(!valid(root.dataset.theme))apply('light');else apply(root.dataset.theme);btn?.addEventListener('click',()=>apply(current()==='dark'?'light':'dark'));})();</script>`;
 const interactionScript = `<script>(()=>{document.querySelectorAll('[data-copy-quote]').forEach(button=>button.addEventListener('click',async()=>{const quote=button.closest('[data-editorial-statement]')?.querySelector('.editorial-statement-text')?.textContent?.trim();if(!quote)return;try{await navigator.clipboard.writeText(quote);const original=button.textContent;button.textContent='Copiado';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1800)}catch{button.textContent='Não foi possível copiar'}}));})();</script>`;
 const menu = globalMenuLinks(BASE).map(([label, href]) => `<a href="${escapeHtml(href)}">${escapeHtml(label)}</a>`).join("");
 
@@ -245,9 +240,9 @@ const shell = ({ title, description, content, script = "" }) => `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">
 ${themeInit}<link rel="stylesheet" href="${BASE}/assets/style.css"></head><body>
-<header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>PREDATOR</strong><small>NEWS</small></span></a>
+<header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>LITIGANTE</strong><small>DIREITO EM PERSPECTIVA</small></span></a>
 <div class="header-actions"><nav class="desktop-nav">${menu}</nav><details class="site-nav"><summary>Navegar</summary><nav>${menu}</nav></details><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema" aria-pressed="false"><span data-theme-label>Escuro</span></button></div></header>
-${content}<footer><span>Predator News</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
+${content}<footer><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
 
 const legalLabels = new Map(Object.entries({
   rmc: "RMC", rcc: "RCC", cartao_credito_consignado: "Cartão de crédito consignado",
@@ -340,13 +335,13 @@ function renderDecisionPage(decision, thesisLabels, foundationLabels, relatedEdi
   const identification = decision.identificacao;
   const sourceUrl = decision.fonte.url_inteiro_teor || decision.fonte.url_original;
   const pendingHumanReview = decision.revisao?.status === "automatizada_pendente_revisao_humana";
-  const reviewNotice = pendingHumanReview ? `<aside class="decision-review-notice"><strong>Análise automatizada — revisão humana pendente</strong><p>Este caso já passou pelos controles técnicos e jurídicos automatizados do Predator. O conteúdo será conferido manualmente após a publicação e poderá receber correções.</p></aside>` : "";
+  const reviewNotice = pendingHumanReview ? `<aside class="decision-review-notice"><strong>Análise automatizada — revisão humana pendente</strong><p>Este caso já passou pelos controles técnicos e jurídicos automatizados do Litigante. O conteúdo será conferido manualmente após a publicação e poderá receber correções.</p></aside>` : "";
   const thesisItems = decision.teses.map((item) => `<li><a href="${BASE}/teses/${escapeHtml(item.slug)}/"><strong>${escapeHtml(thesisLabels.get(item.slug) || humanize(item.slug))}</strong></a><span>${escapeHtml(humanize(item.status))}</span></li>`).join("");
   return shell({
-    title: `${decision.titulo} — Predator News`, description: decision.resumo_predator,
+    title: `${decision.titulo} — Litigante`, description: decision.resumo_predator,
     content: `<main class="decision-page"><a class="back" href="${BASE}/jurisprudencia/">← Jurisprudência</a>
       <div class="edition-kicker">${escapeHtml(identification.tribunal)} · ${escapeHtml(identification.processo)}</div>
-      <h1>${escapeHtml(decision.titulo)}</h1>${reviewNotice}<p class="decision-editorial-label">RESUMO EDITORIAL PREDATOR</p><p class="edition-summary">${escapeHtml(decision.resumo_predator)}</p>
+      <h1>${escapeHtml(decision.titulo)}</h1>${reviewNotice}<p class="decision-editorial-label">RESUMO EDITORIAL LITIGANTE</p><p class="edition-summary">${escapeHtml(decision.resumo_predator)}</p>
       <dl class="decision-identification">${detailItem("Tribunal", identification.tribunal)}${detailItem("Processo", identification.processo)}${detailItem("Tipo de decisão", identification.tipo_decisao, humanize)}${detailItem("Órgão julgador", identification.orgao_julgador)}${detailItem("Relator", identification.relator)}${detailItem("Data de julgamento", displayDate(identification.data_julgamento))}${detailItem("Data de publicação", displayDate(identification.data_publicacao))}</dl>
       ${listSection("Contexto fático", decision.contexto.fatos_relevantes)}
       ${listSection("Perfil do consumidor", decision.contexto.perfis_consumidor)}
@@ -361,7 +356,7 @@ function renderDecisionPage(decision, thesisLabels, foundationLabels, relatedEdi
       ${listSection("Efeitos materiais", decision.resultado.efeitos_materiais)}
       <section class="decision-section"><h2>Natureza e autoridade</h2><dl class="decision-results">${detailItem("Natureza da fonte", decision.fonte.natureza, humanize)}${detailItem("Autoridade", decision.autoridade, humanize)}</dl></section>
       ${renderDecisionEditionRelations({ editions: relatedEditions, base: BASE })}
-      <section class="decision-source"><div><p class="signal">FONTE JURÍDICA</p><h2>Consulte a decisão na origem</h2><p>A síntese acima é conteúdo editorial do Predator e não substitui a leitura do documento oficial.</p></div><a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener">${decision.fonte.url_inteiro_teor ? "Acessar inteiro teor" : "Acessar fonte oficial"} ↗</a></section>
+      <section class="decision-source"><div><p class="signal">FONTE JURÍDICA</p><h2>Consulte a decisão na origem</h2><p>A síntese acima é conteúdo editorial do Litigante e não substitui a leitura do documento oficial.</p></div><a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener">${decision.fonte.url_inteiro_teor ? "Acessar inteiro teor" : "Acessar fonte oficial"} ↗</a></section>
     </main>`,
   });
 }
@@ -382,10 +377,10 @@ function renderThesisPage(aggregate) {
   const { thesis, decisions: related, foundations, tribunals, latestDecision: latestRelated, products, themes, evidence } = aggregate;
   const latest = latestRelated ? displayDate(decisionDate(latestRelated)) : "Não disponível";
   return shell({
-    title: `${thesis.titulo} — Teses — Predator News`, description: thesis.sintese,
+    title: `${thesis.titulo} — Teses — Litigante`, description: thesis.sintese,
     content: `<main class="entity-page"><a class="back" href="${BASE}/teses/">← Banco de Teses</a>
       <div class="edition-kicker">TESE EM ACOMPANHAMENTO</div><h1>${escapeHtml(thesis.titulo)}</h1>
-      <section class="entity-intro"><div><p class="signal">QUESTÃO JURÍDICA</p><p>${escapeHtml(thesis.questao_juridica)}</p></div><div><p class="signal">SÍNTESE PREDATOR</p><p>${escapeHtml(thesis.sintese)}</p></div></section>
+      <section class="entity-intro"><div><p class="signal">QUESTÃO JURÍDICA</p><p>${escapeHtml(thesis.questao_juridica)}</p></div><div><p class="signal">SÍNTESE LITIGANTE</p><p>${escapeHtml(thesis.sintese)}</p></div></section>
       ${indicators([["Decisões", String(related.length)],["Tribunais", String(tribunals.length)],["Fundamentos usados", String(foundations.length)],["Última decisão", latest]])}
       <section class="decision-section"><h2>Escopo da amostra</h2><div class="entity-columns"><div><h3>Produtos</h3><div class="legal-pills">${pills(products)}</div></div><div><h3>Temas identificados</h3><div class="legal-pills">${pills(themes)}</div></div><div><h3>Tribunais representados</h3><div class="legal-pills">${pills(tribunals)}</div></div></div></section>
       <section class="decision-section"><h2>Fundamentos relacionados</h2><div class="entity-link-grid">${foundations.map((foundation) => `<a href="${BASE}/fundamentos/${escapeHtml(foundation.slug)}/"><strong>${escapeHtml(foundation.titulo)}</strong><span>${escapeHtml(foundation.formulacao)}</span></a>`).join("")}</div></section>
@@ -399,7 +394,7 @@ function renderThesisPage(aggregate) {
 function renderFoundationPage(aggregate) {
   const { foundation, decisions: related, theses: relatedTheses, evidence } = aggregate;
   return shell({
-    title: `${foundation.titulo} — Fundamentos — Predator News`, description: foundation.formulacao,
+    title: `${foundation.titulo} — Fundamentos — Litigante`, description: foundation.formulacao,
     content: `<main class="entity-page"><a class="back" href="${BASE}/fundamentos/">← Banco de Fundamentos</a>
       <div class="edition-kicker">FUNDAMENTO JURÍDICO</div><h1>${escapeHtml(foundation.titulo)}</h1>
       <section class="entity-intro"><div><p class="signal">FORMULAÇÃO TÉCNICA</p><p>${escapeHtml(foundation.formulacao)}</p></div></section>
@@ -444,13 +439,13 @@ for (const edition of editions) {
   const directory = join(DIST, "edicoes", edition.slug);
   await mkdir(directory, { recursive: true });
   const page = shell({
-    title: `${edition.titulo} — Predator News`,
+    title: `${edition.titulo} — Litigante`,
     description: edition.resumo,
     content: `<main class="edition-page"><a class="back" href="${BASE}/#edicoes">← Todas as edições</a>
       <div class="edition-kicker">EDIÇÃO ${escapeHtml(edition.numero)} · ${dateLabel(edition.data)} · ${escapeHtml(edition.categoria)}</div>
       <h1>${escapeHtml(edition.titulo)}</h1><p class="edition-summary">${escapeHtml(edition.resumo)}</p>
       ${renderEditionIntegration({ edition, decisionsById, thesisLabels, base: BASE, humanize })}
-      <section id="analise-completa" class="edition-body" aria-labelledby="analysis-title"><div class="edition-body-heading"><p class="signal">ANÁLISE COMPLETA</p><h2 id="analysis-title">Da notícia à aplicação profissional</h2><p>Fato, interpretação, consequência jurídica e uso prático em uma sequência contínua.</p></div>${markdown(edition.body)}</section></main>`,
+      <section id="analise-completa" class="edition-body" aria-labelledby="analysis-title"><div class="edition-body-heading"><p class="signal">ANÁLISE COMPLETA</p><h2 id="analysis-title">Da notícia à aplicação prática</h2><p>Fato, contexto, consequência jurídica e aplicação prática em uma leitura contínua.</p></div>${markdown(edition.body)}</section></main>`,
   });
   await writeFile(join(directory, "index.html"), page);
 }
@@ -471,9 +466,9 @@ for (const decision of decisions) {
 }
 
 const jurisprudencePage = shell({
-  title: "Jurisprudência — Predator News",
-  description: "Decisões selecionadas e estruturadas pelo Predator News para pesquisa em Direito Bancário.",
-  content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Jurisprudência</h1><p>Decisões selecionadas e estruturadas pelo Predator News para pesquisa em Direito Bancário aplicado a aposentados e pensionistas do INSS.</p></section>
+  title: "Jurisprudência — Litigante",
+  description: "Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário.",
+  content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Jurisprudência</h1><p>Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário aplicado a aposentados e pensionistas do INSS.</p></section>
     <section class="legal-explorer" aria-labelledby="legal-results-title">
       <form class="legal-search-row" data-decision-form><label><span>Pesquisar jurisprudência</span><input type="search" data-decision-search placeholder="Processo, tribunal, tese, tema ou fundamento"></label><button type="submit" data-apply-filters>Aplicar filtros</button><button type="button" data-clear-filters>Limpar filtros</button></form>
       <div class="legal-filter-grid">${selectFilter("tribunal", "Tribunal", tribunals)}${selectFilter("produto", "Produto", products)}${selectFilter("tema", "Tema", themes)}${selectFilter("tese", "Tese", theses, thesisLabels)}${selectFilter("statusTese", "Resultado da tese", thesisStatuses)}</div>
@@ -496,9 +491,9 @@ for (const aggregate of thesisAggregates) {
   await writeFile(join(directory, "index.html"), renderThesisPage(aggregate));
 }
 const thesesPage = shell({
-  title: "Banco de Teses — Predator News",
-  description: "Questões jurídicas acompanhadas a partir das decisões catalogadas pelo Predator News.",
-  content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Banco de Teses</h1><p>Questões jurídicas acompanhadas a partir da amostra de decisões catalogadas pelo Predator News.</p></section><section class="entity-index"><div class="entity-index-grid">${thesisAggregates.map(({ thesis, decisions: related, tribunals: represented, foundations, latestDecision: latest, products, themes: relatedThemes }) => `<article class="entity-card"><p class="signal">TESE EM ACOMPANHAMENTO</p><h2>${escapeHtml(thesis.titulo)}</h2><p>${escapeHtml(thesis.sintese)}</p><div class="legal-pills">${pills([...products, ...relatedThemes])}</div>${indicators([["Decisões", String(related.length)],["Tribunais", String(represented.length)],["Fundamentos", String(foundations.length)],["Última decisão", latest ? displayDate(decisionDate(latest)) : "Não disponível"]])}<a href="${BASE}/teses/${escapeHtml(thesis.slug)}/">Explorar tese →</a></article>`).join("")}</div></section></main>`,
+  title: "Banco de Teses — Litigante",
+  description: "Questões jurídicas acompanhadas a partir das decisões catalogadas pelo Litigante.",
+  content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Banco de Teses</h1><p>Questões jurídicas acompanhadas a partir da amostra de decisões catalogadas pelo Litigante.</p></section><section class="entity-index"><div class="entity-index-grid">${thesisAggregates.map(({ thesis, decisions: related, tribunals: represented, foundations, latestDecision: latest, products, themes: relatedThemes }) => `<article class="entity-card"><p class="signal">TESE EM ACOMPANHAMENTO</p><h2>${escapeHtml(thesis.titulo)}</h2><p>${escapeHtml(thesis.sintese)}</p><div class="legal-pills">${pills([...products, ...relatedThemes])}</div>${indicators([["Decisões", String(related.length)],["Tribunais", String(represented.length)],["Fundamentos", String(foundations.length)],["Última decisão", latest ? displayDate(decisionDate(latest)) : "Não disponível"]])}<a href="${BASE}/teses/${escapeHtml(thesis.slug)}/">Explorar tese →</a></article>`).join("")}</div></section></main>`,
 });
 await writeFile(join(thesesDirectory, "index.html"), thesesPage);
 
@@ -510,8 +505,8 @@ for (const aggregate of foundationAggregates) {
   await writeFile(join(directory, "index.html"), renderFoundationPage(aggregate));
 }
 const foundationsPage = shell({
-  title: "Banco de Fundamentos — Predator News",
-  description: "Razões jurídicas e probatórias identificadas no acervo do Predator News.",
+  title: "Banco de Fundamentos — Litigante",
+  description: "Razões jurídicas e probatórias identificadas no acervo do Litigante.",
   content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Banco de Fundamentos</h1><p>Razões jurídicas e probatórias reutilizáveis identificadas no acervo catalogado.</p></section><section class="entity-index"><div class="entity-index-grid">${foundationAggregates.map(({ foundation, decisions: related, theses: relatedTheses }) => `<article class="entity-card"><p class="signal">FUNDAMENTO</p><h2>${escapeHtml(foundation.titulo)}</h2><p>${escapeHtml(foundation.formulacao)}</p><div class="legal-pills">${pills([...foundation.produtos, ...foundation.temas])}</div>${indicators([["Decisões", String(related.length)],["Teses", String(relatedTheses.length)]])}<a href="${BASE}/fundamentos/${escapeHtml(foundation.slug)}/">Explorar fundamento →</a></article>`).join("")}</div></section></main>`,
 });
 await writeFile(join(foundationsDirectory, "index.html"), foundationsPage);
@@ -526,21 +521,21 @@ const cards = editions.map((edition) => `<article class="edition-card" data-cate
   <a class="edition-link" href="${BASE}/edicoes/${edition.slug}/" aria-label="Ler ${escapeHtml(edition.titulo)}">→</a></article>`).join("\n");
 
 const home = shell({
-  title: "Predator News — Direito Bancário no Radar",
-  description: "Newsletter jurídica sobre consignados, RMC/RCC, fraudes bancárias e decisões que afetam beneficiários do INSS.",
+  title: "Litigante — Direito Bancário no Radar",
+  description: "Informação jurídica clara sobre direitos, decisões e mudanças que afetam a vida real, com atenção a Direito Bancário e RMC/RCC.",
   content: `<main><section class="hero" id="edicao-atual"><div><p class="signal">EDIÇÃO ${escapeHtml(latest.numero)} · ${dateLabel(latest.data)}</p>
-    <h1>O radar jurídico de quem atua contra <em>abusos bancários.</em></h1>
-    <p class="hero-lead">Curadoria técnica sobre consignados, RMC/RCC, fraudes e decisões que afetam aposentados e pensionistas do INSS.</p>
+    <h1>Direito em perspectiva para a <em>vida real.</em></h1>
+    <p class="hero-lead">Entenda decisões, mudanças e direitos em linguagem clara. Atenção especial às relações bancárias, aos consignados e a RMC/RCC — com espaço para outros temas jurídicos que importam.</p>
     <a class="button" href="${latestUrl}">Ler a edição atual →</a></div>
     <aside><span>DESTAQUE · ${escapeHtml(latest.categoria)}</span>${radarVisual}<h2>${escapeHtml(latest.titulo)}</h2><p>${escapeHtml(latest.resumo)}</p></aside></section>
     ${renderApplication(latest, { ctaHref: latestUrl, ctaText: "Ler edição completa →" })}
-    <section class="home-intelligence" aria-labelledby="home-intelligence-title"><div><p class="signal">INTELIGÊNCIA PREDATOR</p><h2 id="home-intelligence-title">O acervo jurídico em perspectiva</h2><p>Explore decisões estruturadas e os argumentos jurídicos relacionados, sem sair do fluxo editorial.</p></div><dl><div><dt>Decisões catalogadas</dt><dd>${homeMetrics.decisions}</dd></div><div><dt>Tese em acompanhamento</dt><dd>${homeMetrics.theses}</dd></div><div><dt>Fundamentos</dt><dd>${homeMetrics.foundations}</dd></div></dl><a href="${BASE}/jurisprudencia/">Explorar jurisprudência →</a></section>
+    <section class="home-intelligence" aria-labelledby="home-intelligence-title"><div><p class="signal">INTELIGÊNCIA LITIGANTE</p><h2 id="home-intelligence-title">O acervo jurídico em perspectiva</h2><p>Explore decisões estruturadas e os argumentos jurídicos relacionados, sem sair do fluxo editorial.</p></div><dl><div><dt>Decisões catalogadas</dt><dd>${homeMetrics.decisions}</dd></div><div><dt>Tese em acompanhamento</dt><dd>${homeMetrics.theses}</dd></div><div><dt>Fundamentos</dt><dd>${homeMetrics.foundations}</dd></div></dl><a href="${BASE}/jurisprudencia/">Explorar jurisprudência →</a></section>
     <section class="archive" id="edicoes"><div class="archive-head"><div><p class="signal">HISTÓRICO</p><h2>Arquivo de edições</h2></div>
     <input id="search" type="search" placeholder="Buscar tema ou edição" aria-label="Buscar no arquivo"></div>
     <div class="filters"><button class="active" data-filter="Todas">Todas</button>${categories.map((category) => `<button data-filter="${escapeHtml(category)}">${escapeHtml(category)}</button>`).join("")}</div>
     <div id="edition-list">${cards}</div><p id="empty" hidden>Nenhuma edição encontrada.</p></section>
-    <section class="about" id="sobre"><p class="signal">MANIFESTO EDITORIAL</p><h2>Informação detectada.<br>Tese preparada.</h2><p>O Predator News transforma fatos dispersos em leitura técnica, risco processual, prova estratégica e linguagem aproveitável.</p></section></main>`,
+    <section class="about" id="sobre"><p class="signal">MANIFESTO EDITORIAL</p><h2>O Direito muda.<br>Entenda o que isso significa.</h2><p>Litigante traduz decisões, notícias e mudanças jurídicas em informação clara, contextualizada e útil para a vida real.</p></section></main>`,
   script: `<script>let filter='Todas';const normalizeSearch=value=>String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();const q=document.querySelector('#search'),buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.edition-card')],empty=document.querySelector('#empty');function apply(){const term=normalizeSearch(q.value);cards.forEach(c=>{const show=(filter==='Todas'||c.dataset.category===filter)&&(!term||c.dataset.search.includes(term));c.hidden=!show});empty.hidden=cards.some(c=>!c.hidden)}q?.addEventListener('input',apply);buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));apply()}));</script>`,
 });
 await writeFile(join(DIST, "index.html"), home);
-console.log(`Predator News: ${editions.length} edição(ões) gerada(s).`);
+console.log(`Litigante: ${editions.length} edição(ões) gerada(s).`);
