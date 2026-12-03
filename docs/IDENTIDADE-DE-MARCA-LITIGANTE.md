@@ -50,7 +50,7 @@ Use o bege como superfície principal e o bordô para títulos, links, marcadore
 
 ### Símbolo
 
-O símbolo é um **L serifado** desenhado como monograma. Use-o sem balança, martelo, coluna ou ornamentos jurídicos literais. O contorno circular fino pode aparecer como moldura do avatar; no cabeçalho, mantenha o símbolo pequeno e limpo.
+O símbolo é um **L serifado clássico** dentro de um cartucho oval duplo de traço fino. A letra deve ter contraste entre haste e serifas e proporção inspirada em inscrições editoriais romanas. Use-o sem balança, martelo, coluna ou ornamentos jurídicos literais. Em tamanhos pequenos, preserve o L e simplifique o contorno externo se necessário.
 
 Não distorça, incline, contorne ou aplique sombra pesada ao monograma. Use bordô sobre bege e marfim sobre bordô. Preserve área livre equivalente à largura do traço vertical do L.
 
