@@ -3,9 +3,7 @@
   <desc id="desc">Modelo vertical de conteúdo jurídico com espaço para categoria, título, contexto, fonte e data.</desc>
   <rect width="1080" height="1350" fill="#F4EFE6"/>
   <rect x="64" y="64" width="952" height="1222" fill="#FCFAF6" stroke="#D9CEC0" stroke-width="2"/>
-  <ellipse cx="132" cy="132" rx="38" ry="40" fill="none" stroke="#742A40" stroke-width="1.6"/>
-  <ellipse cx="132" cy="132" rx="34" ry="36" fill="none" stroke="#742A40" stroke-width=".8"/>
-  <path d="M116 102h31l-3 4h-11v35h25l4-10 3 1-4 14h-40l5-4h4v-31h-5z" fill="#742A40"/>
+  <path d="M21 16H58L62 23H46V69H70L76 58L82 60L78 80H18L14 74L32 69V23H18Z" transform="translate(84 84)" fill="#742A40"/>
   <text x="190" y="128" fill="#33272B" font-family="Georgia,serif" font-size="29" letter-spacing="2">LITIGANTE</text>
   <text x="192" y="156" fill="#75676A" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">DIREITO EM PERSPECTIVA</text>
   <line x1="96" y1="218" x2="984" y2="218" stroke="#D9CEC0" stroke-width="2"/>
