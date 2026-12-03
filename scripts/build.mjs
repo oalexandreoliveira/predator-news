@@ -226,12 +226,10 @@ const dateLabel = (date) => new Intl.DateTimeFormat("pt-BR", {
 }).format(new Date(`${date}T00:00:00Z`)).toUpperCase().replace(" DE ", " ");
 
 const brandIcon = `<svg class="brand-icon" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
-  <ellipse class="logo-oval logo-oval-outer" cx="48" cy="48" rx="43" ry="46"/>
-  <ellipse class="logo-oval logo-oval-inner" cx="48" cy="48" rx="39" ry="42"/>
-  <path class="logo-letter" d="M25 20h31l-3 4H42v41h25l4-11 3 1-4 17H24l6-4h4V27h-6z"/>
+  <path class="logo-letter" d="M21 16H58L62 23H46V69H70L76 58L82 60L78 80H18L14 74L32 69V23H18Z"/>
 </svg>`;
 
-const radarVisual = `<div class="brand-ornament" aria-hidden="true"><span>L</span></div>`;
+const radarVisual = `<div class="brand-ornament" aria-hidden="true">${brandIcon}</div>`;
 
 const themeInit = `<script>try{const t=localStorage.getItem('litigante-theme')||localStorage.getItem('predator-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch{}</script>`;
 const themeScript = `<script>(()=>{const root=document.documentElement,key='litigante-theme',btn=document.querySelector('[data-theme-toggle]');const valid=t=>t==='light'||t==='dark';function current(){return valid(root.dataset.theme)?root.dataset.theme:'light'}function apply(theme){root.dataset.theme=theme;try{localStorage.setItem(key,theme)}catch{}if(btn){btn.setAttribute('aria-pressed',theme==='light');const label=btn.querySelector('[data-theme-label]');if(label)label.textContent=theme==='light'?'Claro':'Escuro';}}if(!valid(root.dataset.theme))apply('light');else apply(root.dataset.theme);btn?.addEventListener('click',()=>apply(current()==='dark'?'light':'dark'));})();</script>`;
