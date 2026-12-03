@@ -229,13 +229,27 @@ const themeScript = `<script>(()=>{const root=document.documentElement,key='liti
 const interactionScript = `<script>(()=>{document.querySelectorAll('[data-copy-quote]').forEach(button=>button.addEventListener('click',async()=>{const quote=button.closest('[data-editorial-statement]')?.querySelector('.editorial-statement-text')?.textContent?.trim();if(!quote)return;try{await navigator.clipboard.writeText(quote);const original=button.textContent;button.textContent='Copiado';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1800)}catch{button.textContent='Não foi possível copiar'}}));})();</script>`;
 const menu = globalMenuLinks(BASE).map(([label, href]) => `<a href="${escapeHtml(href)}">${escapeHtml(label)}</a>`).join("");
 
+function readingLayout(content) {
+  if (!/^<main class="(?:edition-page|decision-page|entity-page)"/.test(content.trim())) return content;
+  const entries = [];
+  const article = content.replace(/<h2([^>]*)>([^<>]+)<\/h2>/g, (heading, attributes, label) => {
+    const existing = attributes.match(/\bid="([^"]+)"/);
+    const id = existing?.[1] || 'leitura-' + (entries.length + 1);
+    entries.push('<a href="#' + id + '">' + label + '</a>');
+    return existing ? heading : '<h2' + attributes + ' id="' + id + '">' + label + '</h2>';
+  });
+  if (entries.length < 2) return content;
+  return '<div class="reading-layout"><details class="reading-index" open><summary>Nesta página</summary><nav aria-label="Seções desta leitura">' +
+    entries.join('') + '</nav></details>' + article + '</div>';
+}
+
 const shell = ({ title, description, content, script = "" }) => `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">
-${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon-litigante-roman.svg"><link rel="stylesheet" href="${BASE}/assets/style-litigante-editorial.css"></head><body>
-<header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>LITIGANTE</strong><small>DIREITO EM PERSPECTIVA</small></span></a>
-<div class="header-actions"><nav class="desktop-nav">${menu}</nav><details class="site-nav"><summary>Navegar</summary><nav>${menu}</nav></details><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema" aria-pressed="false"><span data-theme-label>Escuro</span></button></div></header>
-${content}<footer><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
+${themeInit}<link rel="icon" type="image/svg+xml" href="${BASE}/favicon-litigante-roman.svg"><link rel="stylesheet" href="${BASE}/assets/style-litigante-caderno.css"></head><body>
+<header class="site-header"><a class="brand" href="${BASE}/"><span class="brand-mark">${brandIcon}</span><span><strong>Litigante</strong><small>Direito em perspectiva.</small></span></a>
+<div class="header-actions"><nav class="desktop-nav" aria-label="Seções do Litigante">${menu}</nav><details class="site-nav"><summary>Navegar</summary><nav>${menu}</nav></details><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema" aria-pressed="false"><span data-theme-label>Escuro</span></button></div></header>
+${readingLayout(content)}<footer><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p></footer>${themeScript}${interactionScript}${script}</body></html>`;
 
 const legalLabels = new Map(Object.entries({
   rmc: "RMC", rcc: "RCC", cartao_credito_consignado: "Cartão de crédito consignado",
@@ -407,7 +421,7 @@ await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, "assets"), { recursive: true });
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style.css"));
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-roman.css"));
-await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-editorial.css"));
+await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-caderno.css"));
 const faviconMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
   <rect width="96" height="96" rx="18" fill="#F4EFE6"/>
   <path d="M21 16H58L62 23H46V69H70L76 58L82 60L78 80H18L14 74L32 69V23H18Z" fill="#742A40"/>
@@ -529,26 +543,26 @@ const home = shell({
     <section class="front-cover" id="edicao-atual" aria-labelledby="front-title">
       <div class="front-cover-main">
         <div class="front-edition-line"><span>EDIÇÃO ${escapeHtml(latest.numero)}</span><time datetime="${escapeHtml(latest.data)}">${dateLabel(latest.data)}</time><span>${escapeHtml(latest.categoria)}</span></div>
-        <p class="signal">DIREITO EM PERSPECTIVA</p>
+        
         <h1 id="front-title">${escapeHtml(latest.titulo)}</h1>
         <p class="front-summary">${escapeHtml(latest.resumo)}</p>
-        <div class="front-byline"><span>Leitura editorial</span><span>${escapeHtml(latest.tempo_leitura || "5 min")} de leitura</span></div>
+        <div class="front-byline"><span>${escapeHtml(latest.tempo_leitura || "5 min")} de leitura</span></div>
         <a class="front-read-link" href="${latestUrl}">Ler a edição completa <span aria-hidden="true">↗</span></a>
       </div>
       <aside class="front-cover-rail" aria-label="Nesta edição">
-        <p class="signal">NESTA EDIÇÃO</p>
+        <h2 class="briefs-title">Nesta edição</h2>
         ${extractNews(latest.body).map((item, index) => `<a class="front-brief" href="${latestUrl}#analise-completa"><span>${String(index + 1).padStart(2, "0")}</span><span><small>${escapeHtml(item.source)}</small><strong>${escapeHtml(item.title)}</strong></span></a>`).join("")}
-        <p class="front-coverage">Cobertura contínua de Direito Bancário, consignados e RMC/RCC, com espaço para outros temas jurídicos.</p>
+        
       </aside>
     </section>
     ${renderApplication(latest, { ctaHref: latestUrl, ctaText: "Abrir edição →" })}
     <section class="research-band" aria-labelledby="research-title">
-      <div><p class="signal">PESQUISA JURÍDICA</p><h2 id="research-title">Decisões organizadas para consulta.</h2><p>Uma amostra catalogada, com teses e fundamentos relacionados. Os dados não indicam, por si só, entendimento consolidado.</p></div>
+      <div><h2 id="research-title">Acervo jurídico</h2><p>Uma amostra catalogada, com teses e fundamentos relacionados. Os dados não indicam, por si só, entendimento consolidado.</p></div>
       <div class="research-counts"><a href="${BASE}/jurisprudencia/"><strong>${homeMetrics.decisions}</strong><span>decisões</span></a><a href="${BASE}/teses/"><strong>${homeMetrics.theses}</strong><span>teses</span></a><a href="${BASE}/fundamentos/"><strong>${homeMetrics.foundations}</strong><span>fundamentos</span></a></div>
       <a class="text-link" href="${BASE}/jurisprudencia/">Pesquisar jurisprudência <span aria-hidden="true">↗</span></a>
     </section>
     <section class="archive" id="edicoes" aria-labelledby="archive-title">
-      <div class="archive-head"><div><p class="signal">ARQUIVO EDITORIAL</p><h2 id="archive-title">Todas as edições</h2><p>Pesquise por assunto ou filtre por categoria.</p></div>
+      <div class="archive-head"><div><h2 id="archive-title">Arquivo de edições</h2><p>Pesquise por assunto ou filtre por categoria.</p></div>
         <label class="archive-search"><span>Buscar no arquivo</span><input id="search" type="search" placeholder="Tema, título ou número" aria-label="Buscar por tema, título ou número"></label>
       </div>
       <div class="archive-tools"><label class="archive-category"><span>Categoria</span><select id="category-filter"><option value="Todas">Todas as categorias</option>${categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select></label><p><strong>${editions.length}</strong> edições</p></div>
