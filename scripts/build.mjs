@@ -414,8 +414,13 @@ await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, "assets"), { recursive: true });
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style.css"));
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style-litigante-roman.css"));
-await cp(join(ROOT, "favicon.svg"), join(DIST, "favicon.svg"));
-await cp(join(ROOT, "favicon.svg"), join(DIST, "favicon-litigante-roman.svg"));
+const faviconMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <rect width="96" height="96" rx="18" fill="#F4EFE6"/>
+  <path d="M21 16H58L62 23H46V69H70L76 58L82 60L78 80H18L14 74L32 69V23H18Z" fill="#742A40"/>
+</svg>
+`;
+await writeFile(join(DIST, "favicon.svg"), faviconMarkup);
+await writeFile(join(DIST, "favicon-litigante-roman.svg"), faviconMarkup);
 
 await cp(join(ROOT, "src", "jurisprudencia-filter.mjs"), join(DIST, "assets", "jurisprudencia-filter.mjs"));
 await writeFile(join(DIST, ".nojekyll"), "");
