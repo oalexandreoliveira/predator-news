@@ -15,7 +15,7 @@
     "orgao_julgador": "2ª Turma Recursal",
     "relator": "Alvaro Rodrigues Junior",
     "data_julgamento": "2026-02-24",
-    "data_publicacao": null
+    "data_publicacao": "2026-02-25"
   },
   "fingerprints": {
     "source_url": "https://portal.tjpr.jus.br/jurisprudencia/j/2100000036239691/Ac%C3%B3rd%C3%A3o-0002520-64.2025.8.16.0153",
@@ -54,10 +54,10 @@
     "suggested_result": {
       "contrato": "nao_comprovado",
       "prescricao": "termo_inicial_ultimo_desconto",
-      "repeticao": "dobro_conforme_modulacao",
+      "repeticao": "simples_ate_2021-03-30_dobro_a_partir_2021-03-31",
       "dano_moral": "acolhido_5000"
     },
-    "summary": "Ausência de contrato assinado de cartão consignado; prescrição contada do último desconto; restituição em dobro conforme modulação e dano moral de R$ 5.000."
+    "summary": "Contrato RMC assinado não apresentado; termo inicial prescricional no último desconto; repetição simples até 30/03/2021 e em dobro a partir de 31/03/2021 conforme modulação do EAREsp 676.608/STJ; dano moral de R$ 5.000."
   },
   "review": {
     "decision": "approved",
