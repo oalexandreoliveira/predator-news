@@ -55,7 +55,7 @@
       "repeticao": "simples_ate_2021-03-30_dobro_depois",
       "dano_moral": "acolhido_reduzido_para_5000"
     },
-    "summary": "RMC não comprovada; restituição simples até 30/03/2021 e em dobro após o marco de modulação; dano moral reconhecido, com redução do valor para R$ 5.000; recurso parcialmente provido."
+    "summary": "A contratação da RMC não foi comprovada. A restituição segue a modulação do EAREsp 676.608/RS e houve dano moral in re ipsa, reduzido de R$ 20.000 para R$ 5.000. A ementa e o dispositivo divergem quanto à inclusão exata de 30/03/2021 no marco da dobra; conferir o inteiro teor antes de fixar o corte no YAML canônico."
   },
   "review": {
     "decision": "approved",
@@ -63,6 +63,6 @@
     "reviewed_at": "2026-12-03",
     "final": true,
     "checklist_complete": false,
-    "notes": "Revisão humana confirmada pelo usuário nesta conversa; validação técnica, deduplicação automatizada e conversão para YAML canônico permanecem pendentes."
+    "notes": "Revisão humana confirmada pelo usuário. Conferência da íntegra oficial identificou divergência entre ementa e dispositivo na data inicial da dobra; requer decisão técnica explícita antes de YAML canônico."
   }
 }
