@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+  <title id="title">Modelo de post do Litigante</title>
+  <desc id="desc">Modelo vertical de conteúdo jurídico com espaço para categoria, título, contexto, fonte e data.</desc>
+  <rect width="1080" height="1350" fill="#F4EFE6"/>
+  <rect x="64" y="64" width="952" height="1222" fill="#FCFAF6" stroke="#D9CEC0" stroke-width="2"/>
+  <circle cx="132" cy="132" r="38" fill="none" stroke="#742A40" stroke-width="2"/>
+  <path d="M116 110h34v6h-26v35h35v6h-43v-47Z" fill="#742A40"/>
+  <text x="190" y="128" fill="#33272B" font-family="Georgia,serif" font-size="29" letter-spacing="2">LITIGANTE</text>
+  <text x="192" y="156" fill="#75676A" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">DIREITO EM PERSPECTIVA</text>
+  <line x1="96" y1="218" x2="984" y2="218" stroke="#D9CEC0" stroke-width="2"/>
+  <rect x="96" y="270" width="260" height="42" rx="21" fill="#EBE2D5"/>
+  <text x="118" y="297" fill="#742A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">[CATEGORIA]</text>
+  <text x="96" y="408" fill="#33272B" font-family="Georgia,serif" font-size="58">[TÍTULO PRINCIPAL]</text>
+  <text x="96" y="482" fill="#33272B" font-family="Georgia,serif" font-size="58">[DA PUBLICAÇÃO]</text>
+  <line x1="96" y1="540" x2="210" y2="540" stroke="#742A40" stroke-width="5"/>
+  <text x="96" y="620" fill="#57474B" font-family="Arial,sans-serif" font-size="28">[Explique em uma frase o que aconteceu.</text>
+  <text x="96" y="665" fill="#57474B" font-family="Arial,sans-serif" font-size="28">Use linguagem clara e preserve o contexto.]</text>
+  <rect x="96" y="760" width="888" height="190" fill="#EBE2D5"/>
+  <text x="128" y="812" fill="#742A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">POR QUE IMPORTA</text>
+  <text x="128" y="866" fill="#33272B" font-family="Georgia,serif" font-size="28">[Consequência prática ou ponto de atenção.]</text>
+  <text x="128" y="912" fill="#33272B" font-family="Georgia,serif" font-size="28">[Evite generalizar além do que a fonte permite.]</text>
+  <line x1="96" y1="1030" x2="984" y2="1030" stroke="#D9CEC0" stroke-width="2"/>
+  <text x="96" y="1080" fill="#742A40" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">FONTE: [ÓRGÃO OU PUBLICAÇÃO] · [DATA]</text>
+  <text x="96" y="1194" fill="#75676A" font-family="Arial,sans-serif" font-size="14">Conteúdo informativo. Consulte a fonte para contexto e íntegra.</text>
+  <text x="96" y="1244" fill="#33272B" font-family="Georgia,serif" font-size="22">Litigante</text>
+  <text x="984" y="1244" text-anchor="end" fill="#742A40" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">DIREITO EM PERSPECTIVA</text>
+</svg>
