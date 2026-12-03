@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
-  <title id="title">Monograma Litigante</title>
-  <path d="M26 17h42v7H36v42h43v7H26V17Z" fill="#742A40"/>
+  <title id="title">Monograma Litigante em cartucho oval</title>
+  <ellipse cx="48" cy="48" rx="43" ry="46" fill="none" stroke="#742A40" stroke-width="1.25"/>
+  <ellipse cx="48" cy="48" rx="39" ry="42" fill="none" stroke="#742A40" stroke-width=".7"/>
+  <path d="M25 20h31l-3 4H42v41h25l4-11 3 1-4 17H24l6-4h4V27h-6z" fill="#742A40"/>
 </svg>
