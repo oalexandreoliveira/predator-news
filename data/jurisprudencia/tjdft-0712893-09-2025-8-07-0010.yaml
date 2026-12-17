@@ -1,0 +1,67 @@
+id: tjdft-0712893-09-2025-8-07-0010
+identificacao:
+  tribunal: TJDFT
+  processo: 0712893-09.2025.8.07.0010
+  tipo_decisao: acordao
+  orgao_julgador: 4ª TURMA CÍVEL
+  relator: ROBERVAL CASEMIRO BELINATI
+  data_julgamento: 2026-11-25
+  data_publicacao: 2026-12-16
+titulo: TJDFT delimita efeitos da contratação bancária discutida
+resumo_predator: O acórdão definiu os efeitos jurídicos da controvérsia. A
+  conclusão decorreu de o conjunto documental descrito no acórdão, com exame da
+  restituição dos descontos e da responsabilidade por dano moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - dever_informacao
+    - fraude_bancaria
+    - juros_abusivos
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: resultado_nao_informado
+  - slug: fraude_inexistencia_contratacao
+    status: resultado_nao_informado
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: resultado_nao_informado
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: resultado_nao_informado
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - onus_instituicao_provar_contratacao
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+  - desconto_minimo_sem_amortizacao_adequada
+resultado:
+  contrato: nao_informado
+  conversao: nao_aplicavel
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2208441/inteiro-teor/29bbd37a-2061-480d-a2af-cbf07faa9aa0
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2208441/inteiro-teor/29bbd37a-2061-480d-a2af-cbf07faa9aa0
+  consultado_em: 2026-12-17
+autoridade: persuasiva
+status: ativo
+questao_juridica: O colegiado examinou se as informações contratuais foram claras e suficientes.
+ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
+  considerou determinantes o conjunto documental descrito no acórdão, avaliados
+  em conjunto com o dever de informação e a transparência da modalidade.
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-17
+  revisado_em: null
+  revisor: null
