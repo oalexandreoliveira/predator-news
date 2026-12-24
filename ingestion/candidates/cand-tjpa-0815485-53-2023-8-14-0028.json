@@ -1,7 +1,7 @@
 {
   "candidate_id": "cand-tjpa-0815485-53-2023-8-14-0028",
   "batch_id": "onda-2-rmc-2026-12-03",
-  "status": "human_approved",
+  "status": "validated",
   "synthetic": false,
   "discovery": {
     "source": "official_portal_manual_research",
@@ -29,7 +29,7 @@
     "verification": "Íntegra oficial localizada; metadados e síntese preliminar registrados para revisão técnica."
   },
   "deduplication": {
-    "status": "pending_repository_validation",
+    "status": "unique",
     "keys": [
       "TJPA",
       "0815485-53.2023.8.14.0028"
@@ -65,5 +65,15 @@
     "final": true,
     "checklist_complete": false,
     "notes": "Revisão humana confirmada pelo usuário nesta conversa; validação técnica, deduplicação automatizada e conversão para YAML canônico permanecem pendentes."
+  },
+  "canonical_path": "data/jurisprudencia/tjpa-0815485-53-2023-8-14-0028.yaml",
+  "validation": {
+    "date": "2026-12-24",
+    "source_checked": true,
+    "original_candidate_commit": "869ae6813717157015087959dc78f83549adf51c",
+    "corpus_base": "6a350aaecfd11c85440b8adc9cb16602e5f3378b",
+    "approved_for_publication_on": "2026-12-24",
+    "review_mode": "batch_confirmation",
+    "note": "Os dados originais de triagem e a revisão de 03/12 estão preservados. A classificação validada e as datas conferidas constam na ficha canônica."
   }
 }

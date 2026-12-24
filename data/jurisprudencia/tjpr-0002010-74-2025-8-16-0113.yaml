@@ -1,0 +1,41 @@
+id: "tjpr-0002010-74-2025-8-16-0113"
+identificacao:
+  tribunal: "TJPR"
+  processo: "0002010-74.2025.8.16.0113"
+  tipo_decisao: "acordao"
+  orgao_julgador: "16ª Câmara Cível"
+  relator: "Marco Antonio Massaneiro"
+  data_julgamento: "2026-11-04"
+  data_publicacao: "2026-11-05"
+titulo: "Descontos no benefício não demonstram, por si, a contratação da RMC"
+questao_juridica: "O registro dos descontos bastava para provar a adesão ao cartão quando o banco não apresentou o contrato ou a autorização?"
+ratio_decidendi: "A 16ª Câmara Cível destacou a falta do instrumento contratual, da autorização de desconto e da prova de liberação do crédito. Considerou que a incidência das cobranças sobre verba alimentar justificava a reparação, mas reduziu o valor fixado na origem."
+resumo_predator: "A apelação do banco teve êxito parcial. O TJPR manteve a inexigibilidade, diferenciou a devolução simples da dobrada e reduziu a indenização de R$ 20 mil para R$ 5 mil. Há divergência interna quanto ao desconto de 30/03/2021. O item 2.5 da ementa inclui essa data na faixa simples e o dispositivo reproduzido na ementa a inclui na dobrada."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["prova_contratacao","desconto_beneficio"]
+  fatos_relevantes: ["ausencia_contrato","desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["nao_informado"]
+teses: [{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"prescricao_termo_inicial_rmc","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["onus_instituicao_provar_contratacao","descontos_sucessivos_e_prescricao","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "inexistente"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "mista"
+  dano_moral: "deferido"
+  processual: "Apelação do banco parcialmente provida."
+  efeitos_materiais: ["Restituição simples e em dobro conforme o período","Dano moral reduzido a R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_oficial"
+  recuperado_via: "portal_tribunal"
+  url_original: "https://portal.tjpr.jus.br/jurisprudencia/j/4100000039584091/Ac%C3%B3rd%C3%A3o-0002010-74.2025.8.16.0113"
+  url_inteiro_teor: "https://portal.tjpr.jus.br/jurisprudencia/j/4100000039584091/Ac%C3%B3rd%C3%A3o-0002010-74.2025.8.16.0113"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-03"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

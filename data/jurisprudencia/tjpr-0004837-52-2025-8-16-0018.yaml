@@ -1,0 +1,41 @@
+id: "tjpr-0004837-52-2025-8-16-0018"
+identificacao:
+  tribunal: "TJPR"
+  processo: "0004837-52.2025.8.16.0018"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Turma Recursal"
+  relator: "Douglas Marcel Peres"
+  data_julgamento: "2026-03-07"
+  data_publicacao: "2026-03-09"
+titulo: "Termo de adesão e registros digitais demonstraram a escolha do cartão"
+questao_juridica: "Os documentos da contratação indicavam que a consumidora sabia como funcionava o pagamento mínimo da fatura?"
+ratio_decidendi: "O termo identificava o produto e explicava o desconto do mínimo da fatura. A 1ª Turma Recursal avaliou a assinatura digital com fotografia e geolocalização em conjunto com a transferência para a conta da consumidora e as faturas apresentadas."
+resumo_predator: "A Turma manteve a improcedência dos pedidos. Considerou demonstrado que a consumidora conhecia a modalidade contratada e afastou o vício de consentimento, a restituição de valores e o dano moral."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["contratacao_digital","consentimento","prova_contratacao","dever_informacao"]
+  fatos_relevantes: ["contrato_claro"]
+  meio_contratacao: "digital"
+provas: ["contrato","assinatura","comprovante_transferencia","faturas"]
+teses: [{"slug":"validade_contratacao_digital","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["rastreabilidade_contratacao_digital","assinatura_como_prova_autoria","credito_em_conta_comprova_liberacao","informacao_sobre_amortizacao_e_custo"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_informado"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Recurso inominado da consumidora desprovido."
+  efeitos_materiais: ["Mantida a improcedência dos pedidos"]
+fonte:
+  natureza: "jurisprudencia_oficial"
+  recuperado_via: "portal_tribunal"
+  url_original: "https://portal.tjpr.jus.br/jurisprudencia/j/2100000036472751/Ac%C3%B3rd%C3%A3o-0004837-52.2025.8.16.0018"
+  url_inteiro_teor: "https://portal.tjpr.jus.br/jurisprudencia/j/2100000036472751/Ac%C3%B3rd%C3%A3o-0004837-52.2025.8.16.0018"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-03"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"
