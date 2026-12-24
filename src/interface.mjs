@@ -49,7 +49,7 @@ export function createInterface({ base, latest, editions, metrics }) {
 <link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg?v=aspas">
 <link rel="preload" href="${assets}/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${assets}/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${html(home)}assets/style.css?v=imprensa-1">
+<link rel="stylesheet" href="${html(home)}assets/style.css?v=imprensa-2">
 <script defer src="${assets}/site.js"></script></head>
 <body id="inicio">
 <a class="lt-skip" href="#conteudo">Ir para o conteúdo</a>
