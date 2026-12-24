@@ -7,7 +7,7 @@ import { buildEditorialRelations, legalHomeMetrics } from "./data/editorial-link
 import { createDecisionSearchText, normalizeSearch } from "../src/jurisprudencia-filter.mjs";
 import { renderDecisionEditionRelations, renderEditorialStatement, renderEditionIntegration } from "../src/editorial-components.mjs";
 
-import { createInterface } from "../src/interface.mjs";
+import { createInterface, faviconMarkup } from "../src/interface.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const CONTENT = join(ROOT, "content", "edicoes");
@@ -306,7 +306,9 @@ function renderDecisionPage(decision, thesisLabels, foundationLabels, relatedEdi
   return shell({
     section: "Jurisprudência", context: "Decisão", reading: true,
   title: `${decision.titulo} — Litigante`, description: decision.resumo_predator,
-    content: `<main class="decision-page"><a class="back" href="${BASE}/jurisprudencia/">${icon("arrow-left",16)} Jurisprudência</a>
+    content: `<main class="decision-page"><div class="lt-tools"><a class="back" href="${BASE}/jurisprudencia/">${icon("arrow-left",16)} Jurisprudência</a>
+      <button data-copy-link aria-label="Copiar link" title="Copiar link">${icon("link-2",18)}</button>
+      <button class="lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",18)}</button></div>
       <div class="edition-kicker">${escapeHtml(identification.tribunal)} · ${escapeHtml(identification.processo)}</div>
       <h1>${escapeHtml(decision.titulo)}</h1>${reviewNotice}<p class="decision-editorial-label">RESUMO EDITORIAL LITIGANTE</p><p class="edition-summary">${escapeHtml(decision.resumo_predator)}</p>
       <dl class="decision-identification">${detailItem("Tribunal", identification.tribunal)}${detailItem("Processo", identification.processo)}${detailItem("Tipo de decisão", identification.tipo_decisao, humanize)}${detailItem("Órgão julgador", identification.orgao_julgador)}${detailItem("Relator", identification.relator)}${detailItem("Data de julgamento", displayDate(identification.data_julgamento))}${detailItem("Data de publicação", displayDate(identification.data_publicacao))}</dl>
@@ -346,7 +348,9 @@ function renderThesisPage(aggregate) {
   return shell({
     section: "Teses", context: "Tese", reading: true,
   title: `${thesis.titulo} — Teses — Litigante`, description: thesis.sintese,
-    content: `<main class="entity-page"><a class="back" href="${BASE}/teses/">${icon("arrow-left",16)} Banco de Teses</a>
+    content: `<main class="entity-page"><div class="lt-tools"><a class="back" href="${BASE}/teses/">${icon("arrow-left",16)} Banco de Teses</a>
+      <button data-copy-link aria-label="Copiar link" title="Copiar link">${icon("link-2",18)}</button>
+      <button class="lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",18)}</button></div>
       <div class="edition-kicker">TESE EM ACOMPANHAMENTO</div><h1>${escapeHtml(thesis.titulo)}</h1>
       <section class="entity-intro"><div><p class="signal">QUESTÃO JURÍDICA</p><p>${escapeHtml(thesis.questao_juridica)}</p></div><div><p class="signal">SÍNTESE LITIGANTE</p><p>${escapeHtml(thesis.sintese)}</p></div></section>
       ${indicators([["Decisões", String(related.length)],["Tribunais", String(tribunals.length)],["Fundamentos usados", String(foundations.length)],["Última decisão", latest]])}
@@ -364,7 +368,9 @@ function renderFoundationPage(aggregate) {
   return shell({
     section: "Fundamentos", context: "Fundamento", reading: true,
   title: `${foundation.titulo} — Fundamentos — Litigante`, description: foundation.formulacao,
-    content: `<main class="entity-page"><a class="back" href="${BASE}/fundamentos/">${icon("arrow-left",16)} Banco de Fundamentos</a>
+    content: `<main class="entity-page"><div class="lt-tools"><a class="back" href="${BASE}/fundamentos/">${icon("arrow-left",16)} Banco de Fundamentos</a>
+      <button data-copy-link aria-label="Copiar link" title="Copiar link">${icon("link-2",18)}</button>
+      <button class="lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",18)}</button></div>
       <div class="edition-kicker">FUNDAMENTO JURÍDICO</div><h1>${escapeHtml(foundation.titulo)}</h1>
       <section class="entity-intro"><div><p class="signal">FORMULAÇÃO TÉCNICA</p><p>${escapeHtml(foundation.formulacao)}</p></div></section>
       ${indicators([["Decisões relacionadas", String(related.length)],["Teses relacionadas", String(relatedTheses.length)]])}
@@ -382,12 +388,10 @@ const legalData = await loadData(ROOT);
 await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, "assets"), { recursive: true });
 await cp(join(ROOT, "src", "style.css"), join(DIST, "assets", "style.css"));
-await cp(join(ROOT, "src", "mongarde"), join(DIST, "assets", "mongarde"), { recursive: true });
-const faviconMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
-  <rect width="96" height="96" rx="26" fill="#111318"/>
-  <path d="M21 16H58L62 23H46V69H70L76 58L82 60L78 80H18L14 74L32 69V23H18Z" fill="#ffffff"/>
-</svg>
-`;
+await cp(join(ROOT, "src", "editorial"), join(DIST, "assets", "editorial"), { recursive: true });
+for (const file of ["icons.svg", "LICENSE-lucide"]) {
+  await cp(join(ROOT, "src", "mongarde", file), join(DIST, "assets", "editorial", file));
+}
 await writeFile(join(DIST, "favicon.svg"), faviconMarkup);
 await writeFile(join(DIST, "favicon-litigante-roman.svg"), faviconMarkup);
 
@@ -423,7 +427,9 @@ for (const edition of editions) {
     section: "Edições", context: "Leitura", reading: true,
     title: `${edition.titulo} — Litigante`,
     description: edition.resumo,
-    content: `<main class="edition-page"><a class="back" href="${BASE}/#edicoes">${icon("arrow-left",16)} Todas as edições</a>
+    content: `<main class="edition-page"><div class="lt-tools"><a class="back" href="${BASE}/#edicoes">${icon("arrow-left",16)} Todas as edições</a>
+      <button data-copy-link aria-label="Copiar link" title="Copiar link">${icon("link-2",18)}</button>
+      <button class="lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",18)}</button></div>
       <div class="edition-kicker">EDIÇÃO ${escapeHtml(edition.numero)} · ${dateLabel(edition.data)} · ${escapeHtml(edition.categoria)}</div>
       <h1>${escapeHtml(edition.titulo)}</h1><p class="edition-summary">${escapeHtml(edition.resumo)}</p>
       ${renderEditionIntegration({ edition, decisionsById, thesisLabels, base: BASE, humanize })}

@@ -5,108 +5,99 @@ const html = (value = "") => String(value)
   .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
 const day = (value) => new Intl.DateTimeFormat("pt-BR", {
-  day: "2-digit", month: "short", year: "numeric", timeZone: "UTC",
+  day: "2-digit", month: "long", year: "numeric", timeZone: "UTC",
 }).format(new Date(`${value}T00:00:00Z`));
 
+// Aspas de fechamento. O mesmo desenho assina o jornal e o ícone da aba.
+const quotes = "M2 1H18V13C18 22 11 28 1 30V25C7 22 9 19 9 16H2ZM23 1H39V13C39 22 32 28 22 30V25C28 22 30 19 30 16H23Z";
+export const faviconMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+  <rect width="52" height="52" rx="9" fill="#bc3219"/>
+  <path d="${quotes}" transform="translate(6 11)" fill="#fffaf1"/>
+</svg>`;
+
+function illustration(title) {
+  if (/projeto|senado|câmara|congresso|legislat|deputad/i.test(title)) return "congresso";
+  if (/dado|biometr|digital|fraude|golpe|senha|pix|identidade/i.test(title)) return "digital";
+  if (/process|contrat|decis|ação |contest|julga|concilia|sentença|justiça|tribunal|prova/i.test(title)) return "pena";
+  return "cartoes";
+}
+
 export function createInterface({ base, latest, editions, metrics }) {
-  const assets = html(`${base}/assets/mongarde`);
+  const assets = html(`${base}/assets/editorial`);
   const icon = (name, size = 18) => `<svg class="lt-icon" width="${size}" height="${size}" aria-hidden="true" focusable="false"><use href="${assets}/icons.svg#${name}"/></svg>`;
   const links = new Map(globalMenuLinks(base));
   const latestUrl = `${base}/edicoes/${latest.slug}/`;
   const home = `${base}/`;
 
-  function navigation(section) {
-    const item = (label, glyph, count) => {
-      const href = links.get(label);
-      const current = section === label ? ' aria-current="page"' : "";
-      return `<a class="lt-nav-item" href="${html(href)}" aria-label="${html(label)}" title="${html(label)}"${current}>
-        ${icon(glyph)}<span>${html(label)}</span>${count == null ? "" : `<small>${count}</small>`}</a>`;
-    };
-    const recent = editions.slice(1, 4).map((e) => `<a class="lt-recent" href="${html(home)}edicoes/${html(e.slug)}/">
-      <span>Nº ${html(e.numero)}</span><strong>${html(e.titulo)}</strong></a>`).join("");
-    return `<div class="lt-rail" id="navigation">
-      <div class="lt-sidebar">
-        <div class="lt-identity">
-          <a aria-label="Litigante, início" href="${html(home)}">
-            <img src="${html(home)}favicon.svg" alt="" width="40" height="40">
-            <span><strong>Litigante</strong><small>Direito em perspectiva</small></span>
-          </a>
-          <button class="lt-close" aria-label="Fechar menu">${icon("x")}</button>
-        </div>
-        <nav aria-label="Principal">
-          <p>Editorial</p>
-          ${item("Edição atual", "layout-dashboard")}
-          <a class="lt-nav-item" href="${html(home)}#na-pratica" title="Na prática" aria-label="Na prática">${icon("briefcase-business")}<span>Na prática</span></a>
-          ${item("Edições", "archive", editions.length)}
-          <p>Acervo jurídico</p>
-          ${item("Jurisprudência", "landmark", metrics.decisions)}
-          ${item("Teses", "scale", metrics.theses)}
-          ${item("Fundamentos", "layers", metrics.foundations)}
-        </nav>
-        ${recent ? `<div class="lt-recents"><p>Últimas edições</p>${recent}</div>` : ""}
-        <div class="lt-info">${item("Sobre", "compass")}</div>
-      </div>
-      <button class="lt-collapse" aria-expanded="true" aria-label="Recolher menu" aria-controls="navigation">${icon("chevron-left", 15)}</button>
-    </div>`;
+  const brand = `<a class="lt-brand" aria-label="Litigante, início" href="${html(home)}">
+    <svg viewBox="0 0 40 31" aria-hidden="true" width="40" height="31"><path d="${quotes}" fill="currentColor"/></svg>Litigante</a>`;
+
+  function navigation(section, expanded = false) {
+    const counts = { "Edições": editions.length, "Jurisprudência": metrics.decisions, "Teses": metrics.theses, "Fundamentos": metrics.foundations };
+    const items = [...links];
+    if (expanded) items.splice(1, 0, ["Na prática", home + "#na-pratica"]);
+    return items.map(([label, href]) => `<a class="lt-nav-item" href="${html(href)}"${section === label ? ' aria-current="page"' : ""}>${html(label)}${expanded && counts[label] != null ? `<small>${counts[label]}</small>` : ""}</a>`).join("");
   }
 
-  function shell({ title, description, section = "Edição atual", context = "Painel editorial", content, script = "", reading = false }) {
-    const isHome = section === "Edição atual";
+  function shell({ title, description, section = "Edição atual", content, script = "", reading = false }) {
+    const recent = editions.slice(0, 3).map((e) => `<a class="lt-recent" href="${html(home)}edicoes/${html(e.slug)}/">
+      <span>Nº ${html(e.numero)}</span><strong>${html(e.titulo)}</strong></a>`).join("");
     return `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${html(title)}</title><meta name="description" content="${html(description)}">
-<script>try{const t=localStorage.getItem('litigante-theme')||localStorage.getItem('predator-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(localStorage.getItem('litigante-mini')==='1')document.documentElement.classList.add('lt-mini')}catch{}</script>
-<link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg">
-<link rel="preload" href="${assets}/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${assets}/styles.css">
-<link rel="stylesheet" href="${assets}/kit.css">
-<link rel="stylesheet" href="${html(home)}assets/style.css?v=mongarde-2">
+<script>try{const t=localStorage.getItem('litigante-theme')||localStorage.getItem('predator-theme');if(t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg?v=aspas">
+<link rel="preload" href="${assets}/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${assets}/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${html(home)}assets/style.css?v=imprensa-1">
 <script defer src="${assets}/site.js"></script></head>
-<body>
+<body id="inicio">
 <a class="lt-skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="lt-shell">
-  ${navigation(section)}
-  <div class="lt-overlay"></div>
-  <div class="lt-main" id="conteudo">
-    <header class="lt-top">
-      <button class="lt-open topbar-circle-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">${icon("menu")}</button>
-      <div class="lt-heading"><a class="lt-mobile-home" href="${html(home)}">Litigante</a><span class="titulo-tela">${html(context)}</span>
-      ${isHome ? `<time class="topbar-pill-date" datetime="${html(latest.data)}">${icon("calendar-days",15)}${day(latest.data)}</time>` : ""}</div>
-      <div class="topbar-theme-pill" role="group" aria-label="Aparência">
-      ${[["dark","moon","Tema escuro"],["light","sun","Tema claro"]].map(([theme, glyph, label]) => `<button class="topbar-theme-btn" data-theme-choice="${theme}" aria-label="${label}" title="${label}">${icon(glyph,16)}</button>`).join("")}
-      </div>
-      <div class="lt-actions">
-        <button type="button" class="topbar-circle-btn" data-copy-link title="Copiar link" aria-label="Copiar link">${icon("link-2",19)}</button>
-        ${reading ? `<button class="topbar-circle-btn lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",17)}</button>` : ""}
-        <a class="lt-btn lt-search" href="${html(links.get("Edições"))}" aria-label="Buscar edições">${icon("search",16)}<span>Buscar edições</span></a>
-      </div>
-    </header>
-    ${reading ? '<div class="lt-progress" aria-hidden="true"></div>' : ""}
-    ${content}
-    <footer class="lt-bottom"><span>Litigante</span><p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p>
-    <a href="#conteudo" aria-label="Voltar ao topo" title="Voltar ao topo">${icon("arrow-up")}</a></footer>
+<header class="lt-top">
+  <div class="lt-masthead lt-width">
+    ${brand}
+    <nav aria-label="Principal">${navigation(section)}</nav>
+    <div class="lt-actions">
+      <a class="lt-search" href="${html(links.get("Edições"))}" aria-label="Buscar edições" title="Buscar edições">${icon("search",21)}</a>
+      <button class="lt-theme" aria-label="Alternar tema">${icon("moon",20)}${icon("sun",21)}</button>
+      <button class="lt-open" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation" aria-haspopup="dialog">${icon("menu",24)}</button>
+    </div>
   </div>
+  ${reading ? '<div class="lt-progress" aria-hidden="true"></div>' : ""}
+</header>
+<dialog id="navigation" aria-label="Menu do Litigante">
+  <div class="lt-menu-head">${brand}<button class="lt-close" aria-label="Fechar menu" autofocus>${icon("x",24)}</button></div>
+  <nav aria-label="Todas as seções">${navigation(section,true)}</nav>
+  <p class="signal">Últimas edições</p>${recent}
+  <button class="lt-copy" data-copy-link>${icon("link-2",17)}Copiar link desta página</button>
+</dialog>
+<div class="lt-width" id="conteudo" tabindex="-1">
+  ${content}
+  <footer class="lt-bottom">${brand}<p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p>
+    <a href="#inicio" aria-label="Voltar ao topo" title="Voltar ao topo">${icon("arrow-up",20)}</a>
+  </footer>
 </div>
 <div class="lt-toast" role="status"></div>
 ${script}</body></html>`;
   }
 
   function cover(news) {
-    return `<section class="ci lt-cover" id="edicao-atual">
+    return `<section class="lt-cover" id="edicao-atual">
       <div class="lt-feature">
         <div class="lt-lead">
-          <div class="lt-meta"><span class="lt-issue">Edição nº ${html(latest.numero)}</span><span>${html(latest.categoria)}</span></div>
-          <h1 class="ci-titulo">${html(latest.titulo)}</h1>
+          <div class="lt-meta"><span class="lt-issue">Edição nº ${html(latest.numero)}</span><time datetime="${html(latest.data)}">${day(latest.data)}</time></div>
+          <h1><a href="${html(latestUrl)}">${html(latest.titulo)}</a></h1>
           <p>${html(latest.resumo)}</p>
-          <div class="lt-read"><a class="lt-btn" href="${html(latestUrl)}">Ler edição completa ${icon("arrow-right",17)}</a>
-          <span>${icon("clock-3",15)}${html(latest.tempo_leitura)} de leitura</span></div>
+          <div class="lt-read"><a class="lt-btn" href="${html(latestUrl)}">Ler edição completa ${icon("arrow-right",19)}</a>
+          <span>${icon("clock-3",16)}${html(latest.tempo_leitura)} de leitura</span></div>
         </div>
-        <div class="lt-art"><img alt="" src="${assets}/balanca.webp" width="824" height="824" fetchpriority="high"></div>
+        <a class="lt-art" href="${html(latestUrl)}" tabindex="-1" aria-hidden="true"><img alt="" src="${assets}/capa.webp" width="1300" height="867" fetchpriority="high"></a>
       </div>
-      ${news.length ? `<div class="lt-digest" role="group" aria-label="Notícias desta edição">
-        ${news.map((n) => `<a class="ci-cartao lt-news" href="${html(latestUrl)}#noticia-${html(n.number)}">
-          <div><span>${html(n.number)}</span><small>${html(n.source.split(",")[0])}</small>${icon("arrow-up-right",17)}</div>
-          <h2>${html(n.title)}</h2>
+      ${news.length ? `<div class="lt-edition-head"><h2>Nesta edição</h2><span>${html(latest.categoria)}</span></div>
+      <div class="lt-digest" role="group" aria-label="Notícias desta edição">
+        ${news.map((n) => `<a class="lt-news" href="${html(latestUrl)}#noticia-${html(n.number)}">
+          <span class="lt-thumb thumb-${illustration(n.title)}" aria-hidden="true"></span>
+          <div><small>${html(n.source.split(",")[0])}</small><h3>${html(n.title)}</h3></div>
         </a>`).join("")}</div>` : ""}
     </section>`;
   }
