@@ -1,0 +1,7 @@
+slug: "aplicacao_teto_juros_consignado"
+titulo: "Aplicação do teto de juros do consignado"
+questao_juridica: "Cabe limitar os juros do cartão ao teto invocado para o empréstimo consignado comum?"
+sintese: "O enquadramento da operação vem antes da comparação de taxas. Nos casos em que o tribunal manteve o cartão, a alegação de juros excessivos exigiu identificar o limite aplicável à modalidade efetivamente contratada."
+produtos: ["cartao_credito_consignado","rcc"]
+fundamentos: ["limite_juros_por_produto"]
+status: "ativo"

@@ -2,7 +2,10 @@ import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
-import { searchTjdf, reviewedDecision } from "../../src/ingestion/adapters/tjdft-public-api.mjs";
+import { searchTjdf, reviewedDecision, buildTjdfDecisionUrl } from "../../src/ingestion/adapters/tjdft-public-api.mjs";
+
+import { examine, isRestricted } from "../../src/ingestion/classification/catalog-review.mjs";
+import { analyzeCatalog } from "./analyze-catalog.mjs";
 
 const root = fileURLToPath(new URL("../..", import.meta.url));
 const directory = join(root, "data", "jurisprudencia");
@@ -78,6 +81,7 @@ function analyze(decision, ementa) {
   return decision;
 }
 
+const observed = new Map();
 let enriched = 0;
 for (const file of (await readdir(directory)).filter((name) => name.startsWith("tjdft-") && name.endsWith(".yaml"))) {
   const path = join(directory, file);
@@ -85,10 +89,14 @@ for (const file of (await readdir(directory)).filter((name) => name.startsWith("
   if (reviewedDecision(decision)) continue;
   if (decision.fonte?.recuperado_via !== "portal_tribunal" || (decision.ratio_decidendi && !decision.provas?.includes("nao_informado"))) continue;
   const response = await searchTjdf({ query: decision.identificacao.processo, tamanho: 5 });
-  const record = response.records.find((item) => item.processo === decision.identificacao.processo);
-  if (!record?.ementa || clean(record.ementa).length < 500) throw new Error(`Ementa estruturada não recuperada: ${decision.id}`);
+  const record = response.records.find((item) => item.processo === decision.identificacao.processo
+    && buildTjdfDecisionUrl(item) === decision.fonte.url_inteiro_teor);
+  if (!record?.ementa || clean(record.ementa).length < 500 || isRestricted(decision, record)) {
+    throw new Error("Não foi possível confirmar a ementa pública para análise. Coleta interrompida.");
+  }
   const before = structuredClone(decision);
   const after = analyze(decision, record.ementa);
+  observed.set(after.id, examine(after, record));
   const previousDate = before.revisao?.analisado_em;
   if (previousDate && YAML.stringify(before) === YAML.stringify({
     ...after, revisao: { ...after.revisao, analisado_em: previousDate },
@@ -97,3 +105,4 @@ for (const file of (await readdir(directory)).filter((name) => name.startsWith("
   enriched++;
 }
 console.log(`Enriquecidos ${enriched} acórdãos oficiais do TJDFT.`);
+await analyzeCatalog({ observed, source: "tjdft" });

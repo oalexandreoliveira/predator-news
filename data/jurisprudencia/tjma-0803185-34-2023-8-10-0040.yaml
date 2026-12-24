@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["ausencia_contrato","saque_unico"]
   meio_contratacao: "nao_informado"
 provas: ["faturas"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
-fundamentos: ["ausencia_uso_cartao_indicio_vicio","conservacao_negocio_com_reequilibrio","primazia_realidade_economica_operacao","saque_unico_indicio_mutuo","dano_moral_exige_repercussao_concreta"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"},{"slug":"recalculo_juros_emprestimo_consignado","status":"acolhida"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","conservacao_negocio_com_reequilibrio","primazia_realidade_economica_operacao","saque_unico_indicio_mutuo","dano_moral_exige_repercussao_concreta","juros_da_modalidade_reconhecida","deducao_prestacoes_pagas"]
 resultado:
   contrato: "convertido"
   conversao: "deferida"

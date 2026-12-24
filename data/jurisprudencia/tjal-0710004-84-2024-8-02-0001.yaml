@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["nao_informado"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
-fundamentos: ["ausencia_uso_cartao_indicio_vicio","informacao_sobre_amortizacao_e_custo","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"recalculo_juros_emprestimo_consignado","status":"acolhida"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","informacao_sobre_amortizacao_e_custo","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio","juros_da_modalidade_reconhecida"]
 resultado:
   contrato: "anulado"
   conversao: "nao_informado"

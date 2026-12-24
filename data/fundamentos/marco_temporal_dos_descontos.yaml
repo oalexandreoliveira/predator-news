@@ -1,0 +1,7 @@
+slug: "marco_temporal_dos_descontos"
+titulo: "Data de cada desconto e regime de devolução"
+formulacao: "Quando o dispositivo distingue períodos, a data de cada desconto orienta a aplicação da restituição simples ou dobrada. A inclusão do próprio dia de corte exige conferir o comando de cada decisão."
+temas: ["desconto_beneficio"]
+produtos: ["cartao_credito_consignado","rmc"]
+base_normativa: []
+status: "ativo"

@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["contrato","assinatura"]
-teses: [{"slug":"abusividade_rmc_perpetuidade_divida","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
-fundamentos: ["autenticidade_nao_equivale_consentimento","desconto_minimo_sem_amortizacao_adequada","informacao_sobre_amortizacao_e_custo","desconto_indevido_em_beneficio"]
+teses: [{"slug":"abusividade_rmc_perpetuidade_divida","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"restituicao_por_periodo_dos_descontos","status":"acolhida"}]
+fundamentos: ["autenticidade_nao_equivale_consentimento","desconto_minimo_sem_amortizacao_adequada","informacao_sobre_amortizacao_e_custo","desconto_indevido_em_beneficio","marco_temporal_dos_descontos"]
 resultado:
   contrato: "anulado"
   conversao: "nao_aplicavel"

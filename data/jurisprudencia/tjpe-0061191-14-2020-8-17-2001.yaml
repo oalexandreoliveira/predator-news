@@ -32,10 +32,14 @@ teses:
     status: acolhida
   - slug: integracao_revisao_desvantagem_exagerada
     status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
 fundamentos:
   - informacao_sobre_amortizacao_e_custo
   - controle_desvantagem_exagerada
   - conservacao_negocio_com_reequilibrio
+  - credito_comprovado_para_compensacao
+  - saldo_liquido_apos_compensacao
 resultado:
   contrato: convertido
   conversao: deferida

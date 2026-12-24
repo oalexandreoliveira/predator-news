@@ -1,0 +1,7 @@
+slug: "restituicao_por_periodo_dos_descontos"
+titulo: "Devolução simples e em dobro por período"
+questao_juridica: "Quais descontos entram em cada faixa de restituição definida no julgamento?"
+sintese: "Alguns julgados separam a restituição simples da dobrada pela data de cada desconto. Os marcos e o tratamento do dia de transição variam. Para calcular a devolução, é preciso confrontar o extrato com o dispositivo."
+produtos: ["cartao_credito_consignado","rmc"]
+fundamentos: ["marco_temporal_dos_descontos","prova_das_parcelas_no_cumprimento"]
+status: "ativo"

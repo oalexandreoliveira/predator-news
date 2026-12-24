@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["ausencia_contrato","desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["faturas"]
-teses: [{"slug":"prescricao_termo_inicial_rmc","status":"acolhida"},{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
-fundamentos: ["descontos_sucessivos_e_prescricao","onus_instituicao_provar_contratacao","desconto_indevido_em_beneficio"]
+teses: [{"slug":"prescricao_termo_inicial_rmc","status":"acolhida"},{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"restituicao_por_periodo_dos_descontos","status":"acolhida"}]
+fundamentos: ["descontos_sucessivos_e_prescricao","onus_instituicao_provar_contratacao","desconto_indevido_em_beneficio","marco_temporal_dos_descontos","prova_das_parcelas_no_cumprimento"]
 resultado:
   contrato: "inexistente"
   conversao: "nao_aplicavel"

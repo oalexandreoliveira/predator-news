@@ -1,0 +1,7 @@
+slug: "compensacao_do_credito_recebido"
+titulo: "Compensação do crédito recebido"
+questao_juridica: "O banco pode abater da restituição o valor que chegou à conta do consumidor?"
+sintese: "A invalidação do cartão deixa em aberto quanto foi efetivamente entregue ao consumidor. Há decisões que autorizam o abatimento após prova em liquidação e outras que o afastam porque a transferência não foi vinculada ao contrato."
+produtos: ["cartao_credito_consignado","rmc"]
+fundamentos: ["credito_comprovado_para_compensacao","saldo_liquido_apos_compensacao"]
+status: "ativo"

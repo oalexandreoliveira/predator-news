@@ -41,8 +41,9 @@ export function matchesDecision(record, { query = "", tribunal = "", produto = "
     && (!tribunal || record.tribunal === tribunal)
     && (!produto || record.produtos.includes(produto))
     && (!tema || record.temas.includes(tema))
-    && (!tese || record.teses.includes(tese))
-    && (!statusTese || record.statusTese.includes(statusTese));
+    && (tese
+      ? record.teses.some((slug, i) => slug === tese && (!statusTese || record.statusTese[i] === statusTese))
+      : !statusTese || record.statusTese.includes(statusTese));
 }
 
 export function filterDecisions(decisions, filters = {}) {

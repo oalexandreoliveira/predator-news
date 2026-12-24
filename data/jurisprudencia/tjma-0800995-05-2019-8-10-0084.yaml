@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["contrato","assinatura"]
-teses: [{"slug":"forca_probatoria_assinatura","status":"acolhida"},{"slug":"fraude_inexistencia_contratacao","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
-fundamentos: ["assinatura_como_prova_autoria","onus_instituicao_provar_contratacao"]
+teses: [{"slug":"forca_probatoria_assinatura","status":"acolhida"},{"slug":"fraude_inexistencia_contratacao","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"},{"slug":"conversao_sem_pedido_expresso","status":"rejeitada"}]
+fundamentos: ["assinatura_como_prova_autoria","onus_instituicao_provar_contratacao","congruencia_com_os_pedidos"]
 resultado:
   contrato: "mantido"
   conversao: "indeferida"

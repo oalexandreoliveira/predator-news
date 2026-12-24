@@ -34,12 +34,15 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: rejeitada
+  - slug: prova_vinculada_a_operacao
+    status: rejeitada
 fundamentos:
   - autenticidade_nao_equivale_consentimento
   - rastreabilidade_contratacao_digital
   - onus_instituicao_provar_contratacao
   - dano_moral_exige_repercussao_concreta
   - desconto_indevido_em_beneficio
+  - correspondencia_instrumento_operacao
 resultado:
   contrato: inexistente
   conversao: nao_informado

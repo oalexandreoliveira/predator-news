@@ -33,11 +33,14 @@ teses:
     status: acolhida
   - slug: repeticao_indebito_descontos
     status: parcialmente_acolhida
+  - slug: restituicao_por_periodo_dos_descontos
+    status: acolhida
 fundamentos:
   - informacao_sobre_amortizacao_e_custo
   - dever_informacao_qualificado
   - restituicao_conforme_boa_fe_objetiva
   - hipervulnerabilidade_consumidor_idoso
+  - marco_temporal_dos_descontos
 resultado:
   contrato: convertido
   conversao: deferida

@@ -1,0 +1,7 @@
+slug: "prova_vinculada_a_operacao"
+titulo: "Vínculo da prova com a operação contestada"
+questao_juridica: "O instrumento ou registro apresentado pelo banco identifica a operação que gerou o desconto?"
+sintese: "Um contrato de outra operação ou uma fotografia sem ligação verificável com a adesão podem ser insuficientes. Em sentido diverso, a impugnação pode ser afastada quando os documentos individualizam o aceite que está em discussão."
+produtos: ["cartao_credito_consignado","rcc","rmc"]
+fundamentos: ["correspondencia_instrumento_operacao","vinculo_registro_digital_adesao"]
+status: "ativo"

@@ -36,9 +36,12 @@ teses:
     status: acolhida
   - slug: fraude_inexistencia_contratacao
     status: rejeitada
+  - slug: prova_vinculada_a_operacao
+    status: acolhida
 fundamentos:
   - rastreabilidade_contratacao_digital
   - assinatura_como_prova_autoria
+  - vinculo_registro_digital_adesao
 resultado:
   contrato: mantido
   conversao: indeferida

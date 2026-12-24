@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["contrato","faturas"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
-fundamentos: ["ausencia_uso_cartao_indicio_vicio","desconto_minimo_sem_amortizacao_adequada","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"compensacao_do_credito_recebido","status":"acolhida"},{"slug":"restituicao_por_periodo_dos_descontos","status":"acolhida"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","desconto_minimo_sem_amortizacao_adequada","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio","credito_comprovado_para_compensacao","saldo_liquido_apos_compensacao","marco_temporal_dos_descontos"]
 resultado:
   contrato: "anulado"
   conversao: "nao_aplicavel"

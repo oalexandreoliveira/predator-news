@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["nao_informado"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
-fundamentos: ["dever_informacao_qualificado","desconto_indevido_em_beneficio","primazia_realidade_economica_operacao"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"compensacao_do_credito_recebido","status":"acolhida"}]
+fundamentos: ["dever_informacao_qualificado","desconto_indevido_em_beneficio","primazia_realidade_economica_operacao","credito_comprovado_para_compensacao","saldo_liquido_apos_compensacao"]
 resultado:
   contrato: "anulado"
   conversao: "indeferida"

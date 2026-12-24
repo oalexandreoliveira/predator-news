@@ -35,11 +35,14 @@ teses:
     status: rejeitada
   - slug: repeticao_indebito_descontos
     status: rejeitada
+  - slug: prova_vinculada_a_operacao
+    status: rejeitada
 fundamentos:
   - onus_instituicao_provar_contratacao
   - rastreabilidade_contratacao_digital
   - desconto_indevido_em_beneficio
   - restituicao_conforme_boa_fe_objetiva
+  - vinculo_registro_digital_adesao
 resultado:
   contrato: inexistente
   conversao: nao_aplicavel

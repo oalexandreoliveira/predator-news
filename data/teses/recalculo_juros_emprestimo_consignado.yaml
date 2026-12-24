@@ -1,0 +1,7 @@
+slug: "recalculo_juros_emprestimo_consignado"
+titulo: "Recálculo dos juros e do saldo devedor"
+questao_juridica: "Qual taxa deve substituir os encargos do cartão e como descontar o que já foi pago?"
+sintese: "Na revisão da dívida, o tribunal pode adotar os juros de mercado do consignado comum e deduzir as prestações pagas. A extensão do recálculo depende do período atingido pela falha de informação e do critério definido no julgamento."
+produtos: ["cartao_credito_consignado","rmc"]
+fundamentos: ["juros_da_modalidade_reconhecida","deducao_prestacoes_pagas"]
+status: "ativo"

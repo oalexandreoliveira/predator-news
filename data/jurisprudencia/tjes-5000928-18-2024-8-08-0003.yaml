@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["historico_uso"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
-fundamentos: ["primazia_realidade_economica_operacao","ausencia_uso_cartao_indicio_vicio","dever_informacao_qualificado","restituicao_conforme_boa_fe_objetiva"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"compensacao_do_credito_recebido","status":"acolhida"},{"slug":"reducao_indenizacao_dano_moral","status":"acolhida"}]
+fundamentos: ["primazia_realidade_economica_operacao","ausencia_uso_cartao_indicio_vicio","dever_informacao_qualificado","restituicao_conforme_boa_fe_objetiva","saldo_liquido_apos_compensacao","proporcionalidade_do_valor_indenizatorio"]
 resultado:
   contrato: "anulado"
   conversao: "nao_informado"

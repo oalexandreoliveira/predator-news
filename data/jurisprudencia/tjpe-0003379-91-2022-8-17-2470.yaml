@@ -35,10 +35,13 @@ teses:
     status: acolhida
   - slug: prescricao_termo_inicial_rmc
     status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
 fundamentos:
   - descontos_sucessivos_e_prescricao
   - restituicao_conforme_boa_fe_objetiva
   - controle_desvantagem_exagerada
+  - saldo_liquido_apos_compensacao
 resultado:
   contrato: convertido
   conversao: deferida

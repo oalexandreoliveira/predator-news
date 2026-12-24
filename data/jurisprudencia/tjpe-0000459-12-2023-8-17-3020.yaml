@@ -39,10 +39,17 @@ teses:
     status: acolhida
   - slug: repeticao_indebito_descontos
     status: parcialmente_acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: restituicao_por_periodo_dos_descontos
+    status: acolhida
 fundamentos:
   - uso_reiterado_cartao_indicio_consentimento
   - restituicao_conforme_boa_fe_objetiva
   - credito_em_conta_comprova_liberacao
+  - credito_comprovado_para_compensacao
+  - saldo_liquido_apos_compensacao
+  - marco_temporal_dos_descontos
 resultado:
   contrato: convertido
   conversao: deferida

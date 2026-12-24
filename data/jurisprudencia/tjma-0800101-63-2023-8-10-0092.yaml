@@ -17,8 +17,8 @@ contexto:
   fatos_relevantes: ["desconto_beneficio"]
   meio_contratacao: "nao_informado"
 provas: ["nao_informado"]
-teses: [{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
-fundamentos: ["dever_informacao_qualificado","conservacao_negocio_com_reequilibrio","dano_moral_exige_repercussao_concreta","restituicao_conforme_boa_fe_objetiva"]
+teses: [{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"},{"slug":"restituicao_por_periodo_dos_descontos","status":"acolhida"},{"slug":"recalculo_juros_emprestimo_consignado","status":"acolhida"}]
+fundamentos: ["dever_informacao_qualificado","conservacao_negocio_com_reequilibrio","dano_moral_exige_repercussao_concreta","restituicao_conforme_boa_fe_objetiva","marco_temporal_dos_descontos","deducao_prestacoes_pagas"]
 resultado:
   contrato: "convertido"
   conversao: "deferida"

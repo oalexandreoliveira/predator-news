@@ -1,0 +1,7 @@
+slug: "deducao_prestacoes_pagas"
+titulo: "Dedução das prestações no recálculo"
+formulacao: "Ao reconstruir o saldo devedor, os pagamentos anteriores amortizam a dívida recalculada. Somente depois desse abatimento se verifica se há excesso a restituir."
+temas: ["desconto_beneficio","juros_abusivos"]
+produtos: ["cartao_credito_consignado"]
+base_normativa: []
+status: "ativo"

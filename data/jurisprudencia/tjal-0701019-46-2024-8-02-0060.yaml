@@ -18,8 +18,8 @@ contexto:
   meio_contratacao: "nao_informado"
   perfis_consumidor: ["idoso","aposentado_pensionista","analfabeto"]
 provas: ["contrato","assinatura_rogo","faturas","comprovante_transferencia"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"hipervulnerabilidade_consumidor_idoso","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"validade_contratacao_analfabeto","status":"rejeitada"}]
-fundamentos: ["dever_informacao_qualificado","formalidades_contratacao_analfabeto","hipervulnerabilidade_consumidor_idoso","ausencia_uso_cartao_indicio_vicio","primazia_realidade_economica_operacao"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"hipervulnerabilidade_consumidor_idoso","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"validade_contratacao_analfabeto","status":"rejeitada"},{"slug":"compensacao_do_credito_recebido","status":"acolhida"}]
+fundamentos: ["dever_informacao_qualificado","formalidades_contratacao_analfabeto","hipervulnerabilidade_consumidor_idoso","ausencia_uso_cartao_indicio_vicio","primazia_realidade_economica_operacao","credito_comprovado_para_compensacao"]
 resultado:
   contrato: "anulado"
   conversao: "nao_aplicavel"

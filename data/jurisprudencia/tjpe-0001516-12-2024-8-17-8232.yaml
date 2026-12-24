@@ -40,10 +40,14 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
 fundamentos:
   - autenticidade_nao_equivale_consentimento
   - restituicao_conforme_boa_fe_objetiva
   - dever_informacao_qualificado
+  - credito_comprovado_para_compensacao
+  - saldo_liquido_apos_compensacao
 resultado:
   contrato: convertido
   conversao: deferida

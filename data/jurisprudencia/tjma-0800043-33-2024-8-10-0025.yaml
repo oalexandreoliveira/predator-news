@@ -18,8 +18,8 @@ contexto:
   meio_contratacao: "nao_informado"
   perfis_consumidor: ["aposentado_pensionista"]
 provas: ["contrato"]
-teses: [{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
-fundamentos: ["onus_instituicao_provar_contratacao","desconto_indevido_em_beneficio"]
+teses: [{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"prova_vinculada_a_operacao","status":"rejeitada"}]
+fundamentos: ["onus_instituicao_provar_contratacao","desconto_indevido_em_beneficio","correspondencia_instrumento_operacao"]
 resultado:
   contrato: "anulado"
   conversao: "nao_aplicavel"

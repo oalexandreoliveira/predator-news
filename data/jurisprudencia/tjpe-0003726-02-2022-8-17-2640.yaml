@@ -41,11 +41,14 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: rejeitada
+  - slug: restituicao_por_periodo_dos_descontos
+    status: acolhida
 fundamentos:
   - descontos_sucessivos_e_prescricao
   - uso_reiterado_cartao_indicio_consentimento
   - informacao_sobre_amortizacao_e_custo
   - restituicao_conforme_boa_fe_objetiva
+  - marco_temporal_dos_descontos
 resultado:
   contrato: convertido
   conversao: deferida

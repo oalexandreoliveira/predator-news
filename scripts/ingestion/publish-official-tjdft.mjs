@@ -4,6 +4,8 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { searchTjdf, buildTjdfDecisionUrl, readTjdft, reviewedDecision } from '../../src/ingestion/adapters/tjdft-public-api.mjs';
 
+import { isRestricted } from '../../src/ingestion/classification/catalog-review.mjs';
+
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const DATA_DIR = join(ROOT, 'data', 'jurisprudencia');
 const DEFAULT_TERMS = ['cartão de crédito consignado', 'RMC', 'RCC', 'reserva de margem consignável', 'dever de informação', 'vício de consentimento', 'fraude bancária', 'seguro prestamista'];
@@ -38,6 +40,7 @@ export function classifyOfficialRecord(record) {
 }
 
 export function recordToDecision(record, { consultedAt = today() } = {}) {
+  if (isRestricted(null, record)) return null;
   const processo = String(record?.processo ?? '').trim();
   const url = buildTjdfDecisionUrl(record);
   const fullText = String(record?.inteiroTeor ?? record?.ementa ?? '').trim();
@@ -94,5 +97,7 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 1) });
-  console.log(JSON.stringify(result, null, 2));
+  console.log(JSON.stringify({
+    discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run,
+  }));
 }
