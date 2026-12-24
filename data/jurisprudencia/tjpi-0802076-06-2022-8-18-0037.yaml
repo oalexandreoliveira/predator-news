@@ -63,3 +63,8 @@ questao_juridica: O julgamento examinou se a prova do caso demonstra
   positivo, de forma simples ou em dobro; se os descontos e as circunstâncias da
   contratação configuram dano moral indenizável; se a idade e a condição
   concreta do consumidor exigem proteção informacional e probatória reforçada.
+revisao:
+  status: confirmada_por_humano
+  analisado_em: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira

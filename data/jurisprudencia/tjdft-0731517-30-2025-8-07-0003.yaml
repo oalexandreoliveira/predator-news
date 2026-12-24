@@ -61,7 +61,7 @@ ratio_decidendi: O TJDFT reconheceu a regularidade da contratação porque
   considerou determinantes os registros eletrônicos e a biometria, avaliados em
   conjunto com o dever de informação e a transparência da modalidade.
 revisao:
-  status: automatizada_pendente_revisao_humana
+  status: confirmada_por_humano
   analisado_em: 2026-11-06
-  revisado_em: null
-  revisor: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira

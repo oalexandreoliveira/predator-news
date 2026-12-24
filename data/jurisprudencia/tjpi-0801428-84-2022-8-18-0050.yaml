@@ -61,3 +61,8 @@ questao_juridica: O julgamento examinou se a prova do caso demonstra
   circunstâncias da contratação configuram dano moral indenizável; se o crédito
   recebido ou o saque realizado comprova a contratação e qual modalidade
   econômica foi efetivamente pactuada.
+revisao:
+  status: confirmada_por_humano
+  analisado_em: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira

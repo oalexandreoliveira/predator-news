@@ -52,3 +52,8 @@ questao_juridica: O julgamento examinou se a prova do caso demonstra
   a instituição comprovou a existência e a autoria do contrato que originou os
   descontos; se os descontos indevidos devem ser restituídos e, em caso
   positivo, de forma simples ou em dobro.
+revisao:
+  status: confirmada_por_humano
+  analisado_em: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira

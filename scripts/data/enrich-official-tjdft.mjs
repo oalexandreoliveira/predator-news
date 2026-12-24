@@ -1,9 +1,10 @@
 import { readFile, readdir, writeFile } from "node:fs/promises";
-import { join, resolve } from "node:path";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import YAML from "yaml";
-import { searchTjdf } from "../../src/ingestion/adapters/tjdft-public-api.mjs";
+import { searchTjdf, reviewedDecision } from "../../src/ingestion/adapters/tjdft-public-api.mjs";
 
-const root = resolve(new URL("../..", import.meta.url).pathname.replace(/^\/(.:)/, "$1"));
+const root = fileURLToPath(new URL("../..", import.meta.url));
 const directory = join(root, "data", "jurisprudencia");
 const fold = (value) => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const clean = (value) => String(value || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -81,11 +82,18 @@ let enriched = 0;
 for (const file of (await readdir(directory)).filter((name) => name.startsWith("tjdft-") && name.endsWith(".yaml"))) {
   const path = join(directory, file);
   const decision = YAML.parse(await readFile(path, "utf8"));
+  if (reviewedDecision(decision)) continue;
   if (decision.fonte?.recuperado_via !== "portal_tribunal" || (decision.ratio_decidendi && !decision.provas?.includes("nao_informado"))) continue;
   const response = await searchTjdf({ query: decision.identificacao.processo, tamanho: 5 });
   const record = response.records.find((item) => item.processo === decision.identificacao.processo);
   if (!record?.ementa || clean(record.ementa).length < 500) throw new Error(`Ementa estruturada não recuperada: ${decision.id}`);
-  await writeFile(path, YAML.stringify(analyze(decision, record.ementa)), "utf8");
+  const before = structuredClone(decision);
+  const after = analyze(decision, record.ementa);
+  const previousDate = before.revisao?.analisado_em;
+  if (previousDate && YAML.stringify(before) === YAML.stringify({
+    ...after, revisao: { ...after.revisao, analisado_em: previousDate },
+  })) continue;
+  await writeFile(path, YAML.stringify(after), "utf8");
   enriched++;
 }
 console.log(`Enriquecidos ${enriched} acórdãos oficiais do TJDFT.`);

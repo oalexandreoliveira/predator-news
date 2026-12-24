@@ -1,8 +1,8 @@
-import { readdir, writeFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { searchTjdf, buildTjdfDecisionUrl } from '../../src/ingestion/adapters/tjdft-public-api.mjs';
+import { searchTjdf, buildTjdfDecisionUrl, readTjdft, reviewedDecision } from '../../src/ingestion/adapters/tjdft-public-api.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const DATA_DIR = join(ROOT, 'data', 'jurisprudencia');
@@ -61,9 +61,10 @@ export function recordToDecision(record, { consultedAt = today() } = {}) {
 }
 
 async function verifyOfficial(url, fetchImpl) {
-  const response = await fetchImpl(url, { headers: { accept: 'text/html,application/pdf,*/*' } });
-  if (!response.ok) return false;
-  return (await response.arrayBuffer()).byteLength >= 256;
+  return readTjdft(url, { headers: { accept: 'text/html,application/pdf,*/*' } }, async response => {
+    if (!response.ok) return false;
+    return (await response.arrayBuffer()).byteLength >= 256;
+  }, { fetchImpl });
 }
 
 export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, maxPages = 1, fetchImpl = globalThis.fetch, dryRun = false, refreshExisting = false } = {}) {
@@ -76,6 +77,10 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
   }
   const published = [], blocked = [];
   for (const [id, { decision }] of records) {
+    if (existing.has(id) && reviewedDecision(YAML.parse(await readFile(join(DATA_DIR, id + '.yaml'), 'utf8')))) {
+      blocked.push({ id, reason: 'reviewed_record_preserved' });
+      continue;
+    }
     if (!await verifyOfficial(decision.fonte.url_inteiro_teor, fetchImpl)) { blocked.push({ id, reason: 'official_full_text_unreachable_or_empty' }); continue; }
     if (!dryRun) await writeFile(join(DATA_DIR, `${id}.yaml`), YAML.stringify(decision), 'utf8');
     published.push(id);

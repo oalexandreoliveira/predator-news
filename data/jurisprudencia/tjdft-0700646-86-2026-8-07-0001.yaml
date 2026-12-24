@@ -75,7 +75,7 @@ ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
   avaliados em conjunto com o dever de informação e a transparência da
   modalidade.
 revisao:
-  status: automatizada_pendente_revisao_humana
+  status: confirmada_por_humano
   analisado_em: 2026-08-30
-  revisado_em: null
-  revisor: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira

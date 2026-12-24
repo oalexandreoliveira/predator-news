@@ -54,3 +54,8 @@ questao_juridica: O julgamento examinou se a prova do caso demonstra
   a contratação observou as cautelas necessárias para demonstrar a manifestação
   de vontade da pessoa analfabeta; se os descontos e as circunstâncias da
   contratação configuram dano moral indenizável.
+revisao:
+  status: confirmada_por_humano
+  analisado_em: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira

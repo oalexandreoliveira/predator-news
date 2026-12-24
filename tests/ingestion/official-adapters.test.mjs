@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildDatajudDiscoveryQuery, buildDatajudEndpoint, normalizeDatajudHit, searchDatajud } from '../../src/ingestion/adapters/datajud-public-api.mjs';
-import { buildTjdfDecisionUrl, normalizeTjdfRecord, searchTjdf } from '../../src/ingestion/adapters/tjdft-public-api.mjs';
+import { buildTjdfDecisionUrl, normalizeTjdfRecord, searchTjdf, readTjdft, reviewedDecision } from '../../src/ingestion/adapters/tjdft-public-api.mjs';
 
 test('TJDFT monta URL oficial de inteiro teor apenas para acórdãos completos', () => {
   const record = { base: 'acordaos', identificador: '2155686', uuid: 'e4dd1375-043b-4a25-b0d3-b88329ad9450', possuiInteiroTeor: true, inteiroTeor: 'texto' };
@@ -39,4 +39,34 @@ test('Datajud exige API key e envia o cabeçalho correto', async () => {
   await searchDatajud({ tribunalAlias: 'tjdft', apiKey: 'test-key', body: { size: 10, query: { match_all: {} } }, fetchImpl: async (_url, init) => { auth = init.headers.Authorization; return { ok: true, async json() { return { hits: { total: { value: 0 }, hits: [] } }; } }; } });
   assert.equal(auth, 'APIKey test-key');
   await assert.rejects(searchDatajud({ tribunalAlias: 'tjdft', body: {} , fetchImpl: async () => ({}) }), { code: 'api_key_missing' });
+});
+
+test('TJDFT tolera timeout e 503 com limite, sem repetir erro permanente', async () => {
+  const delays = [];
+  let calls = 0;
+  const value = await readTjdft('https://jurisdf.tjdft.jus.br', {}, r => r.status, {
+    wait: async ms => delays.push(ms),
+    fetchImpl: async () => {
+      calls++;
+      if (calls === 1) throw new TypeError('fetch failed', { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } });
+      return { status: calls === 2 ? 503 : 200 };
+    }
+  });
+  assert.equal(value, 200);
+  assert.deepEqual(delays, [1000, 2000]);
+  calls = 0;
+  await assert.rejects(searchTjdf({query:'RMC', fetchImpl: async () => { calls++; return {ok:false, status:403}; }}), {code:'http_error'});
+  assert.equal(calls, 1);
+  calls = 0;
+  assert.equal(await readTjdft('https://jurisdf.tjdft.jus.br', {}, r => r.status, {
+    wait: async () => {}, fetchImpl: async () => { calls++; return {status:503}; }
+  }), 503);
+  assert.equal(calls, 3);
+});
+
+test('coleta preserva decisões revisadas, sem aprovar os próximos lotes', () => {
+  for (const status of ['confirmada_por_humano', 'corrigida_apos_revisao'])
+    assert.equal(reviewedDecision({revisao:{status}}), true);
+  assert.equal(reviewedDecision({revisao:{status:'automatizada_pendente_revisao_humana'}}), false);
+  assert.equal(reviewedDecision({}), false);
 });

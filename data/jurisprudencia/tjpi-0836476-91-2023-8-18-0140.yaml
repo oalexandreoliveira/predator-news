@@ -70,3 +70,8 @@ questao_juridica: O julgamento examinou se a prova do caso demonstra
   e as circunstâncias da contratação configuram dano moral indenizável; se
   saques, compras ou faturas reiteradas demonstram ciência e aceitação da
   modalidade contratada.
+revisao:
+  status: confirmada_por_humano
+  analisado_em: null
+  revisado_em: 2026-12-24
+  revisor: Alexandre Oliveira
