@@ -448,18 +448,18 @@ for (const decision of decisions) {
 }
 
 const jurisprudencePage = shell({
-  section: "Jurisprudência", context: "Jurisprudência",
+  section: "Jurisprudência", context: "Acervo jurídico",
   title: "Jurisprudência — Litigante",
   description: "Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário.",
   content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Jurisprudência</h1><p>Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário aplicado a aposentados e pensionistas do INSS.</p></section>
     <section class="legal-explorer" aria-labelledby="legal-results-title">
       <form class="legal-search-row" data-decision-form><label><span>Pesquisar jurisprudência</span><input type="search" data-decision-search placeholder="Processo, tribunal, tese, tema ou fundamento"></label><button type="submit" data-apply-filters>Aplicar filtros</button><button type="button" data-clear-filters>Limpar filtros</button></form>
       <div class="legal-filter-grid">${selectFilter("tribunal", "Tribunal", tribunals)}${selectFilter("produto", "Produto", products)}${selectFilter("tema", "Tema", themes)}${selectFilter("tese", "Tese", theses, thesisLabels)}${selectFilter("statusTese", "Resultado da tese", thesisStatuses)}</div>
-      <div class="legal-results-head"><h2 id="legal-results-title">Decisões catalogadas</h2><p aria-live="polite"><strong data-result-count>${decisions.length}</strong> resultado(s)</p></div>
+      <div class="legal-results-head"><h2 id="legal-results-title">Decisões catalogadas</h2><p aria-live="polite"><strong data-result-count>${decisions.length}</strong> <span data-result-label>resultados</span></p></div>
       <div class="legal-card-list">${decisions.map((decision) => decisionCard(decision, thesisLabels)).join("\n")}</div>
       <p class="legal-empty" data-decision-empty hidden>Nenhuma decisão corresponde aos critérios informados.</p>
     </section></main>`,
-  script: `<script type="module">import{matchesDecision}from'${BASE}/assets/jurisprudencia-filter.mjs';const form=document.querySelector('[data-decision-form]'),search=document.querySelector('[data-decision-search]'),selects=[...document.querySelectorAll('[data-decision-filter]')],cards=[...document.querySelectorAll('[data-decision-card]')],count=document.querySelector('[data-result-count]'),empty=document.querySelector('[data-decision-empty]');const split=value=>value?value.split('|'):[];function apply(){const filters={query:search.value};selects.forEach(select=>filters[select.dataset.decisionFilter]=select.value);let visible=0;cards.forEach(card=>{const record={search:card.dataset.search,tribunal:card.dataset.tribunal,produtos:split(card.dataset.produtos),temas:split(card.dataset.temas),teses:split(card.dataset.teses),statusTese:split(card.dataset.statusTese)};const show=matchesDecision(record,filters);card.hidden=!show;if(show)visible++});count.textContent=visible;empty.hidden=visible!==0}const tribunal=new URLSearchParams(location.search).get('tribunal');const court=selects.find(s=>s.dataset.decisionFilter==='tribunal');if(tribunal&&Array.from(court.options).some(o=>o.value===tribunal))court.value=tribunal;form.addEventListener('submit',event=>{event.preventDefault();apply()});search.addEventListener('input',apply);selects.forEach(select=>select.addEventListener('change',apply));document.querySelector('[data-clear-filters]').addEventListener('click',()=>{search.value='';if(tribunal)history.replaceState(null,'',location.pathname);selects.forEach(select=>select.value='');apply();search.focus()});apply();</script>`,
+  script: `<script type="module">import{matchesDecision}from'${BASE}/assets/jurisprudencia-filter.mjs';const form=document.querySelector('[data-decision-form]'),search=document.querySelector('[data-decision-search]'),selects=[...document.querySelectorAll('[data-decision-filter]')],cards=[...document.querySelectorAll('[data-decision-card]')],count=document.querySelector('[data-result-count]'),empty=document.querySelector('[data-decision-empty]');const split=value=>value?value.split('|'):[];function apply(){const filters={query:search.value};selects.forEach(select=>filters[select.dataset.decisionFilter]=select.value);let visible=0;cards.forEach(card=>{const record={search:card.dataset.search,tribunal:card.dataset.tribunal,produtos:split(card.dataset.produtos),temas:split(card.dataset.temas),teses:split(card.dataset.teses),statusTese:split(card.dataset.statusTese)};const show=matchesDecision(record,filters);card.hidden=!show;if(show)visible++});count.textContent=visible;document.querySelector('[data-result-label]').textContent=visible===1?'resultado':'resultados';empty.hidden=visible!==0}const tribunal=new URLSearchParams(location.search).get('tribunal');const court=selects.find(s=>s.dataset.decisionFilter==='tribunal');if(tribunal&&Array.from(court.options).some(o=>o.value===tribunal))court.value=tribunal;form.addEventListener('submit',event=>{event.preventDefault();apply()});search.addEventListener('input',apply);selects.forEach(select=>select.addEventListener('change',apply));document.querySelector('[data-clear-filters]').addEventListener('click',()=>{search.value='';if(tribunal)history.replaceState(null,'',location.pathname);selects.forEach(select=>select.value='');apply();search.focus()});apply();</script>`,
 });
 await writeFile(join(jurisprudenceDirectory, "index.html"), jurisprudencePage);
 
@@ -474,7 +474,7 @@ for (const aggregate of thesisAggregates) {
   await writeFile(join(directory, "index.html"), renderThesisPage(aggregate));
 }
 const thesesPage = shell({
-  section: "Teses", context: "Banco de teses",
+  section: "Teses", context: "Acervo jurídico",
   title: "Banco de Teses — Litigante",
   description: "Questões jurídicas acompanhadas a partir das decisões catalogadas pelo Litigante.",
   content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Banco de Teses</h1><p>Questões jurídicas acompanhadas a partir da amostra de decisões catalogadas pelo Litigante.</p></section><section class="entity-index"><div class="entity-index-grid">${thesisAggregates.map(({ thesis, decisions: related, tribunals: represented, foundations, latestDecision: latest, products, themes: relatedThemes }) => `<article class="entity-card"><p class="signal">TESE EM ACOMPANHAMENTO</p><h2>${escapeHtml(thesis.titulo)}</h2><p>${escapeHtml(thesis.sintese)}</p><div class="legal-pills">${pills([...products, ...relatedThemes])}</div>${indicators([["Decisões", String(related.length)],["Tribunais", String(represented.length)],["Fundamentos", String(foundations.length)],["Última decisão", latest ? displayDate(decisionDate(latest)) : "Não disponível"]])}<a href="${BASE}/teses/${escapeHtml(thesis.slug)}/">Explorar tese ${icon("arrow-right",16)}</a></article>`).join("")}</div></section></main>`,
@@ -489,7 +489,7 @@ for (const aggregate of foundationAggregates) {
   await writeFile(join(directory, "index.html"), renderFoundationPage(aggregate));
 }
 const foundationsPage = shell({
-  section: "Fundamentos", context: "Fundamentos",
+  section: "Fundamentos", context: "Acervo jurídico",
   title: "Banco de Fundamentos — Litigante",
   description: "Razões jurídicas e probatórias identificadas no acervo do Litigante.",
   content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Banco de Fundamentos</h1><p>Razões jurídicas e probatórias reutilizáveis identificadas no acervo catalogado.</p></section><section class="entity-index"><div class="entity-index-grid">${foundationAggregates.map(({ foundation, decisions: related, theses: relatedTheses }) => `<article class="entity-card"><p class="signal">FUNDAMENTO</p><h2>${escapeHtml(foundation.titulo)}</h2><p>${escapeHtml(foundation.formulacao)}</p><div class="legal-pills">${pills([...foundation.produtos, ...foundation.temas])}</div>${indicators([["Decisões", String(related.length)],["Teses", String(relatedTheses.length)]])}<a href="${BASE}/fundamentos/${escapeHtml(foundation.slug)}/">Explorar fundamento ${icon("arrow-right",16)}</a></article>`).join("")}</div></section></main>`,
@@ -499,7 +499,7 @@ await writeFile(join(foundationsDirectory, "index.html"), foundationsPage);
 const categories = [...new Set(editions.map((item) => item.categoria))].sort((a,b) => a.localeCompare(b, "pt-BR"));
 const cards = editions.map((edition) => `<article class="edition-card" data-category="${escapeHtml(edition.categoria)}" data-search="${escapeHtml(normalize(`${edition.numero} ${edition.titulo} ${edition.resumo} ${edition.categoria}`))}">
   <div class="edition-number"><span>EDIÇÃO</span><strong>${escapeHtml(edition.numero)}</strong></div>
-  <div><div class="edition-meta">${dateLabel(edition.data)} · ${escapeHtml(edition.categoria)}</div><h3>${escapeHtml(edition.titulo)}</h3><p>${escapeHtml(edition.resumo)}</p></div>
+  <div><div class="edition-meta"><span class="lt-compact-number">Nº ${escapeHtml(edition.numero)} · </span>${dateLabel(edition.data)} · ${escapeHtml(edition.categoria)}</div><h3>${escapeHtml(edition.titulo)}</h3><p>${escapeHtml(edition.resumo)}</p></div>
   <a class="edition-link" href="${BASE}/edicoes/${edition.slug}/" aria-label="Ler ${escapeHtml(edition.titulo)}">${icon("arrow-up-right")}</a></article>`).join("\n");
 
 const home = shell({

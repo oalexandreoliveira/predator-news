@@ -60,7 +60,7 @@ export function createInterface({ base, latest, editions, metrics }) {
 <link rel="preload" href="${assets}/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${assets}/styles.css">
 <link rel="stylesheet" href="${assets}/kit.css">
-<link rel="stylesheet" href="${html(home)}assets/style.css?v=mongarde-1">
+<link rel="stylesheet" href="${html(home)}assets/style.css?v=mongarde-2">
 <script defer src="${assets}/site.js"></script></head>
 <body>
 <a class="lt-skip" href="#conteudo">Ir para o conteúdo</a>
@@ -70,7 +70,7 @@ export function createInterface({ base, latest, editions, metrics }) {
   <div class="lt-main" id="conteudo">
     <header class="lt-top">
       <button class="lt-open topbar-circle-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">${icon("menu")}</button>
-      <div class="lt-heading"><span class="titulo-tela">${html(context)}</span>
+      <div class="lt-heading"><a class="lt-mobile-home" href="${html(home)}">Litigante</a><span class="titulo-tela">${html(context)}</span>
       ${isHome ? `<time class="topbar-pill-date" datetime="${html(latest.data)}">${icon("calendar-days",15)}${day(latest.data)}</time>` : ""}</div>
       <div class="topbar-theme-pill" role="group" aria-label="Aparência">
       ${[["dark","moon","Tema escuro"],["light","sun","Tema claro"]].map(([theme, glyph, label]) => `<button class="topbar-theme-btn" data-theme-choice="${theme}" aria-label="${label}" title="${label}">${icon(glyph,16)}</button>`).join("")}

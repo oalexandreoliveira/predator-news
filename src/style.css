@@ -21,6 +21,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .lt-shell{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);min-height:100dvh}
 .lt-main{width:100%;max-width:1320px;min-width:0;padding:0 var(--space) 18px;margin-inline:auto}
 .lt-main main{overflow-wrap:anywhere}
+.lt-mobile-home,.lt-compact-number{display:none}
+.lt-main section#edicao-atual{scroll-margin-top:90px}
+.lt-compact-number{color:var(--lt-ink);font-weight:600}
 .lt-main :is(section,article)[id],.lt-analysis{scroll-margin-top:16px}
 .lt-bottom,.lt-identity,.lt-identity a,.lt-nav-item,.lt-top,.lt-heading,.lt-actions,.lt-btn,.lt-read,.lt-meta,.lt-read span,.lt-news>div,.lt-row-title,.lt-practice summary,.lt-quantities a,.lt-filters label,.archive-head,.back,.legal-card-meta,.legal-results-head,.editorial-statement-head,.lt-question .application-label,.lt-total{display:flex;align-items:center;gap:10px}
 .lt-btn,.legal-search-row button,.copy-quote,.decision-source>a{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--acao);color:var(--acao-texto);border:1px solid transparent;border-radius:999px;padding:11px 19px;min-height:43px;font-weight:600;font-size:13px;line-height:1.3;text-align:center;transition:background .16s,transform .16s}
@@ -124,6 +127,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .lt-bars .peak{background:linear-gradient(var(--ci-acento,#f2553d),var(--ci-acento-claro,#fcd5cc))}
 .lt-bars small{position:absolute;top:calc(100% - 35px);font:10px var(--fonte-codigo);color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg)}
 .lt-bars a:is(:hover,:focus-visible) i{background:var(--acao)}
+.lt-bars a:first-child:after{left:0}
+.lt-bars a:last-child:after{right:0}
 .lt-bars a:is(:hover,:focus-visible):after{content:attr(data-tip);position:absolute;top:-24px;background:var(--acao);color:var(--acao-texto);font:11px var(--fonte-codigo);padding:4px 9px;border-radius:9px;white-space:nowrap;z-index:1}
 .lt-quantities a{min-height:44px;font-size:13px;font-weight:500;border-top:1px solid var(--rule)}
 .lt-quantities b{margin-left:auto;font:15px var(--fonte-codigo)}
@@ -255,7 +260,10 @@ a.legal-pill{color:var(--lt-ink);border:1px solid var(--rule);font-size:13px}
 }
 @media(max-width:900px){
   .lt-shell{display:block}
-  .lt-top{display:flex;min-height:72px;gap:10px;padding:0}
+  .lt-top{display:flex;min-height:72px;gap:10px;padding:0;position:sticky;top:0;z-index:4;background:var(--k-fundo)}
+  .lt-heading .titulo-tela{display:none}
+  .lt-mobile-home{display:block;font-size:20px;line-height:1.2;font-weight:650;letter-spacing:-.055em}
+  .lt-main :is(section,article)[id],.lt-analysis{scroll-margin-top:78px}
   .lt-heading{flex:1}
   .lt-top .lt-open,.lt-close{display:grid}
   .lt-close{width:34px;height:34px;background:var(--soft)}
@@ -274,7 +282,6 @@ a.legal-pill{color:var(--lt-ink);border:1px solid var(--rule);font-size:13px}
   .lt-top{min-height:65px;gap:8px}
   .lt-top .lt-search{border-radius:50%;width:38px;height:38px;min-height:38px;padding:0}
   .lt-top .lt-search span,.lt-actions [data-copy-link]{display:none}
-  .lt-heading .titulo-tela{font-size:20px}
   .lt-analysis,.lt-notes,.lt-filters{grid-template-columns:minmax(0,1fr)}
   .lt-digest{grid-template-columns:minmax(0,1fr);gap:8px}
   .lt-digest .lt-news{position:relative;gap:4px;padding:13px 38px 14px 56px}
@@ -304,7 +311,6 @@ a.legal-pill{color:var(--lt-ink);border:1px solid var(--rule);font-size:13px}
   .lt-main{padding-inline:12px}
   .lt-top .topbar-theme-pill{padding:3px;gap:2px}
   .lt-top .topbar-theme-btn{width:30px;height:30px}
-  .lt-heading .titulo-tela{font-size:clamp(16px,4.7vw,20px)}
   .lt-home,.lt-analysis,.lt-notes{gap:12px}
   .lt-main .lt-cover{padding:16px;gap:20px;border-radius:24px}
   .lt-lead>p{font-size:14px;line-height:1.65}
@@ -318,6 +324,7 @@ a.legal-pill{color:var(--lt-ink);border:1px solid var(--rule);font-size:13px}
   .lt-filters{gap:9px}
   .edition-card{grid-template-columns:1fr 34px;gap:9px;align-items:start}
   .edition-number{display:none}
+  .lt-compact-number{display:inline}
   .edition-card h3{font-size:16px}
   .edition-card p{font-size:13px}
   .edition-news-head{padding:17px}
@@ -328,7 +335,6 @@ a.legal-pill{color:var(--lt-ink);border:1px solid var(--rule);font-size:13px}
   .lt-print{display:none!important}
 }
 @media(max-width:370px){
-  .lt-read span{display:none}
   .lt-row-title>span{display:none}
   .lt-top{gap:5px}
   .lt-art{width:75px}
