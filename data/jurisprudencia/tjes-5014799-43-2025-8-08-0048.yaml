@@ -1,0 +1,42 @@
+id: "tjes-5014799-43-2025-8-08-0048"
+identificacao:
+  tribunal: "TJES"
+  processo: "5014799-43.2025.8.08.0048"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Turma Recursal"
+  relator: "Rafael Fracalossi Menezes"
+  data_julgamento: "2026-03-05"
+  data_publicacao: null
+titulo: "Biometria facial não demonstrou compreensão do crédito rotativo"
+questao_juridica: "O registro biométrico comprovava que o aposentado compreendeu o custo da operação?"
+ratio_decidendi: "A maioria distinguiu a identificação digital da explicação sobre o cartão e o pagamento mínimo. Reconheceu o erro do consumidor, que procurava crédito com parcelas definidas, e afastou a validade da adesão."
+resumo_predator: "A Turma anulou o contrato e determinou o fim dos descontos. O voto vencedor fixou a restituição em dobro em R$ 6.623,84 e o dano moral em R$ 4 mil, autorizando compensar R$ 4.142 creditados. A proposta de devolução simples ficou vencida."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["contratacao_digital","vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "digital"
+  perfis_consumidor: ["aposentado_pensionista"]
+provas: ["contrato"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"validade_contratacao_digital","status":"rejeitada"}]
+fundamentos: ["autenticidade_nao_equivale_consentimento","dever_informacao_qualificado","informacao_sobre_amortizacao_e_custo","restituicao_conforme_boa_fe_objetiva"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Recurso inominado parcialmente provido por maioria."
+  efeitos_materiais: ["Cessação definitiva dos descontos","Compensação de R$ 4.142,00","Dano moral de R$ 4.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-18273608/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-18273608/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

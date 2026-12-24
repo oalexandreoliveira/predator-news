@@ -1,0 +1,42 @@
+id: "tjma-0801707-65-2021-8-10-0038"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0801707-65.2021.8.10.0038"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Kleber Costa Carvalho"
+  data_julgamento: null
+  data_publicacao: "2022-08-26"
+titulo: "Proposta de adesão identifica a reserva de margem no benefício"
+questao_juridica: "Como a Câmara avaliou a autenticidade da proposta apresentada na contestação?"
+ratio_decidendi: "O instrumento descrevia o cartão, a reserva da margem e o desconto. Ao examinar a defesa, a Câmara destacou a ausência de impugnação específica à autenticidade desse documento."
+resumo_predator: "O colegiado manteve a contratação e afastou a indenização por danos materiais e morais. A proposta foi examinada pelo conteúdo e pela ausência de contestação de sua autenticidade."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["prova_contratacao","desconto_beneficio"]
+  fatos_relevantes: ["contrato_claro","desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+  perfis_consumidor: ["aposentado_pensionista"]
+provas: ["contrato"]
+teses: [{"slug":"fraude_inexistencia_contratacao","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["onus_instituicao_provar_contratacao","dever_informacao_qualificado"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "nao_informado"
+  dano_moral: "indeferido"
+  processual: "Apelação desprovida por unanimidade."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-71f595be67d89d07/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-71f595be67d89d07/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

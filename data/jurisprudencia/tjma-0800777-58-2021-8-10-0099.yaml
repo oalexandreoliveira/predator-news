@@ -1,0 +1,41 @@
+id: "tjma-0800777-58-2021-8-10-0099"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800777-58.2021.8.10.0099"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Quarta Câmara de Direito Privado"
+  relator: "José Jorge Figueiredo dos Anjos"
+  data_julgamento: "2024-04-04"
+  data_publicacao: "2024-04-22"
+titulo: "Falta de informação justifica recálculo, mas a Câmara afasta dano presumido"
+questao_juridica: "A escolha de uma modalidade mais onerosa bastava para reconhecer dano moral presumido?"
+ratio_decidendi: "O colegiado distinguiu a intenção de tomar o empréstimo da compreensão dos encargos do cartão. Reconheceu a falha de informação e levou em conta o uso do dinheiro para afastar o dano moral presumido."
+resumo_predator: "A Câmara preservou o empréstimo com as taxas de mercado da época, deduzindo os pagamentos. Para eventual saldo indevido, o voto circunscreve a dobra aos descontos posteriores a 31/03/2021."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["dever_informacao","consentimento","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["nao_informado"]
+teses: [{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["conservacao_negocio_com_reequilibrio","informacao_sobre_amortizacao_e_custo","dano_moral_exige_repercussao_concreta","restituicao_conforme_boa_fe_objetiva"]
+resultado:
+  contrato: "convertido"
+  conversao: "deferida"
+  repeticao_indebito: "dobro"
+  dano_moral: "indeferido"
+  processual: "Agravo interno desprovido."
+  efeitos_materiais: ["Recálculo com dedução dos pagamentos anteriores"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-791fc1a8002c2a43/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-791fc1a8002c2a43/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

@@ -1,0 +1,42 @@
+id: "tjal-0701019-46-2024-8-02-0060"
+identificacao:
+  tribunal: "TJAL"
+  processo: "0701019-46.2024.8.02.0060"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Adriana Carla Feitosa Martins"
+  data_julgamento: "2026-01-28"
+  data_publicacao: "2026-01-29"
+titulo: "Assinatura a rogo, TED e faturas sem compras levam à anulação da RMC"
+questao_juridica: "A assinatura a rogo demonstrou que a aposentada compreendeu a diferença entre o cartão e o empréstimo?"
+ratio_decidendi: "A Câmara entendeu que a formalidade não esclarecia o alcance da manifestação de vontade da consumidora idosa e analfabeta. A transferência direta e as faturas sem compras reforçaram a conclusão de erro sobre a modalidade."
+resumo_predator: "O tribunal declarou nulo o cartão e determinou a restituição em dobro, observados o prazo de cinco anos e a compensação do valor recebido. Fixou R$ 5 mil por dano moral."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["contratacao_analfabeto","dever_informacao","vicio_consentimento","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+  perfis_consumidor: ["idoso","aposentado_pensionista","analfabeto"]
+provas: ["contrato","assinatura_rogo","faturas","comprovante_transferencia"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"hipervulnerabilidade_consumidor_idoso","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"validade_contratacao_analfabeto","status":"rejeitada"}]
+fundamentos: ["dever_informacao_qualificado","formalidades_contratacao_analfabeto","hipervulnerabilidade_consumidor_idoso","ausencia_uso_cartao_indicio_vicio","primazia_realidade_economica_operacao"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Apelação da consumidora provida, com acolhimento parcial dos pedidos iniciais."
+  efeitos_materiais: ["Compensação do valor recebido","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjal-acordao-781167/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjal-acordao-781167/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

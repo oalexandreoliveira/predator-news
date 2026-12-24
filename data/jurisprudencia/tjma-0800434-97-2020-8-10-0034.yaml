@@ -1,0 +1,41 @@
+id: "tjma-0800434-97-2020-8-10-0034"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800434-97.2020.8.10.0034"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Kleber Costa Carvalho"
+  data_julgamento: "2022-08-18"
+  data_publicacao: "2022-08-22"
+titulo: "Duas testemunhas registram a leitura do contrato de cartão à consumidora"
+questao_juridica: "A declaração de leitura, o desbloqueio e o saque demonstraram compreensão da operação?"
+ratio_decidendi: "Duas testemunhas assinaram o documento e certificaram a leitura e a compreensão das condições. O instrumento previa o desconto no benefício. O colegiado também levou em conta o desbloqueio e o saque."
+resumo_predator: "A 1ª Câmara Cível manteve o contrato e concluiu que os descontos eram regulares. Negou a devolução dos valores e a indenização por dano moral."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["dever_informacao","consentimento","saque","desconto_beneficio"]
+  fatos_relevantes: ["contrato_claro","desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","testemunhas","historico_uso"]
+teses: [{"slug":"credito_saque_como_prova_negocio","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"rejeitada"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["conduta_posterior_como_prova","dever_informacao_qualificado"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Apelação desprovida."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-87ff515e412734f6/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-87ff515e412734f6/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

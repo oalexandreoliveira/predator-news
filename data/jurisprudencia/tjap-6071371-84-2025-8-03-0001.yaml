@@ -1,0 +1,41 @@
+id: "tjap-6071371-84-2025-8-03-0001"
+identificacao:
+  tribunal: "TJAP"
+  processo: "6071371-84.2025.8.03.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Câmara Única"
+  relator: "Rommel Araújo de Oliveira"
+  data_julgamento: "2026-04-23"
+  data_publicacao: "2026-04-29"
+titulo: "TJAP afasta a conversão automática e preserva a compensação do crédito"
+questao_juridica: "Declarada a nulidade da RMC, cabia transformar a operação em empréstimo consignado?"
+ratio_decidendi: "A Câmara Única entendeu que a falta de manifestação válida de vontade impedia a conversão automática. O montante efetivamente entregue poderia ser descontado da restituição depois de apurado em liquidação."
+resumo_predator: "O recurso foi acolhido apenas para excluir a conversão e assegurar a compensação dos valores disponibilizados. A restituição simples e a indenização de R$ 5 mil foram mantidas."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["nao_informado"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
+fundamentos: ["dever_informacao_qualificado","desconto_indevido_em_beneficio","primazia_realidade_economica_operacao"]
+resultado:
+  contrato: "anulado"
+  conversao: "indeferida"
+  repeticao_indebito: "simples"
+  dano_moral: "deferido"
+  processual: "Apelação parcialmente provida por unanimidade."
+  efeitos_materiais: ["Compensação do valor efetivamente disponibilizado","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_oficial"
+  recuperado_via: "portal_tribunal"
+  url_original: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.seam?x=26042709350392600000006627953"
+  url_inteiro_teor: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.seam?x=26042709350392600000006627953"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

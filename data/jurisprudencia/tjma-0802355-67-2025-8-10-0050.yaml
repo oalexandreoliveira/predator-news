@@ -1,0 +1,41 @@
+id: "tjma-0802355-67-2025-8-10-0050"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0802355-67.2025.8.10.0050"
+  tipo_decisao: "acordao"
+  orgao_julgador: "2ª Turma Recursal Permanente da Comarca da Ilha de São Luís"
+  relator: "José Augusto Sá Costa Leite"
+  data_julgamento: "2026-09-29"
+  data_publicacao: "2026-10-20"
+titulo: "Dossiê eletrônico e comprovante do crédito sustentam a validade da RMC"
+questao_juridica: "O conjunto de documentos permitia identificar o cartão escolhido e a liberação do dinheiro?"
+ratio_decidendi: "O banco juntou proposta de adesão, termo de consentimento, cédula de crédito, comprovante de liberação e dossiê eletrônico. A Turma considerou que esses documentos, em conjunto, identificavam o produto e a manifestação de vontade."
+resumo_predator: "A 2ª Turma Recursal de São Luís manteve os descontos no benefício. A alegação de desconhecimento da modalidade não afastou a prova da contratação. O pedido de devolução e o de dano moral foram rejeitados."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["contratacao_digital","prova_contratacao","desconto_beneficio"]
+  fatos_relevantes: ["contrato_claro","desconto_beneficio"]
+  meio_contratacao: "digital"
+provas: ["contrato","termo_consentimento","comprovante_transferencia","assinatura"]
+teses: [{"slug":"validade_contratacao_digital","status":"acolhida"},{"slug":"credito_saque_como_prova_negocio","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["onus_instituicao_provar_contratacao","rastreabilidade_contratacao_digital","credito_em_conta_comprova_liberacao"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Recurso inominado desprovido."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-a1be9f265085cdea/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-a1be9f265085cdea/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

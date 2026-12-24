@@ -1,0 +1,41 @@
+id: "tjma-0809204-86-2017-8-10-0001"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0809204-86.2017.8.10.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Kleber Costa Carvalho"
+  data_julgamento: "2021-11-11"
+  data_publicacao: "2021-11-17"
+titulo: "Informação tardia sobre encargos permite revisar o período anterior à primeira fatura"
+questao_juridica: "Como calcular o excesso quando o custo do crédito só foi informado depois dos primeiros saques?"
+ratio_decidendi: "O instrumento não detalhava encargos, juros e custo efetivo. Compras e saques mostravam que a consumidora conhecia o cartão, mas a Câmara entendeu que as informações posteriores não supriam a falha inicial."
+resumo_predator: "A Câmara manteve o negócio e determinou a revisão dos encargos anteriores ao envio da primeira fatura. A diferença deve ser devolvida de forma simples ou compensada com o saldo existente, respeitada a prescrição quinquenal. Afastou a dobra e o dano moral."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["dever_informacao","juros_abusivos","saque","uso_cartao"]
+  fatos_relevantes: ["uso_reiterado_cartao"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","faturas","historico_uso"]
+teses: [{"slug":"integracao_revisao_desvantagem_exagerada","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
+fundamentos: ["informacao_sobre_amortizacao_e_custo","controle_desvantagem_exagerada","conduta_posterior_como_prova"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "simples"
+  dano_moral: "indeferido"
+  processual: "Apelação parcialmente provida."
+  efeitos_materiais: ["Recálculo limitado ao período anterior à primeira fatura","Restituição simples ou compensação da diferença"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-9e68cdb809090cf5/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-9e68cdb809090cf5/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

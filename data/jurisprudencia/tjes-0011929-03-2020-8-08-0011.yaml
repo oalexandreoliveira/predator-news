@@ -1,0 +1,41 @@
+id: "tjes-0011929-03-2020-8-08-0011"
+identificacao:
+  tribunal: "TJES"
+  processo: "0011929-03.2020.8.08.0011"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Câmara Cível"
+  relator: "Sérgio Ricardo de Souza"
+  data_julgamento: "2024-11-01"
+  data_publicacao: null
+titulo: "Histórico de compras confirma a escolha do cartão consignado"
+questao_juridica: "O uso do cartão em diferentes estabelecimentos era compatível com o alegado desconhecimento da modalidade?"
+ratio_decidendi: "As faturas mostraram compras em diversos estabelecimentos, além da autorização para reserva de margem e desconto mensal. A Câmara considerou esse conjunto suficiente para demonstrar ciência e uso do cartão."
+resumo_predator: "O recurso do banco foi acolhido e os pedidos foram julgados improcedentes. O tribunal afastou a restituição em dobro e a condenação de R$ 3 mil por dano moral impostas na origem."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["uso_cartao","consentimento","prova_contratacao"]
+  fatos_relevantes: ["uso_reiterado_cartao"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","faturas","historico_uso"]
+teses: [{"slug":"uso_reiterado_confirma_contratacao","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"violacao_dever_informacao_transparencia","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["uso_reiterado_cartao_indicio_consentimento","conduta_posterior_como_prova"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Apelação do banco provida por unanimidade."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-10058146/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-10058146/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

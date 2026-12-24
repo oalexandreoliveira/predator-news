@@ -1,0 +1,42 @@
+id: "tjma-0800043-33-2024-8-10-0025"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800043-33.2024.8.10.0025"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Turma Recursal Cível e Criminal de Bacabal"
+  relator: "Samir Araújo Mohana Pinheiro"
+  data_julgamento: "2024-10-30"
+  data_publicacao: "2024-11-04"
+titulo: "Turma de Bacabal rejeita documentos de operações diferentes das contestadas"
+questao_juridica: "Os documentos apresentados pelo banco correspondiam aos empréstimos e cartões questionados?"
+ratio_decidendi: "Os instrumentos juntados se referiam a operações distintas das impugnadas. A instituição também não provou que a aposentada recebeu os valores. A Turma manteve a responsabilização pelos descontos."
+resumo_predator: "A decisão preservou a nulidade de dois empréstimos e de dois cartões, um com RMC e outro com RCC. O banco deve devolver os descontos em dobro e pagar R$ 2 mil por dano moral."
+contexto:
+  produtos: ["rmc","rcc","cartao_credito_consignado"]
+  temas: ["prova_contratacao","desconto_beneficio"]
+  fatos_relevantes: ["contrato_diverso","desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+  perfis_consumidor: ["aposentado_pensionista"]
+provas: ["contrato"]
+teses: [{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["onus_instituicao_provar_contratacao","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Recurso inominado do banco desprovido por unanimidade."
+  efeitos_materiais: ["Nulidade das quatro operações","Dano moral de R$ 2.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-505ffc7eb3783788/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-505ffc7eb3783788/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

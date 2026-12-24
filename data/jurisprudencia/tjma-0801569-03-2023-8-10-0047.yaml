@@ -1,0 +1,41 @@
+id: "tjma-0801569-03-2023-8-10-0047"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0801569-03.2023.8.10.0047"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Turma Recursal Cível e Criminal de Imperatriz"
+  relator: "André Bezerra Ewerton Martins"
+  data_julgamento: "2024-07-31"
+  data_publicacao: "2024-08-08"
+titulo: "Aceite da proposta e TED de R$ 10 mil corroboram a operação com cartão"
+questao_juridica: "O registro de aceite estava acompanhado de prova da transferência solicitada?"
+ratio_decidendi: "A Turma confrontou a data e a hora do aceite da proposta com a autorização de saque. O comprovante de TED registrava a entrada de R$ 10 mil na conta da parte contratante."
+resumo_predator: "Em Imperatriz, o colegiado manteve a improcedência dos pedidos. Considerou regular o cartão, afastou a conversão e rejeitou a devolução em dobro e a indenização."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["saque","prova_contratacao","vicio_consentimento"]
+  fatos_relevantes: ["nao_informado"]
+  meio_contratacao: "nao_informado"
+provas: ["comprovante_transferencia"]
+teses: [{"slug":"credito_saque_como_prova_negocio","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["credito_em_conta_comprova_liberacao","conduta_posterior_como_prova"]
+resultado:
+  contrato: "mantido"
+  conversao: "indeferida"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Recurso inominado desprovido."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-a259e5a9bacfc38d/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-a259e5a9bacfc38d/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

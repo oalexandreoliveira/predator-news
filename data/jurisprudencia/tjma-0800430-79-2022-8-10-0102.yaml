@@ -1,0 +1,41 @@
+id: "tjma-0800430-79-2022-8-10-0102"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800430-79.2022.8.10.0102"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Turma Recursal Cível e Criminal de Imperatriz"
+  relator: "Delvan Tavares Oliveira"
+  data_julgamento: "2024-08-21"
+  data_publicacao: "2024-08-30"
+titulo: "Contrato com a modalidade em destaque e saque autorizado sustentam os descontos"
+questao_juridica: "O banco demonstrou que a consumidora sabia que o crédito estava vinculado a um cartão?"
+ratio_decidendi: "O contrato assinado indicava em destaque a modalidade. A solicitação e a autorização de saque, acompanhadas dos comprovantes de crédito em conta, reforçaram a prova de adesão."
+resumo_predator: "Em Imperatriz, a Turma considerou regular a cobrança no benefício. Manteve a improcedência e afastou a conversão do cartão em empréstimo comum."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["prova_contratacao","consentimento","saque","desconto_beneficio"]
+  fatos_relevantes: ["contrato_claro","desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","assinatura","comprovante_transferencia"]
+teses: [{"slug":"forca_probatoria_assinatura","status":"acolhida"},{"slug":"credito_saque_como_prova_negocio","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"}]
+fundamentos: ["assinatura_como_prova_autoria","credito_em_conta_comprova_liberacao","dever_informacao_qualificado"]
+resultado:
+  contrato: "mantido"
+  conversao: "indeferida"
+  repeticao_indebito: "nao_informado"
+  dano_moral: "nao_informado"
+  processual: "Recurso inominado da consumidora desprovido."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-b0280fbf120380e8/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-b0280fbf120380e8/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

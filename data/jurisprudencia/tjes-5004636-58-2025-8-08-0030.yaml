@@ -1,0 +1,41 @@
+id: "tjes-5004636-58-2025-8-08-0030"
+identificacao:
+  tribunal: "TJES"
+  processo: "5004636-58.2025.8.08.0030"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Câmara Cível"
+  relator: "Debora Maria Ambos Correa da Silva"
+  data_julgamento: "2025-12-19"
+  data_publicacao: null
+titulo: "Faturas só com encargos e desconto mínimo indicam erro sobre o cartão"
+questao_juridica: "O termo de adesão era compatível com o padrão de utilização registrado nas faturas?"
+ratio_decidendi: "A Câmara confrontou o termo com as faturas, que registravam encargos e o pagamento mínimo em folha, sem compras. Entendeu que a consumidora procurava empréstimo comum e não recebera esclarecimentos suficientes."
+resumo_predator: "O TJES anulou a RMC. A devolução é simples até 30/03/2021 e em dobro depois dessa data. Eventual depósito deve ser apurado e compensado em liquidação. A Câmara fixou o dano moral em R$ 5 mil."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["vicio_consentimento","dever_informacao","uso_cartao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","faturas"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","desconto_minimo_sem_amortizacao_adequada","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "mista"
+  dano_moral: "deferido"
+  processual: "Apelação da consumidora parcialmente provida por unanimidade."
+  efeitos_materiais: ["Compensação condicionada à prova do depósito","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-16635428/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-16635428/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

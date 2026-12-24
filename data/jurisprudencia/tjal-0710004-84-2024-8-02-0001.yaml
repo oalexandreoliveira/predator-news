@@ -1,0 +1,41 @@
+id: "tjal-0710004-84-2024-8-02-0001"
+identificacao:
+  tribunal: "TJAL"
+  processo: "0710004-84.2024.8.02.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Câmara Cível"
+  relator: "Fernando Tourinho de Omena Souza"
+  data_julgamento: "2026-02-26"
+  data_publicacao: "2026-02-27"
+titulo: "TJAL mantém recálculo da RMC e acrescenta indenização de R$ 3 mil"
+questao_juridica: "A dinâmica dos descontos e o uso do crédito demonstravam que o consumidor havia escolhido o cartão?"
+ratio_decidendi: "O colegiado não encontrou informação clara sobre prazos, cobrança e encargos. Também não viu prova de compras, saques complementares ou pagamentos voluntários das faturas que indicassem ciência da modalidade."
+resumo_predator: "O TJAL manteve a nulidade e o recálculo pelas taxas do consignado comum. A dobra recai sobre o excesso apurado, respeitada a prescrição parcial até junho de 2020. O recurso da parte autora acrescentou R$ 3 mil por dano moral e alterou a sucumbência."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["nao_informado"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","informacao_sobre_amortizacao_e_custo","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_informado"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Apelação do banco desprovida e apelação da parte autora parcialmente provida."
+  efeitos_materiais: ["Recálculo com juros do empréstimo consignado convencional","Restituição em dobro do excesso não prescrito","Dano moral de R$ 3.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjal-acordao-793469/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjal-acordao-793469/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

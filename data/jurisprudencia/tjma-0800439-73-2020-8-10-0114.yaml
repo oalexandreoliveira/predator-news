@@ -1,0 +1,42 @@
+id: "tjma-0800439-73-2020-8-10-0114"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800439-73.2020.8.10.0114"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Maria Francisca Gualberto de Galiza"
+  data_julgamento: null
+  data_publicacao: "2022-07-08"
+titulo: "Informações sobre a consignação na proposta sustentam a cobrança"
+questao_juridica: "A proposta esclarecia que o desconto na aposentadoria estava ligado a um cartão de crédito?"
+ratio_decidendi: "O documento apresentado pelo banco identificava a modalidade e a consignação da margem. A relatora observou que a autenticidade do instrumento não havia sido especificamente questionada."
+resumo_predator: "A 1ª Câmara Cível considerou comprovada a contratação e rejeitou a pretensão de anulação. Não reconheceu dano material ou moral indenizável."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["prova_contratacao","desconto_beneficio","dever_informacao"]
+  fatos_relevantes: ["contrato_claro","desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+  perfis_consumidor: ["aposentado_pensionista"]
+provas: ["contrato"]
+teses: [{"slug":"fraude_inexistencia_contratacao","status":"rejeitada"},{"slug":"violacao_dever_informacao_transparencia","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["dever_informacao_qualificado","onus_instituicao_provar_contratacao"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "nao_informado"
+  dano_moral: "indeferido"
+  processual: "Apelação desprovida."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-d04455a185bbe44c/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-d04455a185bbe44c/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

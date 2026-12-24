@@ -1,0 +1,41 @@
+id: "tjes-5000127-83-2023-8-08-0053"
+identificacao:
+  tribunal: "TJES"
+  processo: "5000127-83.2023.8.08.0053"
+  tipo_decisao: "acordao"
+  orgao_julgador: "4ª Câmara Cível"
+  relator: "Robson Luiz Albanez"
+  data_julgamento: "2026-01-15"
+  data_publicacao: null
+titulo: "Contrato assinado omitia dados de custo e prazo da obrigação"
+questao_juridica: "A assinatura supria a falta de informações sobre financiamento, taxa de juros e quitação?"
+ratio_decidendi: "O instrumento não explicava o valor financiado, os juros, a duração da obrigação e o efeito do desconto mínimo. A Câmara concluiu que a assinatura não demonstrava consentimento esclarecido."
+resumo_predator: "O TJES invalidou o contrato e determinou a compensação do crédito recebido. O dispositivo aplica a restituição em dobro a partir de 30/03/2021 e a simples ao período anterior. Outro trecho da ementa situa a dobra após essa data. A indenização foi de R$ 3 mil."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["dever_informacao","consentimento","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","assinatura"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
+fundamentos: ["autenticidade_nao_equivale_consentimento","informacao_sobre_amortizacao_e_custo","desconto_minimo_sem_amortizacao_adequada","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "mista"
+  dano_moral: "deferido"
+  processual: "Apelação do consumidor provida por unanimidade."
+  efeitos_materiais: ["Compensação dos valores depositados","Restituição conforme a data do desconto","Dano moral de R$ 3.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-16792594/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-16792594/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

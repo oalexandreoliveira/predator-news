@@ -63,7 +63,11 @@ export function recordToDecision(record, { consultedAt = today() } = {}) {
 async function verifyOfficial(url, fetchImpl) {
   return readTjdft(url, { headers: { accept: 'text/html,application/pdf,*/*' } }, async response => {
     if (!response.ok) return false;
-    return (await response.arrayBuffer()).byteLength >= 256;
+    const bytes = await response.arrayBuffer();
+    if (bytes.byteLength < 256) return false;
+    const text = fold(new TextDecoder().decode(bytes));
+    // Reject explicit access-error responses, not citations in a public ruling.
+    return !/(?:processo (?:em|sob) segredo de justica|processo sigiloso|acesso (?:negado|restrito)|nao (?:possui|tem) permissao (?:para|de) (?:acesso|visualizar)|documento indisponivel por sigilo)/.test(text);
   }, { fetchImpl });
 }
 

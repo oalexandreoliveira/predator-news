@@ -1,0 +1,42 @@
+id: "tjap-0002972-86-2022-8-03-0009"
+identificacao:
+  tribunal: "TJAP"
+  processo: "0002972-86.2022.8.03.0009"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Câmara Única"
+  data_julgamento: "2026-10-01"
+  data_publicacao: null
+  relator: "Augusto Cesar Gomes Leite"
+titulo: "Termo padronizado e liberação de crédito não demonstram ciência do rotativo"
+questao_juridica: "O termo de adesão e a movimentação dos valores provavam que a consumidora idosa compreendeu a RMC?"
+ratio_decidendi: "A Câmara Única considerou insuficiente a prova de que a consumidora conhecia o funcionamento da margem, os encargos e o crédito rotativo. A maioria reconheceu a gravidade dos descontos prolongados em verba alimentar."
+resumo_predator: "Em julgamento ampliado, a maioria manteve a nulidade, a devolução em dobro e a indenização de R$ 5 mil. O voto que propunha provimento parcial ficou vencido. O relator foi o juiz convocado Augusto Cesar Gomes Leite."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["dever_informacao","consentimento","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+  perfis_consumidor: ["idoso"]
+provas: ["contrato"]
+teses: [{"slug":"hipervulnerabilidade_consumidor_idoso","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"credito_saque_como_prova_negocio","status":"rejeitada"}]
+fundamentos: ["dever_informacao_qualificado","hipervulnerabilidade_consumidor_idoso","informacao_sobre_amortizacao_e_custo","desconto_indevido_em_beneficio","restituicao_conforme_boa_fe_objetiva"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Apelação do banco desprovida por maioria em quórum ampliado."
+  efeitos_materiais: ["Devolução em dobro","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_oficial"
+  recuperado_via: "portal_tribunal"
+  url_original: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.seam?x=26100608321082800000007948992"
+  url_inteiro_teor: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.seam?x=26100608321082800000007948992"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

@@ -1,0 +1,41 @@
+id: "tjma-0803185-34-2023-8-10-0040"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0803185-34.2023.8.10.0040"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Quinta Câmara de Direito Privado"
+  relator: "Paulo Sérgio Velten Pereira"
+  data_julgamento: null
+  data_publicacao: "2024-11-22"
+titulo: "Faturas sem compras e ausência do contrato levam à conversão do telesaque"
+questao_juridica: "Como tratar um saque quando as faturas só registram encargos e pagamentos em folha?"
+ratio_decidendi: "O banco não juntou o instrumento contratual. As faturas mostravam encargos e abatimentos sem outras operações com o cartão. A Câmara reconheceu erro sobre a modalidade e preservou o crédito efetivamente tomado."
+resumo_predator: "O TJMA determinou o recálculo pela taxa média do Banco Central para empréstimo consignado, com abatimento das prestações pagas. A dobra alcança apenas eventual excesso após a quitação apurada em liquidação. Não houve indenização moral."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["vicio_consentimento","uso_cartao","saque"]
+  fatos_relevantes: ["ausencia_contrato","saque_unico"]
+  meio_contratacao: "nao_informado"
+provas: ["faturas"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","conservacao_negocio_com_reequilibrio","primazia_realidade_economica_operacao","saque_unico_indicio_mutuo","dano_moral_exige_repercussao_concreta"]
+resultado:
+  contrato: "convertido"
+  conversao: "deferida"
+  repeticao_indebito: "dobro"
+  dano_moral: "indeferido"
+  processual: "Apelação da consumidora parcialmente provida."
+  efeitos_materiais: ["Recálculo em liquidação por arbitramento","Restituição em dobro condicionada à apuração de excesso"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-963dd3f44fe67783/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-963dd3f44fe67783/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

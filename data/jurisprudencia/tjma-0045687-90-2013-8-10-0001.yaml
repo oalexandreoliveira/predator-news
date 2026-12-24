@@ -1,0 +1,41 @@
+id: "tjma-0045687-90-2013-8-10-0001"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0045687-90.2013.8.10.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Kleber Costa Carvalho"
+  data_julgamento: null
+  data_publicacao: "2023-04-11"
+titulo: "Compras repetidas nas faturas mudam o desfecho de duas apelações"
+questao_juridica: "Que peso tiveram as compras realizadas com o cartão na avaliação da alegada falta de consentimento?"
+ratio_decidendi: "As faturas registravam compras em várias ocasiões. A Câmara entendeu que a utilização continuada evidenciava aceitação do serviço e que o pagamento integral da fatura permitia quitar o saldo."
+resumo_predator: "A 1ª Câmara Cível acolheu o segundo recurso e julgou improcedentes os pedidos de devolução e indenização. O primeiro apelo perdeu o objeto."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["uso_cartao","consentimento"]
+  fatos_relevantes: ["uso_reiterado_cartao"]
+  meio_contratacao: "nao_informado"
+provas: ["faturas","historico_uso"]
+teses: [{"slug":"uso_reiterado_confirma_contratacao","status":"acolhida"},{"slug":"abusividade_rmc_perpetuidade_divida","status":"rejeitada"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["uso_reiterado_cartao_indicio_consentimento","conduta_posterior_como_prova"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Segundo apelo provido e primeiro apelo prejudicado."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-f9baaa3516659e13/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-f9baaa3516659e13/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

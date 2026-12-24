@@ -1,3 +1,5 @@
+import { hasPublicDatajudLevel } from './publicity.mjs';
+
 const API_BASE = 'https://api-publica.datajud.cnj.jus.br';
 
 export class DatajudPublicApiError extends Error {
@@ -35,6 +37,6 @@ export async function searchDatajud({ tribunalAlias, apiKey = process.env.DATAJU
   const response = await fetchImpl(endpoint, { method: 'POST', headers: { accept: 'application/json', 'content-type': 'application/json', Authorization: `APIKey ${apiKey}` }, body: JSON.stringify(body), signal });
   if (!response.ok) throw new DatajudPublicApiError('http_error', `Datajud API returned ${response.status}`, { status: response.status });
   const payload = await response.json();
-  const hits = Array.isArray(payload?.hits?.hits) ? payload.hits.hits : [];
+  const hits = (Array.isArray(payload?.hits?.hits) ? payload.hits.hits : []).filter(hit => hasPublicDatajudLevel(hit?._source));
   return { endpoint, total: payload?.hits?.total ?? 0, timed_out: payload?.timed_out === true, records: hits.map(normalizeDatajudHit), raw_hits: hits };
 }

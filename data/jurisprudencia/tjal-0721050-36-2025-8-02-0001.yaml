@@ -1,0 +1,41 @@
+id: "tjal-0721050-36-2025-8-02-0001"
+identificacao:
+  tribunal: "TJAL"
+  processo: "0721050-36.2025.8.02.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Câmara Cível"
+  relator: "Fernando Tourinho de Omena Souza"
+  data_julgamento: "2026-02-26"
+  data_publicacao: "2026-02-27"
+titulo: "Recurso do banco reduz apenas o dano moral de R$ 5 mil para R$ 3 mil"
+questao_juridica: "Os documentos indicavam como os juros e o pagamento mínimo afetariam a duração da dívida?"
+ratio_decidendi: "As condições apresentadas não explicavam claramente a cobrança rotativa nem a falta de prazo final. A Câmara também não identificou compras, novos saques ou pagamento voluntário de faturas que demonstrassem a escolha do cartão."
+resumo_predator: "O recurso reduziu a indenização para R$ 3 mil. Permaneceram a invalidação do negócio, a cessação dos descontos e a devolução em dobro, com compensação do valor efetivamente disponibilizado."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["ausencia_uso_cartao_indicio_vicio","informacao_sobre_amortizacao_e_custo","restituicao_conforme_boa_fe_objetiva","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Apelação do banco parcialmente provida."
+  efeitos_materiais: ["Cessação dos descontos","Restituição em dobro com compensação","Dano moral reduzido a R$ 3.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjal-acordao-793523/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjal-acordao-793523/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

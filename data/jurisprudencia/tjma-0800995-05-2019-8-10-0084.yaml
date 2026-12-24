@@ -1,0 +1,41 @@
+id: "tjma-0800995-05-2019-8-10-0084"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800995-05.2019.8.10.0084"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Turma Recursal Cível e Criminal de Pinheiro"
+  relator: "Carlos Alberto Matos Brito"
+  data_julgamento: "2020-06-30"
+  data_publicacao: "2020-07-08"
+titulo: "Turma de Pinheiro afasta conversão que não constava dos pedidos"
+questao_juridica: "O juízo podia converter o cartão em empréstimo sem pedido da parte autora?"
+ratio_decidendi: "A Turma identificou que a ação discutia cobranças e reparação de danos, sem pedido de conversão. Também considerou suficiente a cópia do contrato com assinatura atribuída à parte autora."
+resumo_predator: "O banco obteve a reforma integral da sentença. Caíram a conversão determinada na origem e a indenização de R$ 5 mil. A Turma julgou improcedentes os pedidos iniciais."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["prova_contratacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","assinatura"]
+teses: [{"slug":"forca_probatoria_assinatura","status":"acolhida"},{"slug":"fraude_inexistencia_contratacao","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["assinatura_como_prova_autoria","onus_instituicao_provar_contratacao"]
+resultado:
+  contrato: "mantido"
+  conversao: "indeferida"
+  repeticao_indebito: "nao_informado"
+  dano_moral: "indeferido"
+  processual: "Recurso inominado do banco provido por unanimidade."
+  efeitos_materiais: ["Afastada a conversão determinada fora dos pedidos","Excluída a indenização de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-3bbdaac400670f77/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-tr-3bbdaac400670f77/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

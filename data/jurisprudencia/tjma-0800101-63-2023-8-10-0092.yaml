@@ -1,0 +1,41 @@
+id: "tjma-0800101-63-2023-8-10-0092"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0800101-63.2023.8.10.0092"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Quarta Câmara de Direito Privado"
+  relator: "José Jorge Figueiredo dos Anjos"
+  data_julgamento: "2024-04-11"
+  data_publicacao: "2024-04-24"
+titulo: "Conversão do cartão em mútuo não gera indenização automática"
+questao_juridica: "O reconhecimento de falha na explicação da modalidade também comprovava dano moral?"
+ratio_decidendi: "O banco não demonstrou que explicou o produto, mas a parte pretendia obter crédito e utilizou os recursos. A Câmara não identificou repercussão extrapatrimonial suficiente para indenizar."
+resumo_predator: "O agravo não mudou a conversão em empréstimo comum, com compensação do que já foi pago. O voto limita a devolução em dobro ao excesso relativo aos descontos posteriores a 31/03/2021."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["nao_informado"]
+teses: [{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["dever_informacao_qualificado","conservacao_negocio_com_reequilibrio","dano_moral_exige_repercussao_concreta","restituicao_conforme_boa_fe_objetiva"]
+resultado:
+  contrato: "convertido"
+  conversao: "deferida"
+  repeticao_indebito: "dobro"
+  dano_moral: "indeferido"
+  processual: "Agravo interno desprovido."
+  efeitos_materiais: ["Compensação das parcelas pagas","Dobra do saldo indevido nos limites temporais do voto"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-3c356bfda9e1e423/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-3c356bfda9e1e423/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

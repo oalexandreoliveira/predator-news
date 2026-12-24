@@ -1,0 +1,41 @@
+id: "tjes-5034939-74-2024-8-08-0035"
+identificacao:
+  tribunal: "TJES"
+  processo: "5034939-74.2024.8.08.0035"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Turma Recursal"
+  relator: "Rafael Fracalossi Menezes"
+  data_julgamento: "2025-10-31"
+  data_publicacao: null
+titulo: "Maioria mantém sentença que separou a devolução em dois períodos"
+questao_juridica: "A assinatura no termo demonstrava ciência sobre o custo e a possibilidade de prolongamento da dívida?"
+ratio_decidendi: "O banco apresentou termo assinado, mas o voto vencedor apontou falta de informação sobre encargos e quitação. A cobrança rotativa, sem amortização suficiente, levou a maioria a manter a sentença."
+resumo_predator: "A Turma manteve a inexigibilidade dos débitos e a indenização de R$ 5 mil. A sentença preservada distingue descontos anteriores a 15/12/2021, com restituição simples, e posteriores, com devolução em dobro. A divergência propunha improcedência."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","assinatura"]
+teses: [{"slug":"abusividade_rmc_perpetuidade_divida","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"}]
+fundamentos: ["autenticidade_nao_equivale_consentimento","desconto_minimo_sem_amortizacao_adequada","informacao_sobre_amortizacao_e_custo","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "mista"
+  dano_moral: "deferido"
+  processual: "Recurso inominado do banco desprovido por maioria."
+  efeitos_materiais: ["Mantido o marco temporal da sentença para a devolução","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-16591228/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-16591228/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

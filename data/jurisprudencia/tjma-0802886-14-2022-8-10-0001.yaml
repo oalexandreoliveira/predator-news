@@ -1,0 +1,41 @@
+id: "tjma-0802886-14-2022-8-10-0001"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0802886-14.2022.8.10.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "Quarta Câmara de Direito Privado"
+  relator: "José Jorge Figueiredo dos Anjos"
+  data_julgamento: "2024-04-04"
+  data_publicacao: "2024-04-22"
+titulo: "Agravo altera a decisão anterior e assegura recálculo em parcelas fixas"
+questao_juridica: "Que efeitos a falha de informação produziu sobre o cartão e os valores já pagos?"
+ratio_decidendi: "O banco não demonstrou adesão esclarecida ao cartão. A Câmara preservou o crédito como empréstimo consignado, com parcelas fixas e juros de mercado da época da contratação."
+resumo_predator: "O TJMA cancelou o cartão e determinou a compensação dos pagamentos. A devolução em dobro depende de saldo favorável após o recálculo e respeita o limite de cinco anos contado para trás a partir do ajuizamento. O dano moral foi afastado."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["nao_informado"]
+teses: [{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["dever_informacao_qualificado","conservacao_negocio_com_reequilibrio","onus_instituicao_provar_contratacao"]
+resultado:
+  contrato: "convertido"
+  conversao: "deferida"
+  repeticao_indebito: "dobro"
+  dano_moral: "indeferido"
+  processual: "Agravo interno parcialmente provido."
+  efeitos_materiais: ["Cancelamento do cartão","Apuração do saldo em liquidação"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-4e9248aef7330b1a/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-4e9248aef7330b1a/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

@@ -1,0 +1,41 @@
+id: "tjes-5028800-42-2024-8-08-0024"
+identificacao:
+  tribunal: "TJES"
+  processo: "5028800-42.2024.8.08.0024"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Câmara Cível"
+  relator: "Fernando Estevam Bravin Ruy"
+  data_julgamento: "2026-03-06"
+  data_publicacao: null
+titulo: "Compras em lojas e evolução do saldo afastam alegação de erro na RMC"
+questao_juridica: "As faturas confirmavam uso do cartão e redução do saldo com os pagamentos?"
+ratio_decidendi: "A Câmara confrontou as autorizações contratuais com as faturas. Identificou compras em estabelecimentos diversos e rejeitou a alegação de que os descontos não reduziam o saldo."
+resumo_predator: "O tribunal reformou a sentença e julgou improcedentes os pedidos iniciais. Afastou a conversão em empréstimo, a devolução dos descontos e a condenação por dano moral."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["prova_contratacao","uso_cartao","consentimento"]
+  fatos_relevantes: ["contrato_claro","uso_reiterado_cartao"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","faturas","historico_uso"]
+teses: [{"slug":"uso_reiterado_confirma_contratacao","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"violacao_dever_informacao_transparencia","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["uso_reiterado_cartao_indicio_consentimento","informacao_sobre_amortizacao_e_custo"]
+resultado:
+  contrato: "mantido"
+  conversao: "indeferida"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Apelação do banco parcialmente provida por unanimidade."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-17393380/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-17393380/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

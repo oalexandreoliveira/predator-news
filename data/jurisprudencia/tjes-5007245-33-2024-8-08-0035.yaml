@@ -1,0 +1,41 @@
+id: "tjes-5007245-33-2024-8-08-0035"
+identificacao:
+  tribunal: "TJES"
+  processo: "5007245-33.2024.8.08.0035"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Turma Recursal"
+  relator: "Walmea Elyze Carvalho"
+  data_julgamento: "2025-09-23"
+  data_publicacao: null
+titulo: "Voto vencedor declara inexistência do cartão e manda liberar a margem"
+questao_juridica: "O instrumento esclarecia que o desconto mensal correspondia ao mínimo de uma fatura?"
+ratio_decidendi: "A maioria entendeu que o documento não explicava o custo e a duração da dívida e que o consumidor pretendia um empréstimo convencional. O pagamento mensal do mínimo reforçou a conclusão de erro sobre o produto."
+resumo_predator: "A ementa menciona nulidade. O dispositivo vencedor declarou a inexistência do contrato e determinou a devolução em dobro, com compensação do depósito, indenização de R$ 5 mil e liberação da margem no INSS. A proposta de improcedência ficou vencida."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["dever_informacao_qualificado","informacao_sobre_amortizacao_e_custo","desconto_minimo_sem_amortizacao_adequada","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "inexistente"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Recurso inominado do consumidor provido por maioria."
+  efeitos_materiais: ["Desaverbação e liberação da margem","Compensação do crédito recebido","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-15941587/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-15941587/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

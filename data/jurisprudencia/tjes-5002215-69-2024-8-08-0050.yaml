@@ -1,0 +1,41 @@
+id: "tjes-5002215-69-2024-8-08-0050"
+identificacao:
+  tribunal: "TJES"
+  processo: "5002215-69.2024.8.08.0050"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Turma Recursal"
+  relator: "Walmea Elyze Carvalho"
+  data_julgamento: "2026-03-02"
+  data_publicacao: null
+titulo: "Banco não exibe comprovantes dos saques e Turma ordena liberação da margem"
+questao_juridica: "Qual foi o efeito da falta de prova dos saques e da documentação da assinatura a rogo?"
+ratio_decidendi: "O instrumento não esclarecia o crédito rotativo. A Turma apontou falhas nos documentos relativos à assinatura a rogo e às testemunhas. O banco tampouco atendeu à ordem de apresentar os comprovantes de uso do cartão."
+resumo_predator: "O colegiado invalidou a RMC e determinou a devolução em dobro, com compensação do depósito, e R$ 5 mil por dano moral. Fixou prazo de dez dias para liberar a margem e retirar a averbação no INSS."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["prova_contratacao","vicio_consentimento","dever_informacao","saque","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato"]
+teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["onus_instituicao_provar_contratacao","dever_informacao_qualificado","formalidades_contratacao_analfabeto","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Recurso inominado provido por unanimidade."
+  efeitos_materiais: ["Desaverbação e liberação da margem em dez dias","Compensação do depósito","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-18271510/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-18271510/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

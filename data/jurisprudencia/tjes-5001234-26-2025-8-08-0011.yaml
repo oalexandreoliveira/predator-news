@@ -1,0 +1,42 @@
+id: "tjes-5001234-26-2025-8-08-0011"
+identificacao:
+  tribunal: "TJES"
+  processo: "5001234-26.2025.8.08.0011"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Ewerton Schwab Pinto Júnior"
+  data_julgamento: "2025-08-18"
+  data_publicacao: null
+titulo: "Assinatura eletrônica em termo padrão não afastou erro do consumidor idoso"
+questao_juridica: "Que informação faltava para demonstrar a escolha consciente do cartão com RMC?"
+ratio_decidendi: "O banco apresentou termo eletrônico padronizado. Para a Câmara, o documento não demonstrou que o consumidor idoso foi esclarecido sobre a diferença entre o cartão e o empréstimo que buscava."
+resumo_predator: "O tribunal manteve a nulidade, a restituição simples e o dano moral de R$ 5 mil. A alteração de ofício alcançou apenas os honorários, fixados em 10% e majorados para 12% em grau recursal."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["contratacao_digital","vicio_consentimento","dever_informacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "digital"
+  perfis_consumidor: ["idoso"]
+provas: ["contrato","assinatura"]
+teses: [{"slug":"hipervulnerabilidade_consumidor_idoso","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"validade_contratacao_digital","status":"rejeitada"}]
+fundamentos: ["autenticidade_nao_equivale_consentimento","dever_informacao_qualificado","hipervulnerabilidade_consumidor_idoso","desconto_indevido_em_beneficio"]
+resultado:
+  contrato: "anulado"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "simples"
+  dano_moral: "deferido"
+  processual: "Apelação do banco desprovida, com ajuste de ofício dos honorários."
+  efeitos_materiais: ["Restituição simples","Dano moral de R$ 5.000"]
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjes-acordao-15027454/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjes-acordao-15027454/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

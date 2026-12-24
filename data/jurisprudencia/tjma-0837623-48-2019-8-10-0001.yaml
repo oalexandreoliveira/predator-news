@@ -1,0 +1,41 @@
+id: "tjma-0837623-48-2019-8-10-0001"
+identificacao:
+  tribunal: "TJMA"
+  processo: "0837623-48.2019.8.10.0001"
+  tipo_decisao: "acordao"
+  orgao_julgador: "1ª Câmara Cível"
+  relator: "Kleber Costa Carvalho"
+  data_julgamento: "2023-02-09"
+  data_publicacao: "2023-02-14"
+titulo: "Desbloqueio e saques corroboram a aceitação das condições do cartão"
+questao_juridica: "O comportamento após a adesão confirmou a escolha da modalidade consignada?"
+ratio_decidendi: "A 1ª Câmara Cível examinou as cláusulas que autorizavam o desconto em folha. Considerou que o desbloqueio e os saques reforçavam a prova de conhecimento do produto."
+resumo_predator: "O TJMA manteve a sentença e reconheceu a regularidade das cobranças. A parte autora não obteve restituição nem reparação moral."
+contexto:
+  produtos: ["cartao_credito_consignado"]
+  temas: ["uso_cartao","consentimento","saque"]
+  fatos_relevantes: ["contrato_claro"]
+  meio_contratacao: "nao_informado"
+provas: ["contrato","historico_uso"]
+teses: [{"slug":"credito_saque_como_prova_negocio","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"rejeitada"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
+fundamentos: ["conduta_posterior_como_prova","dever_informacao_qualificado"]
+resultado:
+  contrato: "mantido"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "indeferida"
+  dano_moral: "indeferido"
+  processual: "Apelação da parte autora desprovida por unanimidade."
+  efeitos_materiais: []
+fonte:
+  natureza: "jurisprudencia_agregada_auditavel"
+  recuperado_via: "jusratio"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-2513021527cc5d28/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-2513021527cc5d28/inteiro-teor"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-24"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"

@@ -1,0 +1,81 @@
+{
+  "candidate_id": "cand-tjal-0701019-46-2024-8-02-0060",
+  "batch_id": "onda-2-ap-al-es-2026-12-24",
+  "status": "validated",
+  "synthetic": false,
+  "discovery": {
+    "source": "jusratio",
+    "date": "2026-12-24",
+    "query": "Acórdãos sobre cartão de crédito consignado com reserva de margem consignável RMC ou RCC em benefício previdenciário: dever de informação, vício de consentimento, erro substancial e prova da contratação, restituição de descontos e danos morais",
+    "source_url": "https://api.jusratio.com.br/v1/docs/tjal-acordao-781167/inteiro-teor"
+  },
+  "identity": {
+    "tribunal": "TJAL",
+    "processo": "0701019-46.2024.8.02.0060",
+    "tipo_decisao": "acordao",
+    "orgao_julgador": "1ª Câmara Cível",
+    "relator": "Adriana Carla Feitosa Martins",
+    "data_julgamento": "2026-01-28",
+    "data_publicacao": "2026-01-29"
+  },
+  "fingerprints": {
+    "source_url": "https://api.jusratio.com.br/v1/docs/tjal-acordao-781167/inteiro-teor",
+    "full_text_hash": null
+  },
+  "source": {
+    "natureza": "jurisprudencia_agregada_auditavel",
+    "recuperado_via": "jusratio",
+    "url_original": "https://api.jusratio.com.br/v1/docs/tjal-acordao-781167/inteiro-teor",
+    "url_inteiro_teor": "https://api.jusratio.com.br/v1/docs/tjal-acordao-781167/inteiro-teor",
+    "consultado_em": "2026-12-24",
+    "verification": "Conferência do inteiro teor agregado por número de processo, órgão, relatoria e resultado."
+  },
+  "deduplication": {
+    "status": "unique",
+    "keys": [
+      "TJAL",
+      "0701019-46.2024.8.02.0060"
+    ],
+    "baseline": "e726a413fe2d4a9b8b50372d3753e6882b67a090"
+  },
+  "classification": {
+    "status": "validated",
+    "review_focus": "Formalidades da adesão de pessoa idosa e analfabeta",
+    "canonical_path": "data/jurisprudencia/tjal-0701019-46-2024-8-02-0060.yaml"
+  },
+  "review": {
+    "decision": "approved",
+    "reviewer_id": "oalexandreoliveira",
+    "reviewed_at": "2026-12-24",
+    "final": true,
+    "mode": "batch_confirmation",
+    "notes": "Alexandre Oliveira aprovou em lote as candidaturas da triagem de 24/12/2026. A classificação editorial foi produzida na conferência documental."
+  },
+  "publishability": {
+    "eligible_source": true,
+    "reason": "full_text_checked_and_batch_approved"
+  },
+  "original_identity": {
+    "tribunal": "TJAL",
+    "processo": "0701019-46.2024.8.02.0060",
+    "tipo_decisao": "acordao",
+    "orgao_julgador": "1ª Câmara Cível",
+    "relator": "Juíza Conv. Adriana Carla Feitosa Martins",
+    "data_julgamento": "2026-01-28",
+    "data_publicacao": null
+  },
+  "canonical_path": "data/jurisprudencia/tjal-0701019-46-2024-8-02-0060.yaml",
+  "validation": {
+    "date": "2026-12-24",
+    "source_checked": true,
+    "corpus_base": "e726a413fe2d4a9b8b50372d3753e6882b67a090",
+    "review_mode": "batch_confirmation",
+    "approved_for_publication_on": "2026-12-24",
+    "sections_checked": [
+      "identificação",
+      "fundamentação",
+      "resultado colegiado"
+    ],
+    "date_note": "Data de julgamento indicada na fonte ou data final da sessão identificada no acórdão."
+  }
+}

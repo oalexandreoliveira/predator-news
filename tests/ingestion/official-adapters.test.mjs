@@ -70,3 +70,20 @@ test('coleta preserva decisões revisadas, sem aprovar os próximos lotes', () =
   assert.equal(reviewedDecision({revisao:{status:'automatizada_pendente_revisao_humana'}}), false);
   assert.equal(reviewedDecision({}), false);
 });
+
+
+test('publicidade: busca DataJud devolve apenas itens com nível explicitamente público', async () => {
+  const hits = [0, '0', 1, null, undefined].map((nivelSigilo, i) => ({_id: 'synthetic-'+i, _source:{nivelSigilo}}));
+  hits.push({_id:'synthetic-denied',_source:{nivelSigilo:0,segredoJustica:true}});
+  const result = await searchDatajud({tribunalAlias:'tjdft',apiKey:'test-key',body:{size:10},fetchImpl:async()=>({ok:true,json:async()=>({hits:{hits}})})});
+  assert.equal(result.raw_hits.length,2);
+  assert.equal(result.records.length,2);
+});
+
+test('publicidade: TJDFT elimina registros com restrição expressa, inclusive antes de normalizar', async () => {
+  const publicRecord = {base:'acordaos', identificador:'1', uuid:'u', possuiInteiroTeor:true, inteiroTeor:'texto'};
+  const restricted = [{...publicRecord,segredoJustica:true},{...publicRecord,nivelSigilo:1},{...publicRecord,sigiloso:'Sim'},{...publicRecord,acessoRestrito:true}];
+  for(const record of restricted) {assert.equal(buildTjdfDecisionUrl(record),null);assert.equal(normalizeTjdfRecord(record),null);}
+  const result=await searchTjdf({query:'RMC',fetchImpl:async()=>({ok:true,json:async()=>({registros:[...restricted,publicRecord]})})});
+  assert.equal(result.records.length,1);assert.equal(result.candidates.length,1);
+});

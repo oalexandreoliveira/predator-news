@@ -1,4 +1,5 @@
 import { setTimeout as delay } from 'node:timers/promises';
+import { hasRestrictedAccess } from './publicity.mjs';
 
 // Only read-only searches and document retrievals are safe to repeat.
 export async function readTjdft(url, init, consume, {
@@ -50,12 +51,13 @@ const assertPage = (pagina, tamanho) => {
 };
 
 export function buildTjdfDecisionUrl(record) {
-  if (String(record?.base ?? '').toLowerCase() !== 'acordaos') return null;
+  if (hasRestrictedAccess(record) || String(record?.base ?? '').toLowerCase() !== 'acordaos') return null;
   if (!record?.identificador || !record?.uuid) return null;
   return `${DETAIL_BASE}/${encodeURIComponent(record.identificador)}/inteiro-teor/${encodeURIComponent(record.uuid)}`;
 }
 
 export function normalizeTjdfRecord(record, { batchId = 'tjdft-api' } = {}) {
+  if (hasRestrictedAccess(record)) return null;
   const process = record?.processo ?? null;
   const sourceUrl = buildTjdfDecisionUrl(record);
   const fullText = typeof record?.inteiroTeor === 'string' ? record.inteiroTeor.trim() : '';
@@ -101,6 +103,6 @@ export async function searchTjdf({ query, termosAcessorios = [], pagina = 0, tam
     if (!response.ok) throw new TjdfPublicApiError('http_error', `TJDFT API returned ${response.status}`, { status: response.status });
     return response.json();
   }, { fetchImpl });
-  const records = Array.isArray(payload.registros) ? payload.registros : [];
+  const records = (Array.isArray(payload.registros) ? payload.registros : []).filter(record => !hasRestrictedAccess(record));
   return { endpoint: ENDPOINT, hits: payload.hits ?? 0, pagina, tamanho, agregacoes: payload.agregacoes ?? payload['agregações'] ?? {}, records, candidates: records.map(record => normalizeTjdfRecord(record, { batchId: `tjdft-${Date.now()}` })) };
 }
