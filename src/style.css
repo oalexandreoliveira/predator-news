@@ -170,7 +170,16 @@ html:has(#navigation[open]){overflow:hidden}
 .about{border-top:1px solid var(--ink);padding-top:var(--gap)}
 .about h2{font-size:clamp(30px,3vw,44px);margin:16px 0}
 .about p:last-child{max-width:70ch;font-size:19px}
-.lt-bottom{justify-content:space-between;border-top:1px solid var(--rule);font-size:15px;padding:26px 0;gap:20px;margin-top:var(--gap)}
+/* Identificação profissional e publicidade na advocacia */
+.lt-colophon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);margin-top:var(--gap);padding-block:clamp(24px,2.6vw,38px);border-top:1px solid var(--ink);gap:var(--gap)}
+.lt-colophon section+section{border-left:1px solid var(--rule);padding-left:var(--gap)}
+.lt-colophon p{max-width:65ch}
+.lt-colophon .lt-credit{margin:13px 0 7px;color:var(--ink);font:540 clamp(25px,2.1vw,30px)/1.15 var(--serif);letter-spacing:-.025em;text-wrap:balance}
+.lt-colophon .lt-icon{color:var(--signal);vertical-align:baseline}
+.lt-colophon a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.lt-profiles{display:flex;gap:0 22px;flex-wrap:wrap;margin-top:6px;font-size:16px;font-weight:550}
+.lt-profiles a{display:inline-flex;align-items:center;gap:4px;padding-block:6px}
+.lt-bottom{justify-content:space-between;border-top:1px solid var(--rule);font-size:15px;padding:26px 0;gap:20px}
 .lt-bottom p{color:var(--muted)}
 
 /* Pesquisa e fichas jurídicas */
@@ -305,6 +314,8 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
   .lt-row-title{margin-bottom:12px}
   .lt-practice details>div{margin-inline:0}
   .lt-filters{gap:10px}
+  .lt-colophon{grid-template-columns:minmax(0,1fr);gap:18px}
+  .lt-colophon section+section{border-left:0;border-top:1px solid var(--rule);padding:24px 0 0}
   .lt-bottom{display:grid;grid-template-columns:1fr auto;gap:12px}
   .lt-bottom a:last-child{grid-row:1;grid-column:2}
   .lt-bottom p{grid-column:1/-1}
@@ -350,8 +361,11 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
 @media print{
   html,body{background:white!important}
   body *{background:transparent!important;color:#111!important;box-shadow:none!important;border-color:#ddd!important}
-  .lt-top,.lt-tools,#navigation,.lt-bottom a:last-child,.copy-quote,.back,.lt-progress,.lt-art,.lt-filters,.legal-search-row,.legal-filter-grid{display:none!important}
+  .lt-top,.lt-tools,#navigation,.lt-bottom a:last-child,.lt-profiles,.copy-quote,.back,.lt-progress,.lt-art,.lt-filters,.legal-search-row,.legal-filter-grid{display:none!important}
   .lt-main,.edition-page,.decision-page,.entity-page{padding:0;border:0;max-width:none}
+  #expediente{break-inside:avoid}
+  .lt-colophon{font-size:10pt;gap:14px;margin-top:15px;padding-block:15px}
+  .lt-colophon .lt-credit{font-size:15pt}
   .edition-body{font-size:11pt}
   h1,h2,h3,.edition-news-head{break-after:avoid}
   .legal-card,.entity-card,.editorial-statement,.decision-review-notice{break-inside:avoid}

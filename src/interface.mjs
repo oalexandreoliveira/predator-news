@@ -49,7 +49,7 @@ export function createInterface({ base, latest, editions, metrics }) {
 <link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg?v=aspas">
 <link rel="preload" href="${assets}/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${assets}/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${html(home)}assets/style.css?v=imprensa-2">
+<link rel="stylesheet" href="${html(home)}assets/style.css?v=imprensa-3">
 <script defer src="${assets}/site.js"></script></head>
 <body id="inicio">
 <a class="lt-skip" href="#conteudo">Ir para o conteúdo</a>
@@ -73,8 +73,27 @@ export function createInterface({ base, latest, editions, metrics }) {
 </dialog>
 <div class="lt-width" id="conteudo" tabindex="-1">
   ${content}
-  <footer class="lt-bottom">${brand}<p>Conteúdo jurídico informativo. Leitura crítica para decisões melhores.</p>
-    <a href="#inicio" aria-label="Voltar ao topo" title="Voltar ao topo">${icon("arrow-up",20)}</a>
+  <footer id="expediente">
+    <div class="lt-colophon">
+      <section aria-labelledby="professional-title">
+        <h2 class="signal" id="professional-title">Expediente</h2>
+        <p class="lt-credit">Alexandre Oliveira</p>
+        <p>Advogado · OAB/MA 32.892</p>
+        <div class="lt-profiles">
+          <a href="https://alexandreoliveiraadv.com.br/" target="_blank" rel="noopener noreferrer">Site do escritório ${icon("arrow-up-right",15)}</a>
+          <a href="https://www.instagram.com/alexandre.oliveira.adv/" target="_blank" rel="noopener noreferrer">Instagram ${icon("arrow-up-right",15)}</a>
+        </div>
+      </section>
+      <section aria-labelledby="publicity-title">
+        <h2 class="signal" id="publicity-title">Publicidade na advocacia</h2>
+        <p class="lt-credit"><a href="https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021" target="_blank" rel="noopener noreferrer" title="Ler a íntegra no site do Conselho Federal da OAB">Provimento nº 205/2021 da OAB ${icon("arrow-up-right",19)}</a></p>
+        <p>A publicidade profissional deve ser informativa, discreta e sóbria. São vedadas a captação de clientela e a mercantilização da advocacia.</p>
+      </section>
+    </div>
+    <div class="lt-bottom">
+      ${brand}<p>O conteúdo do Litigante é informativo. A orientação jurídica depende da análise de cada caso.</p>
+      <a href="#inicio" aria-label="Voltar ao topo" title="Voltar ao topo">${icon("arrow-up",20)}</a>
+    </div>
   </footer>
 </div>
 <div class="lt-toast" role="status"></div>
