@@ -1,0 +1,41 @@
+id: "tjpa-0801447-93-2025-8-14-0051"
+identificacao:
+  tribunal: "TJPA"
+  processo: "0801447-93.2025.8.14.0051"
+  tipo_decisao: "acordao"
+  orgao_julgador: "3ª Turma de Direito Privado"
+  relator: "Maria Filomena de Almeida Buarque"
+  data_julgamento: "2026-08-04"
+  data_publicacao: null
+titulo: "Biometria sem vínculo demonstrado com a contratação da RMC"
+questao_juridica: "A fotografia e os registros de biometria identificavam a operação impugnada pelo beneficiário?"
+ratio_decidendi: "O banco não vinculou os registros digitais ao negócio contestado por prova técnica ou outro elemento seguro. Também não demonstrou que a transferência alegada decorria daquele cartão. O colegiado afastou a compensação e considerou a cobrança posterior a março de 2021 contrária à boa-fé objetiva."
+resumo_predator: "A 3ª Turma de Direito Privado acolheu a apelação do consumidor. Declarou inexistente a relação relativa ao cartão, determinou a devolução em dobro e fixou em R$ 3.000 a indenização pelos descontos no benefício."
+contexto:
+  produtos: ["rmc","cartao_credito_consignado"]
+  temas: ["contratacao_digital","prova_contratacao","desconto_beneficio"]
+  fatos_relevantes: ["desconto_beneficio"]
+  meio_contratacao: "digital"
+provas: ["contrato","comprovante_transferencia"]
+teses: [{"slug":"fraude_inexistencia_contratacao","status":"acolhida"},{"slug":"validade_contratacao_digital","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"}]
+fundamentos: ["onus_instituicao_provar_contratacao","rastreabilidade_contratacao_digital","desconto_indevido_em_beneficio","restituicao_conforme_boa_fe_objetiva"]
+resultado:
+  contrato: "inexistente"
+  conversao: "nao_aplicavel"
+  repeticao_indebito: "dobro"
+  dano_moral: "deferido"
+  processual: "Apelação do consumidor provida."
+  efeitos_materiais: ["Compensação afastada","Dano moral de R$ 3.000"]
+fonte:
+  natureza: "jurisprudencia_oficial"
+  recuperado_via: "portal_tribunal"
+  url_original: "https://www.tjpa.jus.br//CMSPortal/VisualizarArquivo?idArquivo=2275876"
+  url_inteiro_teor: "https://www.tjpa.jus.br//CMSPortal/VisualizarArquivo?idArquivo=2275876"
+  consultado_em: "2026-12-24"
+autoridade: "persuasiva"
+status: "ativo"
+revisao:
+  status: "confirmada_por_humano"
+  analisado_em: "2026-12-03"
+  revisado_em: "2026-12-24"
+  revisor: "Alexandre Oliveira"
