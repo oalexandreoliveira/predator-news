@@ -1,0 +1,63 @@
+id: tjrr-0821527-60-2022-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0821527-60.2022.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Mozarildo Cavalcanti
+  data_julgamento: 2025-07-25
+  data_publicacao: 2025-07-25
+titulo: Sem prova de ciência, cartão é cancelado e devolução é simples
+questao_juridica: A falta de prova da ciência do consumidor garante devolução em dobro
+  e dano moral?
+ratio_decidendi: O colegiado concluiu que o banco não provou o pleno e inequívoco
+  conhecimento da operação, como exige o IRDR nº 5. Não reconheceu má-fé nem os requisitos
+  do dano moral.
+resumo_predator: O TJRR determinou o cancelamento do cartão e o fim dos descontos
+  no benefício. A devolução é simples, e o dano moral foi negado.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: nao_informado
+  conversao: nao_informado
+  repeticao_indebito: simples
+  dano_moral: indeferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Cancelamento do cartão
+    - Fim dos descontos no benefício
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

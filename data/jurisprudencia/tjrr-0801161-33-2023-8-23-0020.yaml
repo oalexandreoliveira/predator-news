@@ -1,0 +1,75 @@
+id: tjrr-0801161-33-2023-8-23-0020
+identificacao:
+  tribunal: TJRR
+  processo: 0801161-33.2023.8.23.0020
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2025-08-22
+  data_publicacao: 2025-08-22
+titulo: Áudio acelerado e confuso derruba RMC vendida por telefone
+questao_juridica: A venda por telefone, com explicação rápida e confusa, cumpre o
+  dever de informação?
+ratio_decidendi: O colegiado concluiu que o áudio mostrava informações passadas de
+  forma acelerada, confusa e quase incompreensível à consumidora idosa, mesmo diante
+  das perguntas dela.
+resumo_predator: O TJRR manteve a nulidade do contrato e o dano moral de R$ 5.000,00.
+  A devolução em dobro segue o marco temporal do STJ. A prescrição é de cinco anos,
+  contados do último desconto.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - descontos_sucessivos_e_prescricao
+  - restituicao_conforme_boa_fe_objetiva
+  - credito_comprovado_para_compensacao
+  - desconto_indevido_em_beneficio
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: anulado
+  conversao: nao_informado
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso do banco desprovido.
+  efeitos_materiais:
+    - Dano moral de R$ 5.000,00
+    - Compensação autorizada na sentença
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

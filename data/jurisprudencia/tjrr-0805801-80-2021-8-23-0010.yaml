@@ -1,0 +1,66 @@
+id: tjrr-0805801-80-2021-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0805801-80.2021.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Antônio Augusto Martins Neto
+  data_julgamento: 2022-07-29
+  data_publicacao: 2022-08-01
+titulo: Dívida paga três vezes é quitada, com prescrição de dez anos
+questao_juridica: Qual é o prazo para pedir a revisão do cartão e a devolução dos
+  valores?
+ratio_decidendi: O colegiado aplicou o prazo de dez anos do Código Civil. No mérito,
+  concluiu que faltou informação clara e que o consumidor já havia pagado mais que
+  o triplo do valor recebido.
+resumo_predator: O TJRR declarou a dívida quitada, cancelou o cartão e encerrou os
+  descontos. Negou a devolução e o dano moral. A decisão é anterior ao IRDR nº 5 do
+  TJRR. Acórdãos de 2025 do tribunal aplicam prazo de cinco anos.
+contexto:
+  produtos:
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: nao_informado
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso do consumidor parcialmente provido.
+  efeitos_materiais:
+    - Dívida declarada quitada
+    - Cancelamento do cartão e fim dos descontos
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

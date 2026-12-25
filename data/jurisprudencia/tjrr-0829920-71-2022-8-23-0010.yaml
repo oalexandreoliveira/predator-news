@@ -1,0 +1,71 @@
+id: tjrr-0829920-71-2022-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0829920-71.2022.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Cristóvão Suter
+  data_julgamento: 2025-08-22
+  data_publicacao: 2025-08-26
+titulo: Contrato claro e uso do cartão mantêm a RMC, sem má-fé do autor
+questao_juridica: Contrato claro, depósitos e uso do cartão afastam o vício de consentimento?
+ratio_decidendi: O colegiado concluiu que o contrato indicava vencimento, juros e
+  pagamento mínimo, e que os depósitos e o uso do cartão foram comprovados. O consumidor
+  não provou o vício alegado.
+resumo_predator: O TJRR manteve o cartão consignado e negou a devolução dos valores
+  e a indenização. Afastou a decadência, porque o prazo se renova a cada desconto,
+  e também a litigância de má-fé.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+    - uso_cartao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - comprovante_transferencia
+  - historico_uso
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - uso_reiterado_cartao_indicio_consentimento
+  - credito_em_conta_comprova_liberacao
+  - descontos_sucessivos_e_prescricao
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Litigância de má-fé afastada
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

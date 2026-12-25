@@ -1,0 +1,57 @@
+id: tjrr-0800348-58-2021-8-23-0090
+identificacao:
+  tribunal: TJRR
+  processo: 0800348-58.2021.8.23.0090
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Rodrigo Bezerra Delgado
+  data_julgamento: 2022-04-21
+  data_publicacao: 2022-04-21
+titulo: Prazo conta do último desconto, mas conversão é negada
+questao_juridica: O cartão consignado pode ser equiparado ao empréstimo consignado
+  comum?
+ratio_decidendi: O colegiado concluiu que o prazo começa no último desconto, por se
+  tratar de relação continuada. No mérito, não viu vício de consentimento nem base
+  para equiparar o cartão ao empréstimo consignado.
+resumo_predator: O TJRR afastou a prescrição e a decadência, mas manteve o cartão
+  consignado e negou a equiparação ao empréstimo comum. A decisão é anterior ao IRDR
+  nº 5 do TJRR.
+contexto:
+  produtos:
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - vicio_consentimento
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+fundamentos:
+  - descontos_sucessivos_e_prescricao
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,54 @@
+id: tjrr-0801875-09-2023-8-23-0047
+identificacao:
+  tribunal: TJRR
+  processo: 0801875-09.2023.8.23.0047
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Elaine Bianchi
+  data_julgamento: 2025-06-27
+  data_publicacao: 2025-06-27
+titulo: Dano moral de R$ 3 mil é mantido em RMC irregular
+questao_juridica: Quando cabe aumentar a indenização por dano moral em caso de RMC
+  irregular?
+ratio_decidendi: O colegiado concluiu que o aumento só cabe quando o valor não basta
+  para compensar o dano e desestimular a conduta. Considerou os R$ 3.000,00 adequados
+  ao caso.
+resumo_predator: O TJRR negou o pedido para aumentar a indenização e manteve o dano
+  moral de R$ 3.000,00 pela contratação irregular do cartão consignado.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: nao_informado
+  conversao: nao_informado
+  repeticao_indebito: nao_informado
+  dano_moral: deferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Dano moral de R$ 3.000,00
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

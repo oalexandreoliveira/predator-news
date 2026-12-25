@@ -1,0 +1,55 @@
+id: tjrr-0831847-04-2024-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0831847-04.2024.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Mozarildo Cavalcanti
+  data_julgamento: 2025-06-13
+  data_publicacao: 2025-06-16
+titulo: Contrato é mantido, mas os juros do cartão são reduzidos
+questao_juridica: Os juros podem ser revistos mesmo quando a contratação do cartão
+  é válida?
+ratio_decidendi: O colegiado concluiu que a consumidora conhecia a operação, mas que
+  os juros eram abusivos em comparação com operações semelhantes.
+resumo_predator: O TJRR manteve o cartão consignado e mandou ajustar os juros aos
+  índices do Banco Central para o cartão de crédito rotativo.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - juros_abusivos
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - juros_da_modalidade_reconhecida
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Juros ajustados aos índices do Banco Central para o cartão rotativo
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,64 @@
+id: tjrr-0800450-21-2021-8-23-0045
+identificacao:
+  tribunal: TJRR
+  processo: 0800450-21.2021.8.23.0045
+  tipo_decisao: acordao
+  orgao_julgador: Segunda Turma Cível
+  relator: Luiz Fernando Mallet
+  data_julgamento: 2022-10-21
+  data_publicacao: 2022-10-21
+titulo: Quem pagou 50% a mais que o recebido tem a dívida quitada
+questao_juridica: O pagamento acima do valor recebido permite declarar quitada a dívida
+  do cartão?
+ratio_decidendi: O colegiado concluiu que o banco não informou com clareza o serviço,
+  o que gerou dívida progressiva e praticamente perpétua. O consumidor já havia pagado
+  cerca de 50% a mais do que recebeu.
+resumo_predator: O TJRR declarou a dívida quitada, cancelou o cartão e encerrou os
+  descontos. Negou a devolução, por falta de má-fé, e o dano moral. A decisão é anterior
+  ao IRDR nº 5 do TJRR.
+contexto:
+  produtos:
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: nao_informado
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso do consumidor parcialmente provido.
+  efeitos_materiais:
+    - Dívida declarada quitada
+    - Cancelamento do cartão e fim dos descontos
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

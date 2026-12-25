@@ -1,0 +1,58 @@
+id: tjrr-0828272-90-2021-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0828272-90.2021.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Turma Recursal
+  relator: César Henrique Alves
+  data_julgamento: 2022-05-30
+  data_publicacao: 2022-05-31
+titulo: Turma recursal converte cartão em empréstimo consignado
+questao_juridica: A consumidora que queria empréstimo pode ter o cartão convertido
+  em consignado?
+ratio_decidendi: O colegiado concluiu que houve falha no dever de informação e vício
+  de consentimento, pois a vontade da consumidora era contratar empréstimo consignado.
+resumo_predator: A turma recursal de Roraima alterou a modalidade do contrato para
+  empréstimo consignado. A decisão é anterior ao IRDR nº 5 do TJRR.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - conservacao_negocio_com_reequilibrio
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso parcialmente provido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

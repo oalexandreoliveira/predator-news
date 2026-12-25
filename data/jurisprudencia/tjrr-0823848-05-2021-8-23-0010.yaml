@@ -1,0 +1,61 @@
+id: tjrr-0823848-05-2021-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0823848-05.2021.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Luiz Fernando Mallet
+  data_julgamento: 2025-08-22
+  data_publicacao: 2025-08-22
+titulo: RMC sem ciência do consumidor é quitada, mas nada é devolvido
+questao_juridica: Reconhecido o vício, o consumidor recebe de volta o que pagou?
+ratio_decidendi: O colegiado concluiu que faltou prova da ciência exigida pelo IRDR
+  nº 5. Mas o consumidor recebeu o valor emprestado, e devolver os pagamentos que
+  já quitaram o principal geraria enriquecimento sem causa.
+resumo_predator: O TJRR manteve a quitação do contrato e o fim dos descontos. Negou
+  a devolução dos valores e o dano moral, por falta de prova de ofensa grave.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: anulado
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Agravo interno desprovido.
+  efeitos_materiais:
+    - Dívida declarada quitada
+    - Fim definitivo dos descontos
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

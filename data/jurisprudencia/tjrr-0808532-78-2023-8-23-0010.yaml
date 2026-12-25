@@ -1,0 +1,67 @@
+id: tjrr-0808532-78-2023-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0808532-78.2023.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Tânia Vasconcelos
+  data_julgamento: 2025-08-29
+  data_publicacao: 2025-08-29
+titulo: Banco não explicou o cartão e consumidora idosa vence
+questao_juridica: A falta de explicação sobre as consequências do cartão vicia o consentimento?
+ratio_decidendi: O colegiado concluiu que o banco não informou as particularidades
+  do negócio e que o layout do contrato dificultava a compreensão. A consumidora idosa
+  acreditava contratar empréstimo consignado.
+resumo_predator: O TJRR reformou a sentença e reconheceu o erro substancial e o dano
+  moral. A devolução em dobro segue o marco temporal fixado pelo STJ.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: nao_informado
+  conversao: nao_informado
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso da consumidora provido.
+  efeitos_materiais:
+    - Devolução em dobro a partir do marco temporal do STJ
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

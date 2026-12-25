@@ -1,0 +1,62 @@
+id: tjrr-9002871-62-2022-8-23-0000
+identificacao:
+  tribunal: TJRR
+  processo: 9002871-62.2022.8.23.0000
+  tipo_decisao: acordao
+  orgao_julgador: Câmaras Reunidas
+  relator: Mozarildo Cavalcanti
+  data_julgamento: 2024-06-26
+  data_publicacao: 2024-07-03
+titulo: 'IRDR nº 5 do TJRR: RMC só vale com prova de ciência inequívoca'
+questao_juridica: Em que condições é lícita a contratação do cartão consignado com
+  reserva de margem?
+ratio_decidendi: O colegiado fixou que o cartão com reserva de margem é lícito. O
+  desconto em folha depende de o banco provar que o consumidor tinha pleno e inequívoco
+  conhecimento da operação, por termo de consentimento esclarecido ou outras provas
+  incontestáveis.
+resumo_predator: O TJRR fixou tese que deve ser seguida pelos juízes e colegiados
+  de Roraima. A falha de informação é avaliada caso a caso. O julgamento transitou
+  em julgado em 19/11/2024.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - termo_consentimento
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: resultado_nao_informado
+  - slug: vicio_consentimento_cartao_consignado
+    status: resultado_nao_informado
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - informacao_sobre_amortizacao_e_custo
+resultado:
+  contrato: nao_informado
+  conversao: nao_informado
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Tese fixada em incidente de resolução de demandas repetitivas (IRDR).
+  efeitos_materiais:
+    - Tese obrigatória para os processos de Roraima sobre a mesma questão
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://www.tjrr.jus.br/index.php/nugepnac-incidente-de-resolucao-de-demandas-repetitivas-novo/21479-incidente-de-resolucao-de-demandas-repetitivas-n-5
+  url_inteiro_teor: https://www.tjrr.jus.br/index.php/nugepnac-incidente-de-resolucao-de-demandas-repetitivas-novo/21479-incidente-de-resolucao-de-demandas-repetitivas-n-5
+  consultado_em: 2026-12-25
+autoridade: vinculante_no_estado
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

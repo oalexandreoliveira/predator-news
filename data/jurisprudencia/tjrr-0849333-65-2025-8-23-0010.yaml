@@ -1,0 +1,72 @@
+id: tjrr-0849333-65-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0849333-65.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2026-06-19
+  data_publicacao: 2026-06-19
+titulo: Banco não pede perícia, perde a prova e paga R$ 15 mil
+questao_juridica: Quem deve provar que a assinatura contestada pelo consumidor é verdadeira?
+ratio_decidendi: O colegiado concluiu que cabia ao banco provar a autenticidade da
+  assinatura contestada, conforme o Tema 1.061 do STJ. Como não pediu a perícia no
+  momento certo, perdeu a oportunidade de fazer essa prova.
+resumo_predator: O TJRR manteve a inexistência do contrato e o dano moral de R$ 15.000,00.
+  A devolução é simples até 30/03/2021 e em dobro a partir de 31/03/2021, com abatimento
+  dos valores recebidos.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - fraude_bancaria
+    - prova_contratacao
+    - desconto_beneficio
+    - saque
+  fatos_relevantes:
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+    - aposentado_pensionista
+provas:
+  - assinatura
+teses:
+  - slug: fraude_inexistencia_contratacao
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - onus_instituicao_provar_contratacao
+  - restituicao_conforme_boa_fe_objetiva
+  - credito_comprovado_para_compensacao
+  - desconto_indevido_em_beneficio
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: inexistente
+  conversao: nao_aplicavel
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso do banco parcialmente provido.
+  efeitos_materiais:
+    - Dano moral de R$ 15.000,00
+    - Devolução simples até 30/03/2021 e em dobro a partir de 31/03/2021
+    - Abatimento dos valores recebidos
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null
