@@ -1,0 +1,64 @@
+id: tjrr-0825159-89-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0825159-89.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2025-10-17
+  data_publicacao: 2025-10-17
+titulo: Consumidora não contestou o contrato apresentado e perde a ação
+questao_juridica: A falta do termo de consentimento esclarecido invalida, por si só,
+  o cartão consignado?
+ratio_decidendi: O IRDR nº 5 do TJRR exige prova de que o consumidor tinha pleno e
+  inequívoco conhecimento da operação. O colegiado apontou que a consumidora não contestou
+  o contrato específico, que trazia taxas, encargos, valor do saque e conta de crédito.
+resumo_predator: O TJRR manteve o cartão consignado, mesmo sem o termo de consentimento
+  esclarecido. Negou a devolução em dobro e o dano moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+    - saque
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - assinatura
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - onus_instituicao_provar_contratacao
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

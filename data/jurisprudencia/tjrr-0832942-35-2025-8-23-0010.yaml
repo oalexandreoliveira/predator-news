@@ -1,0 +1,65 @@
+id: tjrr-0832942-35-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0832942-35.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Turma Recursal
+  relator: Bruna Guimarães Fialho Zagallo
+  data_julgamento: 2025-12-18
+  data_publicacao: 2026-01-25
+titulo: Descontos anteriores ao contrato derrubam a versão do banco
+questao_juridica: Um termo de adesão posterior ao início dos descontos prova a contratação
+  do cartão?
+ratio_decidendi: O colegiado notou que os descontos começaram em junho de 2016 e que
+  o termo de adesão é de janeiro de 2017. Também faltou o termo de consentimento esclarecido
+  exigido pelo IRDR nº 5 do TJRR.
+resumo_predator: A turma recursal de Roraima manteve a conversão do cartão em empréstimo
+  consignado. A devolução em dobro e o dano moral já tinham sido negados na sentença.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+    - prova_contratacao
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_diverso
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - conservacao_negocio_com_reequilibrio
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: nao_informado
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

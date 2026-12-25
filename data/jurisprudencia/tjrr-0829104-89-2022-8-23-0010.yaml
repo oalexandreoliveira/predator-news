@@ -1,0 +1,73 @@
+id: tjrr-0829104-89-2022-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0829104-89.2022.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2025-09-12
+  data_publicacao: 2025-09-12
+titulo: Números e datas que não batem anulam a RMC
+questao_juridica: Contratos com número, data e valor diferentes dos registrados no
+  INSS provam a contratação?
+ratio_decidendi: O colegiado concluiu que o banco não ligou os documentos apresentados
+  ao contrato questionado. Números, datas e valores eram diferentes do registro no
+  INSS, o que afastou a prova da ciência.
+resumo_predator: O TJRR anulou o contrato e fixou dano moral de R$ 5.000,00. A devolução
+  é simples, com abatimento do valor recebido. A falta de assinatura a rogo não foi
+  examinada, por ter surgido só no recurso.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - prova_contratacao
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+fundamentos:
+  - onus_instituicao_provar_contratacao
+  - dever_informacao_qualificado
+  - credito_comprovado_para_compensacao
+  - restituicao_conforme_boa_fe_objetiva
+  - descontos_sucessivos_e_prescricao
+resultado:
+  contrato: anulado
+  conversao: nao_informado
+  repeticao_indebito: simples
+  dano_moral: deferido
+  processual: Recurso conhecido em parte e parcialmente provido.
+  efeitos_materiais:
+    - Abatimento dos valores recebidos
+    - Dano moral de R$ 5.000,00
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

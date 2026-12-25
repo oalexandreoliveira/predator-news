@@ -1,0 +1,63 @@
+id: tjrr-0843013-33-2024-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0843013-33.2024.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Turma Recursal
+  relator: Phillip Barbieux Sampaio Braga de Macedo
+  data_julgamento: 2025-11-03
+  data_publicacao: 2025-11-03
+titulo: Falta de quadro-resumo leva a RMC a virar consignado
+questao_juridica: O contrato precisa destacar que o crédito do cartão é rotativo?
+ratio_decidendi: O colegiado concluiu que faltavam destaque e quadro-resumo sobre
+  a natureza rotativa do crédito. A renovação automática do saldo, sem ciência do
+  consumidor, também prejudicou a transparência.
+resumo_predator: A turma recursal de Roraima manteve a nulidade parcial do cartão
+  e a conversão em empréstimo consignado, com a taxa média de mercado e devolução
+  simples.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - conservacao_negocio_com_reequilibrio
+  - juros_da_modalidade_reconhecida
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: simples
+  dano_moral: nao_informado
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Taxa média de mercado na época da contratação
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

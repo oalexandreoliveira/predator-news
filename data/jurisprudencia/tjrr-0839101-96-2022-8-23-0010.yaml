@@ -1,0 +1,71 @@
+id: tjrr-0839101-96-2022-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0839101-96.2022.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2025-10-10
+  data_publicacao: 2025-10-10
+titulo: RMC de consumidora idosa é anulada e dano moral cai para R$ 5 mil
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: O IRDR nº 5 do TJRR exige prova de que o consumidor tinha pleno e
+  inequívoco conhecimento da operação. O colegiado concluiu que o banco não provou
+  ter informado com clareza a consumidora idosa, que foi levada a erro.
+resumo_predator: O TJRR manteve a nulidade do cartão consignado e reduziu o dano moral
+  para R$ 5.000,00. O prazo de prescrição é de cinco anos, contado do último desconto.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+  - slug: reducao_indenizacao_dano_moral
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - descontos_sucessivos_e_prescricao
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: anulado
+  conversao: nao_informado
+  repeticao_indebito: nao_informado
+  dano_moral: deferido
+  processual: Recurso do banco parcialmente provido.
+  efeitos_materiais:
+    - Dano moral reduzido para R$ 5.000,00
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

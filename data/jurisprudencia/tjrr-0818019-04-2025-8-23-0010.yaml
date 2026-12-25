@@ -1,0 +1,71 @@
+id: tjrr-0818019-04-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0818019-04.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Elaine Bianchi
+  data_julgamento: 2025-12-12
+  data_publicacao: 2025-12-17
+titulo: Sem prova de entrega do cartão, RMC vira consignado
+questao_juridica: A falta de prova da entrega do cartão, do desbloqueio e das faturas
+  indica contratação viciada?
+ratio_decidendi: O colegiado concluiu que faltou informação adequada. O banco não
+  provou a entrega do cartão, o desbloqueio nem o envio de faturas. O parecer técnico
+  sobre os juros não foi contestado com sucesso.
+resumo_predator: O TJRR converteu o cartão em empréstimo consignado, com a taxa média
+  de mercado, e reconheceu o dano moral. A devolução é simples até 30/03/2021 e em
+  dobro depois dessa data.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+    - juros_abusivos
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - conservacao_negocio_com_reequilibrio
+  - juros_da_modalidade_reconhecida
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Taxa média de mercado
+    - Devolução simples até 30/03/2021 e em dobro depois
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

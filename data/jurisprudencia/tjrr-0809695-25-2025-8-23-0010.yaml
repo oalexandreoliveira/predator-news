@@ -1,0 +1,68 @@
+id: tjrr-0809695-25-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0809695-25.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Tânia Vasconcelos
+  data_julgamento: 2025-10-03
+  data_publicacao: 2025-10-03
+titulo: Sem margem para converter a RMC, cabem perdas e danos
+questao_juridica: O que fazer quando não há margem consignável para converter o cartão
+  em empréstimo?
+ratio_decidendi: O colegiado concluiu que não havia termo de consentimento esclarecido
+  e que o consumidor contratou por erro substancial. Se faltar margem para a conversão,
+  a obrigação vira perdas e danos.
+resumo_predator: O TJRR reformou a sentença e converteu os cartões em empréstimos
+  consignados. A devolução é parte simples e parte em dobro. O dano moral foi reconhecido.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - conservacao_negocio_com_reequilibrio
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso do consumidor provido.
+  efeitos_materiais:
+    - Perdas e danos, se não houver margem consignável para a conversão
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

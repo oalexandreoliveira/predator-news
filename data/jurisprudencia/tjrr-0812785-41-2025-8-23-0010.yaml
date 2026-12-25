@@ -1,0 +1,63 @@
+id: tjrr-0812785-41-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0812785-41.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2025-11-19
+  data_publicacao: 2025-11-19
+titulo: Compras no comércio provam que a consumidora conhecia o cartão
+questao_juridica: O uso do cartão em compras vale como prova incontestável de ciência?
+ratio_decidendi: O IRDR nº 5 do TJRR exige prova de que o consumidor tinha pleno e
+  inequívoco conhecimento da operação. O colegiado considerou que as compras em estabelecimentos
+  comerciais, além do saque inicial, são essa prova.
+resumo_predator: O TJRR manteve o cartão consignado. O termo de adesão foi assinado
+  de forma presencial. A anulação do contrato foi negada.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - uso_cartao
+    - saque
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_claro
+    - uso_reiterado_cartao
+  meio_contratacao: fisico
+provas:
+  - contrato
+  - assinatura
+  - historico_uso
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+fundamentos:
+  - uso_reiterado_cartao_indicio_consentimento
+  - conduta_posterior_como_prova
+  - dever_informacao_qualificado
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null
