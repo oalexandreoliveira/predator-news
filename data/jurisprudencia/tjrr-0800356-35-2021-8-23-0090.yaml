@@ -1,0 +1,57 @@
+id: tjrr-0800356-35-2021-8-23-0090
+identificacao:
+  tribunal: TJRR
+  processo: 0800356-35.2021.8.23.0090
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Rodrigo Bezerra Delgado
+  data_julgamento: 2022-02-14
+  data_publicacao: 2022-02-15
+titulo: Ficar com o dinheiro depositado vale como aceitação do cartão
+questao_juridica: Quem não devolve o valor depositado aceita o contrato de forma tácita?
+ratio_decidendi: O colegiado concluiu que o crédito foi depositado na conta do consumidor
+  e que ele não provou ter recusado a operação ou devolvido o dinheiro. Por isso,
+  reconheceu a aceitação tácita.
+resumo_predator: O TJRR manteve a sentença favorável ao banco e considerou lícita
+  a cobrança. A decisão é anterior ao IRDR nº 5 do TJRR, que passou a exigir prova
+  da ciência do consumidor.
+contexto:
+  produtos:
+    - cartao_credito_consignado
+  temas:
+    - prova_contratacao
+    - consentimento
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: nao_informado
+provas:
+  - comprovante_transferencia
+teses:
+  - slug: credito_saque_como_prova_negocio
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - credito_em_conta_comprova_liberacao
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

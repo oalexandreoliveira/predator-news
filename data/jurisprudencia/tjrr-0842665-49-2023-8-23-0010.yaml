@@ -1,0 +1,78 @@
+id: tjrr-0842665-49-2023-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0842665-49.2023.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2026-02-06
+  data_publicacao: 2026-02-06
+titulo: Termo de consentimento assinado anos depois não salva a RMC
+questao_juridica: Um termo de consentimento assinado depois do início dos descontos
+  prova a ciência?
+ratio_decidendi: O colegiado concluiu que o termo de adesão omitia o valor mínimo
+  consignado e que o termo de consentimento foi assinado anos após o início dos descontos.
+  Isso mostrou falha grave de informação à consumidora idosa.
+resumo_predator: O TJRR manteve a nulidade do contrato e reduziu o dano moral de R$
+  15.000,00 para R$ 5.000,00. A devolução é simples para os descontos anteriores a
+  30/03/2021 e em dobro para os posteriores.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+provas:
+  - contrato
+  - termo_consentimento
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - onus_instituicao_provar_contratacao
+  - descontos_sucessivos_e_prescricao
+  - restituicao_conforme_boa_fe_objetiva
+  - desconto_indevido_em_beneficio
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: anulado
+  conversao: nao_informado
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso do banco parcialmente provido.
+  efeitos_materiais:
+    - Dano moral reduzido para R$ 5.000,00
+    - Devolução simples até 30/03/2021 e em dobro depois
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

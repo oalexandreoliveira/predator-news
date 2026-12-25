@@ -1,0 +1,63 @@
+id: tjrr-0824310-25-2022-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0824310-25.2022.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2025-09-05
+  data_publicacao: 2025-09-05
+titulo: Número diferente no contrato não basta para anular a RMC
+questao_juridica: O contrato com número diferente do indicado na ação ainda pode provar
+  a contratação?
+ratio_decidendi: O colegiado concluiu que o contrato, apesar do número diferente,
+  tinha dados coincidentes, as informações essenciais e várias assinaturas do consumidor.
+  Não houve pedido de perícia no momento certo.
+resumo_predator: O TJRR manteve o cartão consignado, mesmo sem o termo de consentimento
+  esclarecido. Afastou a prescrição, que é de cinco anos contados do último desconto,
+  e negou a nulidade.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - assinatura
+teses:
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+fundamentos:
+  - descontos_sucessivos_e_prescricao
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - onus_instituicao_provar_contratacao
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

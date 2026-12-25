@@ -1,0 +1,70 @@
+id: tjrr-0825587-76-2022-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0825587-76.2022.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Mozarildo Cavalcanti
+  data_julgamento: 2026-12-04
+  data_publicacao: 2026-12-04
+titulo: Assinatura falsa gera devolução em dobro, sem compensação
+questao_juridica: Documentos feitos só pelo banco provam que o consumidor recebeu
+  o dinheiro?
+ratio_decidendi: O colegiado concluiu que documentos unilaterais do banco não provam
+  que o idoso se beneficiou da operação fraudulenta. O pedido para limitar a devolução
+  em dobro no tempo não foi examinado, por ter surgido só nos embargos.
+resumo_predator: O TJRR rejeitou os embargos do banco. Ficaram mantidas a nulidade
+  do cartão por assinatura falsificada, a devolução em dobro e o dano moral de R$
+  5.000,00.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - fraude_bancaria
+    - prova_contratacao
+    - desconto_beneficio
+  fatos_relevantes:
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+    - aposentado_pensionista
+provas:
+  - nao_informado
+teses:
+  - slug: fraude_inexistencia_contratacao
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - onus_instituicao_provar_contratacao
+  - restituicao_conforme_boa_fe_objetiva
+  - desconto_indevido_em_beneficio
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: anulado
+  conversao: nao_aplicavel
+  repeticao_indebito: dobro
+  dano_moral: deferido
+  processual: Embargos de declaração do banco rejeitados.
+  efeitos_materiais:
+    - Dano moral de R$ 5.000,00
+    - Compensação de valores negada
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null
