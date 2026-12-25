@@ -1,0 +1,62 @@
+id: tjdft-0715243-76-2025-8-07-0007
+identificacao:
+  tribunal: TJDFT
+  processo: 0715243-76.2025.8.07.0007
+  tipo_decisao: acordao
+  orgao_julgador: 5ª TURMA CÍVEL
+  relator: ANA CANTARINO
+  data_julgamento: 2025-12-04
+  data_publicacao: 2025-12-12
+titulo: Anular a RMC exige prova do erro, decide TJDFT
+questao_juridica: A alegação de informação insuficiente basta para anular o cartão
+  consignado?
+ratio_decidendi: O colegiado concluiu que a anulação exige prova de erro, dolo ou
+  coação, e que o contrato destacava a natureza do negócio, a forma de pagamento,
+  os valores e os encargos.
+resumo_predator: O TJDFT manteve a contratação do cartão consignado. Negou a conversão
+  em empréstimo consignado, a devolução dos valores e o dano moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2072185/inteiro-teor/7cee1d7a-7acd-4934-a75a-5eba837b168c
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2072185/inteiro-teor/7cee1d7a-7acd-4934-a75a-5eba837b168c
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

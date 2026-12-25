@@ -1,0 +1,67 @@
+id: tjdft-0703104-10-2025-8-07-0002
+identificacao:
+  tribunal: TJDFT
+  processo: 0703104-10.2025.8.07.0002
+  tipo_decisao: acordao
+  orgao_julgador: 8ª TURMA CÍVEL
+  relator: DIVA LUCY DE FARIA PEREIRA
+  data_julgamento: 2026-02-24
+  data_publicacao: 2026-03-09
+titulo: Termo de adesão claro e saques mantêm o cartão benefício
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: O colegiado concluiu que o termo de adesão destacava a modalidade
+  e a diferença para o empréstimo consignado, e que os saques confirmaram a ciência
+  do consumidor.
+resumo_predator: O TJDFT manteve o cartão benefício consignado. Negou a devolução
+  dos valores, o dano moral e a conversão em empréstimo consignado.
+contexto:
+  produtos:
+    - rcc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - saque
+    - uso_cartao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - historico_uso
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - uso_reiterado_cartao_indicio_consentimento
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2094193/inteiro-teor/c7aac214-ffbf-4d73-82e8-17ea943893d8
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2094193/inteiro-teor/c7aac214-ffbf-4d73-82e8-17ea943893d8
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

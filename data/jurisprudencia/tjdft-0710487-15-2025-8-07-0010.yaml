@@ -1,0 +1,71 @@
+id: tjdft-0710487-15-2025-8-07-0010
+identificacao:
+  tribunal: TJDFT
+  processo: 0710487-15.2025.8.07.0010
+  tipo_decisao: acordao
+  orgao_julgador: 3ª TURMA CÍVEL
+  relator: GISELLE ROCHA RAPOSO
+  data_julgamento: 2026-05-07
+  data_publicacao: 2026-05-21
+titulo: Cartão é mantido, mas seguros não contratados voltam em dobro
+questao_juridica: A validade do cartão consignado alcança os seguros e serviços que
+  a consumidora não contratou?
+ratio_decidendi: O colegiado concluiu que o cartão foi contratado com informação clara.
+  Os seguros e serviços acessórios, porém, contrariavam manifestação expressa da consumidora.
+resumo_predator: O TJDFT manteve o cartão consignado e a devolução em dobro dos seguros
+  e serviços não contratados. Afastou a prescrição, a decadência e o dano moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - termo_consentimento
+  - comprovante_transferencia
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: rejeitada
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: parcialmente_acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - credito_em_conta_comprova_liberacao
+  - descontos_sucessivos_e_prescricao
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: mantido
+  conversao: nao_aplicavel
+  repeticao_indebito: dobro
+  dano_moral: indeferido
+  processual: Recursos desprovidos.
+  efeitos_materiais:
+    - Dobra limitada aos seguros e serviços não contratados
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2123031/inteiro-teor/58f3bab2-be75-4dc4-be4e-04f396b6074a
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2123031/inteiro-teor/58f3bab2-be75-4dc4-be4e-04f396b6074a
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

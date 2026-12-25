@@ -1,0 +1,66 @@
+id: tjdft-0715138-16-2022-8-07-0004
+identificacao:
+  tribunal: TJDFT
+  processo: 0715138-16.2022.8.07.0004
+  tipo_decisao: acordao
+  orgao_julgador: 6ª TURMA CÍVEL
+  relator: LEONARDO ROSCOE BESSA
+  data_julgamento: 2026-06-24
+  data_publicacao: 2026-07-09
+titulo: Foto com documento não vale como assinatura por selfie
+questao_juridica: Um contrato sem assinatura, acompanhado de foto do consumidor com
+  documento, prova o consentimento?
+ratio_decidendi: O colegiado concluiu que o banco não provou a manifestação de vontade.
+  O contrato não tinha assinatura, a foto mostrava documento de outra instituição
+  e a perícia não pôde confirmar a autoria.
+resumo_predator: O TJDFT manteve a inexistência do cartão consignado. A devolução
+  é simples, com compensação do valor creditado. O dano moral foi mantido.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - prova_contratacao
+    - consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - ausencia_contrato
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+provas:
+  - pericia_grafotecnica
+teses:
+  - slug: fraude_inexistencia_contratacao
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - onus_instituicao_provar_contratacao
+  - autenticidade_nao_equivale_consentimento
+  - desconto_indevido_em_beneficio
+resultado:
+  contrato: inexistente
+  conversao: nao_aplicavel
+  repeticao_indebito: simples
+  dano_moral: deferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Fim dos descontos, sob multa
+    - Compensação do valor creditado
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2144347/inteiro-teor/60720dad-eb76-4cbc-ad2e-3a3c0230352d
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2144347/inteiro-teor/60720dad-eb76-4cbc-ad2e-3a3c0230352d
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

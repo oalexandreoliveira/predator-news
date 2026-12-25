@@ -1,0 +1,65 @@
+id: tjdft-0716253-70-2025-8-07-0003
+identificacao:
+  tribunal: TJDFT
+  processo: 0716253-70.2025.8.07.0003
+  tipo_decisao: acordao
+  orgao_julgador: 1ª TURMA CÍVEL
+  relator: ROMULO DE ARAUJO MENDES
+  data_julgamento: 2026-04-22
+  data_publicacao: 2026-06-10
+titulo: Mudar a versão sobre a contratação gera multa por má-fé
+questao_juridica: Negar a contratação e depois alegar falta de informação caracteriza
+  litigância de má-fé?
+ratio_decidendi: O colegiado concluiu que houve má-fé porque o consumidor negou qualquer
+  contratação e depois passou a alegar informação insuficiente. Também não encontrou
+  falha no dever de informação.
+resumo_predator: O TJDFT manteve o cartão consignado e a multa por litigância de má-fé.
+  Negou a devolução dos valores e o dano moral. O pedido de conversão não foi examinado,
+  por ter surgido só no recurso.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: nao_enfrentada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+resultado:
+  contrato: mantido
+  conversao: nao_informado
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso parcialmente conhecido e desprovido.
+  efeitos_materiais:
+    - Multa por litigância de má-fé mantida
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2116810/inteiro-teor/9e838ee8-cfdc-4a91-a18a-1fff66f793d5
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2116810/inteiro-teor/9e838ee8-cfdc-4a91-a18a-1fff66f793d5
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,67 @@
+id: tjdft-0707390-47-2024-8-07-0008
+identificacao:
+  tribunal: TJDFT
+  processo: 0707390-47.2024.8.07.0008
+  tipo_decisao: acordao
+  orgao_julgador: 3ª TURMA CÍVEL
+  relator: ROBERTO FREITAS FILHO
+  data_julgamento: 2026-06-18
+  data_publicacao: 2026-07-03
+titulo: Banco reverte condenação ao provar informação e uso do crédito
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: O colegiado concluiu que o termo de adesão trazia custo efetivo total,
+  juros, amortização e condições de saque, e que a transferência e o uso do crédito
+  reforçavam a ciência do consumidor.
+resumo_predator: O TJDFT reformou a sentença e manteve a contratação do cartão consignado.
+  Afastou a devolução em dobro e o dano moral fixados na origem.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - saque
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - comprovante_transferencia
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: credito_saque_como_prova_negocio
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - credito_em_conta_comprova_liberacao
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso do banco provido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2140957/inteiro-teor/2e3ebc25-6159-43ab-b583-e076e5d86ae8
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2140957/inteiro-teor/2e3ebc25-6159-43ab-b583-e076e5d86ae8
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

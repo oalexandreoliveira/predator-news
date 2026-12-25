@@ -1,0 +1,69 @@
+id: tjdft-0703242-74-2025-8-07-0002
+identificacao:
+  tribunal: TJDFT
+  processo: 0703242-74.2025.8.07.0002
+  tipo_decisao: acordao
+  orgao_julgador: 1ª TURMA CÍVEL
+  relator: CARLOS ALBERTO MARTINS FILHO
+  data_julgamento: 2026-05-20
+  data_publicacao: 2026-06-08
+titulo: Autorização de saque não prova que o consumidor recebeu o dinheiro
+questao_juridica: Em contratação fraudulenta, o banco pode abater um valor cuja entrega
+  ao consumidor não comprovou?
+ratio_decidendi: O colegiado concluiu que o abatimento exige prova segura de que o
+  dinheiro entrou no patrimônio do consumidor. A autorização de saque veio da mesma
+  documentação que a perícia considerou não confiável.
+resumo_predator: O TJDFT afastou o abatimento do valor que o banco dizia ter liberado
+  em contratação fraudulenta. Manteve a indenização por dano moral, sem aumentar o
+  valor.
+contexto:
+  produtos:
+    - rcc
+    - cartao_credito_consignado
+  temas:
+    - fraude_bancaria
+    - contratacao_digital
+    - prova_contratacao
+    - saque
+    - desconto_beneficio
+  fatos_relevantes:
+    - ausencia_contrato
+    - desconto_beneficio
+  meio_contratacao: digital
+provas:
+  - nao_informado
+teses:
+  - slug: fraude_inexistencia_contratacao
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - credito_comprovado_para_compensacao
+  - onus_instituicao_provar_contratacao
+  - rastreabilidade_contratacao_digital
+  - desconto_indevido_em_beneficio
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: inexistente
+  conversao: nao_aplicavel
+  repeticao_indebito: nao_informado
+  dano_moral: deferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Abatimento afastado por falta de prova do recebimento
+    - Valor da indenização mantido
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2129041/inteiro-teor/0f432fc6-a622-48be-a92a-961d835f0b73
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2129041/inteiro-teor/0f432fc6-a622-48be-a92a-961d835f0b73
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

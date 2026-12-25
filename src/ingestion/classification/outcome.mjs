@@ -32,15 +32,15 @@ export function readOutcome(ementa) {
   const clauses = decidedClauses(ementa);
   const valid = clauses.some(c =>
     (/vicio (?:de|do|no) consentimento|falha (?:no dever de informacao|informacional)|nulidade (?:contratual|do contrato|do negocio)/.test(c) && NEG.test(c) && !CLAIM.test(c) && !EFFECT.test(c))
-    || (/(?:validade|regularidade) (?:da|das|do|dos) (?:contrat|negocio)|contratac(?:ao|oes) (?:valida|regular|comprovada)|dever de informacao (?:observado|cumprido|respeitado|cumprimento|observancia)|contratacao adequada/.test(c) && !NEG.test(c) && !CLAIM.test(c)));
+    || (/(?:validade|regularidade) (?:da|das|do|dos) (?:contrat|negocio)|contrat(?:o|ac(?:ao|oes)) (?:valid[oa]|regular|comprovad[oa])|dever de informacao (?:observado|cumprido|respeitado|cumprimento|observancia)|contratacao adequada/.test(c) && !/requisitos de validade/.test(c) && !NEG.test(c) && !CLAIM.test(c)));
   const invalid = clauses.some(c =>
-    /falha (?:no dever de informacao|informacional)|vicio informacional|nulidade (?:contratual|do contrato)|contrato nulo|inexistencia de relacao juridica|pratica abusiva/.test(c)
+    /falha (?:no dever de informacao|informacional)|vicio informacional|nulidade (?:contratual|do contrato)|contrato nulo|inexistencia (?:de relacao juridica|do contrato)|pratica abusiva/.test(c)
     && !/\b(?:nao|sem|inexistencia de falha|ausencia de|afastad\w*|incab\w*)\b/.test(c) && !CLAIM.test(c));
   // Fraude e falta de informação levam a resultados diferentes. Com os dois sinais, a ficha exige leitura.
   const disputed = invalid && clauses.some(c => /autenticidade|fraude|falsific/.test(c));
   const contract = valid === invalid || disputed ? null : valid ? 'mantido'
     : clauses.some(c => /conversao/.test(c) && !NEG.test(c)) ? 'convertido'
-    : clauses.some(c => /inexistencia de relacao juridica/.test(c) && !CLAIM.test(c)) ? 'inexistente' : 'anulado';
+    : clauses.some(c => /inexistencia (?:de relacao juridica|do contrato)/.test(c) && !CLAIM.test(c)) ? 'inexistente' : 'anulado';
   const refund = only(clauses.filter(c => /repeticao|restituicao|devolucao/.test(c) && !CLAIM.test(c)).map(c =>
     NEG.test(c) ? 'indeferida' : /simples/.test(c) ? (/dobr/.test(c) ? null : 'simples') : /dobr/.test(c) ? 'dobro' : null));
   const moral = only(clauses.filter(c => /danos? mora(?:l|is)|extrapatrimoniais/.test(c) && !CLAIM.test(c) && !EFFECT.test(c)).map(c =>

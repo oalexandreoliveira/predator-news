@@ -1,0 +1,57 @@
+id: tjdft-0707757-98-2025-8-07-0020
+identificacao:
+  tribunal: TJDFT
+  processo: 0707757-98.2025.8.07.0020
+  tipo_decisao: acordao
+  orgao_julgador: 7ª TURMA CÍVEL
+  relator: MAURICIO SILVA MIRANDA
+  data_julgamento: 2026-02-11
+  data_publicacao: 2026-03-03
+titulo: Por maioria, documentos mantêm o cartão consignado com saque
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: A maioria concluiu que os documentos demonstravam a regularidade
+  da contratação e a ciência do consumidor sobre os termos do cartão consignado.
+resumo_predator: O TJDFT manteve, por maioria, a contratação do cartão consignado
+  com saque. A devolução dos valores foi negada.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - saque
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: nao_aplicavel
+  repeticao_indebito: indeferida
+  dano_moral: nao_informado
+  processual: Recurso desprovido, por maioria.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2090300/inteiro-teor/70f6451a-c9a6-4066-812e-49280bb348a7
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2090300/inteiro-teor/70f6451a-c9a6-4066-812e-49280bb348a7
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,62 @@
+id: tjdft-0715737-32-2025-8-07-0009
+identificacao:
+  tribunal: TJDFT
+  processo: 0715737-32.2025.8.07.0009
+  tipo_decisao: acordao
+  orgao_julgador: 6ª TURMA CÍVEL
+  relator: ARQUIBALDO CARNEIRO PORTELA
+  data_julgamento: 2026-09-23
+  data_publicacao: 2026-10-26
+titulo: Autismo não presume vício na contratação do seguro prestamista
+questao_juridica: O diagnóstico de autismo invalida, por si só, o financiamento e
+  o seguro contratados?
+ratio_decidendi: O colegiado concluiu que o autismo não afasta a capacidade civil
+  nem presume vício de consentimento. O seguro era facultativo, em documento separado
+  e com livre escolha da seguradora.
+resumo_predator: O TJDFT manteve o seguro prestamista em financiamento de veículo
+  e afastou a venda casada. A devolução simples ficou restrita à tarifa de registro
+  do contrato. O dano moral foi negado.
+contexto:
+  produtos:
+    - seguro_prestamista
+  temas:
+    - dever_informacao
+    - consentimento
+    - juros_abusivos
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: venda_casada
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: parcialmente_acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - liberdade_escolha_seguro
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: mantido
+  conversao: nao_aplicavel
+  repeticao_indebito: simples
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Devolução restrita à tarifa de registro do contrato
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2183177/inteiro-teor/1c21b357-eed8-4bd8-a0b7-4aeb6d279aab
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2183177/inteiro-teor/1c21b357-eed8-4bd8-a0b7-4aeb6d279aab
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,76 @@
+id: tjdft-0740948-94-2025-8-07-0001
+identificacao:
+  tribunal: TJDFT
+  processo: 0740948-94.2025.8.07.0001
+  tipo_decisao: acordao
+  orgao_julgador: 6ª TURMA CÍVEL
+  relator: ANTONIO FERNANDES DA LUZ
+  data_julgamento: 2026-03-04
+  data_publicacao: 2026-03-25
+titulo: Biometria, geolocalização e PIX sustentam o cartão com saque
+questao_juridica: Os registros da assinatura eletrônica e o crédito via PIX comprovam
+  a contratação do cartão com saque?
+ratio_decidendi: O colegiado concluiu que a biometria, a geolocalização e o registro
+  de IP garantiam o procedimento, que as cédulas detalhavam o produto e que o consumidor
+  ficou com os valores sem se opor de imediato.
+resumo_predator: O TJDFT manteve a contratação eletrônica do cartão consignado com
+  saque. Negou a conversão em empréstimo consignado, a devolução dos valores e o dano
+  moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - contratacao_digital
+    - dever_informacao
+    - consentimento
+    - saque
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: digital
+provas:
+  - contrato
+  - assinatura
+  - comprovante_transferencia
+teses:
+  - slug: validade_contratacao_digital
+    status: acolhida
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: credito_saque_como_prova_negocio
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - rastreabilidade_contratacao_digital
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - credito_em_conta_comprova_liberacao
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Direito de arrependimento considerado inaplicável
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2101985/inteiro-teor/8c8a05e4-51d6-4545-bd88-5144a065a530
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2101985/inteiro-teor/8c8a05e4-51d6-4545-bd88-5144a065a530
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

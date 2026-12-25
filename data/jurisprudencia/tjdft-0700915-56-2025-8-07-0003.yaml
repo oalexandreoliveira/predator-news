@@ -1,0 +1,64 @@
+id: tjdft-0700915-56-2025-8-07-0003
+identificacao:
+  tribunal: TJDFT
+  processo: 0700915-56.2025.8.07.0003
+  tipo_decisao: acordao
+  orgao_julgador: 6ª TURMA CÍVEL
+  relator: ARQUIBALDO CARNEIRO PORTELA
+  data_julgamento: 2025-11-19
+  data_publicacao: 2025-12-11
+titulo: Uma única selfie não comprova várias contratações
+questao_juridica: A biometria facial e os registros digitais comprovam que a consumidora
+  aceitou cada produto?
+ratio_decidendi: O colegiado concluiu que o banco não provou a anuência individual
+  para cada operação. Pesaram a mesma selfie em várias contratações, o e-mail alheio
+  à consumidora e a falta de gravação.
+resumo_predator: O TJDFT manteve a inexistência das contratações digitais de RMC,
+  RCC e seguro prestamista. A consumidora havia devolvido logo os valores depositados.
+  Os registros no INSS devem ser cancelados.
+contexto:
+  produtos:
+    - rmc
+    - rcc
+    - cartao_credito_consignado
+    - seguro_prestamista
+  temas:
+    - contratacao_digital
+    - prova_contratacao
+    - fraude_bancaria
+    - consentimento
+  fatos_relevantes:
+    - ausencia_contrato
+  meio_contratacao: digital
+provas:
+  - comprovante_transferencia
+teses:
+  - slug: fraude_inexistencia_contratacao
+    status: acolhida
+  - slug: validade_contratacao_digital
+    status: rejeitada
+fundamentos:
+  - onus_instituicao_provar_contratacao
+  - rastreabilidade_contratacao_digital
+  - autenticidade_nao_equivale_consentimento
+resultado:
+  contrato: inexistente
+  conversao: nao_aplicavel
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Cancelamento dos registros no INSS e nos sistemas do banco
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2071094/inteiro-teor/de71eaa7-4194-44f4-88c2-b93c44f33e2a
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2071094/inteiro-teor/de71eaa7-4194-44f4-88c2-b93c44f33e2a
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

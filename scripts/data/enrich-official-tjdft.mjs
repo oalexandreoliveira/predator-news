@@ -1,4 +1,4 @@
-import { readFile, readdir, writeFile } from "node:fs/promises";
+import { unlink, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
@@ -80,6 +80,7 @@ function analyze(decision, ementa) {
 
 const observed = new Map();
 let enriched = 0;
+let unconfirmed = 0;
 for (const file of (await readdir(directory)).filter((name) => name.startsWith("tjdft-") && name.endsWith(".yaml"))) {
   const path = join(directory, file);
   const decision = YAML.parse(await readFile(path, "utf8"));
@@ -89,7 +90,10 @@ for (const file of (await readdir(directory)).filter((name) => name.startsWith("
   const record = response.records.find((item) => item.processo === decision.identificacao.processo
     && buildTjdfDecisionUrl(item) === decision.fonte.url_inteiro_teor);
   if (!record?.ementa || clean(record.ementa).length < 500 || isRestricted(decision, record)) {
-    throw new Error("Não foi possível confirmar a ementa pública para análise. Coleta interrompida.");
+    // Sem ementa pública confirmada, a ficha ainda não analisada sai do lote. Só o total vai para o log.
+    await unlink(path);
+    unconfirmed++;
+    continue;
   }
   const before = structuredClone(decision);
   const after = analyze(decision, record.ementa);
@@ -101,5 +105,5 @@ for (const file of (await readdir(directory)).filter((name) => name.startsWith("
   await writeFile(path, YAML.stringify(after), "utf8");
   enriched++;
 }
-console.log(`Enriquecidos ${enriched} acórdãos oficiais do TJDFT.`);
+console.log(`Enriquecidos ${enriched} acórdãos oficiais do TJDFT. Descartados sem ementa confirmada: ${unconfirmed}.`);
 await analyzeCatalog({ observed, source: "tjdft" });

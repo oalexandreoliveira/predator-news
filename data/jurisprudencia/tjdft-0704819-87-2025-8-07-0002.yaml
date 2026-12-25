@@ -1,0 +1,68 @@
+id: tjdft-0704819-87-2025-8-07-0002
+identificacao:
+  tribunal: TJDFT
+  processo: 0704819-87.2025.8.07.0002
+  tipo_decisao: acordao
+  orgao_julgador: 3ª TURMA CÍVEL
+  relator: FLÁVIO FERNANDO ALMEIDA DA FONSECA
+  data_julgamento: 2026-06-11
+  data_publicacao: 2026-06-30
+titulo: Compras e saques reiterados afastam a abusividade da RMC
+questao_juridica: Os juros rotativos e o desconto mínimo tornam abusivo o cartão que
+  o consumidor usou várias vezes?
+ratio_decidendi: O colegiado reconheceu que o cartão pode ser abusivo quando o consumidor
+  é levado a erro. No caso, afastou essa hipótese porque houve ciência expressa, compras,
+  saques e pagamento de faturas.
+resumo_predator: O TJDFT manteve a contratação do cartão consignado. Negou a devolução
+  dos valores e o dano moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - uso_cartao
+    - saque
+    - juros_abusivos
+  fatos_relevantes:
+    - contrato_claro
+    - uso_reiterado_cartao
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - faturas
+  - historico_uso
+teses:
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - uso_reiterado_cartao_indicio_consentimento
+  - dever_informacao_qualificado
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: nao_aplicavel
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2137603/inteiro-teor/9bcef8b1-3739-4da6-b57f-865ec5dbf0e0
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2137603/inteiro-teor/9bcef8b1-3739-4da6-b57f-865ec5dbf0e0
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,74 @@
+id: tjdft-0710029-95-2025-8-07-0010
+identificacao:
+  tribunal: TJDFT
+  processo: 0710029-95.2025.8.07.0010
+  tipo_decisao: acordao
+  orgao_julgador: 8ª TURMA CÍVEL
+  relator: EUSTÁQUIO DE CASTRO
+  data_julgamento: 2026-05-19
+  data_publicacao: 2026-05-29
+titulo: Biometria e compras no comércio confirmam o cartão consignado
+questao_juridica: A assinatura eletrônica com biometria, somada às compras, comprova
+  a contratação sem perícia técnica?
+ratio_decidendi: O colegiado concluiu que a assinatura eletrônica sem certificado
+  ICP-Brasil era válida, com biometria e compras feitas pela consumidora, e que a
+  perícia em metadados era desnecessária.
+resumo_predator: O TJDFT manteve o cartão consignado (RCC). Rejeitou a alegação de
+  dívida infinita e a conversão em empréstimo consignado. Negou a devolução dos valores
+  e o dano moral.
+contexto:
+  produtos:
+    - rcc
+    - cartao_credito_consignado
+  temas:
+    - contratacao_digital
+    - consentimento
+    - uso_cartao
+    - prova_contratacao
+  fatos_relevantes:
+    - uso_reiterado_cartao
+  meio_contratacao: digital
+provas:
+  - contrato
+  - assinatura
+  - historico_uso
+teses:
+  - slug: validade_contratacao_digital
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - rastreabilidade_contratacao_digital
+  - uso_reiterado_cartao_indicio_consentimento
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Perícia em metadados e geolocalização considerada desnecessária
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2127565/inteiro-teor/317bbd26-8db8-43a2-9400-c2175b5b30ee
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2127565/inteiro-teor/317bbd26-8db8-43a2-9400-c2175b5b30ee
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

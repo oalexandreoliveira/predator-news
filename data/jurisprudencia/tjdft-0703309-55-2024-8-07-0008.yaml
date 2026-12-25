@@ -1,0 +1,66 @@
+id: tjdft-0703309-55-2024-8-07-0008
+identificacao:
+  tribunal: TJDFT
+  processo: 0703309-55.2024.8.07.0008
+  tipo_decisao: acordao
+  orgao_julgador: 2ª TURMA CÍVEL
+  relator: RENATO SCUSSEL
+  data_julgamento: 2025-11-12
+  data_publicacao: 2025-12-04
+titulo: Falta de clareza sobre a quitação converte RMC em consignado
+questao_juridica: A falta de informação sobre encargos e quitação autoriza converter
+  o cartão em empréstimo consignado?
+ratio_decidendi: O colegiado concluiu que o contrato não explicava com clareza os
+  encargos nem a forma de quitar a dívida, e preservou o negócio com a conversão em
+  empréstimo consignado.
+resumo_predator: O TJDFT converteu o cartão em empréstimo consignado, com a taxa média
+  de mercado do Banco Central. A devolução é simples. O dano moral foi afastado.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - conservacao_negocio_com_reequilibrio
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: simples
+  dano_moral: indeferido
+  processual: Recursos parcialmente providos.
+  efeitos_materiais:
+    - Conversão em empréstimo consignado pela taxa média de mercado
+    - Documentos juntados só na apelação não foram examinados
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2070061/inteiro-teor/ebe6d929-0886-4d03-9d8e-713a2be735d5
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2070061/inteiro-teor/ebe6d929-0886-4d03-9d8e-713a2be735d5
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

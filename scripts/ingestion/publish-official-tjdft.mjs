@@ -40,11 +40,23 @@ export function classifyOfficialRecord(record) {
 }
 
 // Assuntos que citam seguro ou cartão sem julgar a contratação de crédito.
-const OUT_OF_SCOPE = /\bconsorcio\b|procon\b|falsa central|seguro de vida em grupo|indeferimento da peticao inicial|sem resolucao do merito|sentenca (?:cassada|desconstituida)/;
+const OUT_OF_SCOPE = /\bconsorcio\b|procon\b|falsa central|seguro de vida em grupo|indeferimento da peticao inicial|sem resolucao do merito|sentenca (?:cassada|desconstituida)|cobertura securitaria/;
+
+// Motivo do descarte, só para contagem agregada: nunca registrar o processo.
+export function discardReason(record) {
+  if (isRestricted(null, record)) return 'acesso_restrito';
+  const scope = fold(record?.ementa).slice(0, 900).match(OUT_OF_SCOPE);
+  if (scope) return `fora_do_escopo: ${scope[0]}`;
+  if (!/^\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}$/.test(String(record?.processo ?? '').trim())) return 'numero_cnj_invalido';
+  if (!buildTjdfDecisionUrl(record) || record?.base !== 'acordaos' || record?.possuiInteiroTeor !== true) return 'sem_inteiro_teor_oficial';
+  const { products, themes } = classifyOfficialRecord(record);
+  if (!products.length) return 'sem_produto';
+  if (!themes.length) return 'sem_tema';
+  return null;
+}
 
 export function recordToDecision(record, { consultedAt = today() } = {}) {
-  if (isRestricted(null, record)) return null;
-  if (OUT_OF_SCOPE.test(fold(record?.ementa).slice(0, 900))) return null;
+  if (discardReason(record)) return null;
   const processo = String(record?.processo ?? '').trim();
   const url = buildTjdfDecisionUrl(record);
   const fullText = String(record?.inteiroTeor ?? record?.ementa ?? '').trim();
@@ -78,16 +90,29 @@ async function verifyOfficial(url, fetchImpl) {
   }, { fetchImpl });
 }
 
-export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, maxPages = 1, fetchImpl = globalThis.fetch, dryRun = false, refreshExisting = false } = {}) {
+export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, maxPages = 1, fetchImpl = globalThis.fetch, dryRun = false, refreshExisting = false, maxNew = Infinity } = {}) {
   const existing = new Set((await readdir(DATA_DIR)).filter(name => name.endsWith('.yaml')).map(name => name.slice(0, -5)));
   const records = new Map();
+  const seen = new Map();
+  const funnel = [];
   for (const term of terms) for (let pagina = 0; pagina < maxPages; pagina++) {
     const result = await searchTjdf({ query: term, termosAcessorios: [{ campo: 'base', valor: 'acordaos' }, { campo: 'descricaoClasseCnj', valor: 'APELAÇÃO CÍVEL' }], pagina, tamanho: pageSize, fetchImpl });
-    for (const record of result.records) { const decision = recordToDecision(record); if (decision && (refreshExisting || !existing.has(decision.id))) records.set(decision.id, { record, decision }); }
-    if (result.records.length < pageSize) break;
+    funnel.push({ term, pagina, hits: result.hits, received: result.records.length });
+    for (const record of result.records) { seen.set(record.processo, record); const decision = recordToDecision(record); if (decision && (refreshExisting || !existing.has(decision.id))) records.set(decision.id, { record, decision }); }
+    if (result.returned < pageSize) break;
+  }
+  const totals = { received: seen.size, known: 0, discarded: {} };
+  for (const record of seen.values()) {
+    if (existing.has(`tjdft-${String(record.processo ?? '').trim().replaceAll('.', '-')}`)) totals.known++;
+    else {
+      const reason = discardReason(record);
+      if (reason) totals.discarded[reason] = (totals.discarded[reason] ?? 0) + 1;
+    }
   }
   const published = [], blocked = [];
-  for (const [id, { decision }] of records) {
+  const newest = [...records].sort(([, a], [, b]) => String(b.decision.identificacao.data_julgamento).localeCompare(String(a.decision.identificacao.data_julgamento)));
+  for (const [id, { decision }] of newest) {
+    if (published.length >= maxNew) break;
     if (existing.has(id) && reviewedDecision(YAML.parse(await readFile(join(DATA_DIR, id + '.yaml'), 'utf8')))) {
       blocked.push({ id, reason: 'reviewed_record_preserved' });
       continue;
@@ -96,12 +121,13 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
     if (!dryRun) await writeFile(join(DATA_DIR, `${id}.yaml`), YAML.stringify(decision), 'utf8');
     published.push(id);
   }
-  return { discovered: records.size, published, blocked, dry_run: dryRun };
+  return { discovered: records.size, published, blocked, dry_run: dryRun, totals, funnel };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 1) });
+  const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 1), maxNew: Number(process.env.TJDFT_MAX_NEW || Infinity), ...(process.env.TJDFT_TERMS && { terms: process.env.TJDFT_TERMS.split('|') }) });
   console.log(JSON.stringify({
-    discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run,
+    discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run, ...result.totals,
   }));
+  for (const line of result.funnel) console.log(JSON.stringify(line));
 }

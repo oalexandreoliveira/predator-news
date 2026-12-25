@@ -1,0 +1,72 @@
+id: tjdft-0707697-85-2025-8-07-0001
+identificacao:
+  tribunal: TJDFT
+  processo: 0707697-85.2025.8.07.0001
+  tipo_decisao: acordao
+  orgao_julgador: 1ª TURMA CÍVEL
+  relator: CARLOS PIRES SOARES NETO
+  data_julgamento: 2026-02-04
+  data_publicacao: 2026-02-25
+titulo: Saque, compras e dois anos de descontos confirmam o cartão benefício
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: O colegiado concluiu que a proposta de adesão informava a modalidade
+  e que o saque, as compras e mais de dois anos de descontos eram incompatíveis com
+  o desconhecimento alegado.
+resumo_predator: O TJDFT manteve a contratação eletrônica do cartão benefício consignado.
+  Também rejeitou a alegação de encargos excessivos.
+contexto:
+  produtos:
+    - rcc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - contratacao_digital
+    - saque
+    - uso_cartao
+    - juros_abusivos
+  fatos_relevantes:
+    - contrato_claro
+    - uso_reiterado_cartao
+  meio_contratacao: digital
+provas:
+  - contrato
+  - comprovante_transferencia
+  - faturas
+  - historico_uso
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: validade_contratacao_digital
+    status: acolhida
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - uso_reiterado_cartao_indicio_consentimento
+  - conduta_posterior_como_prova
+  - rastreabilidade_contratacao_digital
+  - credito_em_conta_comprova_liberacao
+resultado:
+  contrato: mantido
+  conversao: nao_aplicavel
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2088665/inteiro-teor/4eb64e42-74df-4cd1-a7c7-7bc318c6c6e3
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2088665/inteiro-teor/4eb64e42-74df-4cd1-a7c7-7bc318c6c6e3
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null
