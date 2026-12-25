@@ -1,7 +1,7 @@
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadData } from "./data/load-data.mjs";
+import { loadData, readYaml } from "./data/load-data.mjs";
 import { aggregateFoundation, aggregateThesis, decisionDate } from "./data/aggregate-legal.mjs";
 import { buildEditorialRelations, legalHomeMetrics } from "./data/editorial-links.mjs";
 import { createDecisionSearchText, normalizeSearch } from "../src/jurisprudencia-filter.mjs";
@@ -305,6 +305,13 @@ function decisionCard(decision, thesisLabels) {
   </article>`;
 }
 
+const { tema_1414: precedentAlert } = await readYaml(join(ROOT, "data", "avisos.yaml"));
+
+function precedentNotice(products) {
+  if (!precedentAlert?.ativo || !products.some((product) => precedentAlert.produtos.includes(product))) return "";
+  return `<aside class="decision-review-notice precedent-notice"><strong>${escapeHtml(precedentAlert.titulo)}</strong><p>${escapeHtml(precedentAlert.texto)}</p><p>Situação conferida em ${escapeHtml(displayDate(precedentAlert.conferido_em))}. <a href="${escapeHtml(precedentAlert.fonte)}" target="_blank" rel="noopener">Consultar o tema no STJ</a></p></aside>`;
+}
+
 function renderDecisionPage(decision, thesisLabels, foundationLabels, relatedEditions = []) {
   const identification = decision.identificacao;
   const sourceUrl = decision.fonte.url_inteiro_teor || decision.fonte.url_original;
@@ -318,7 +325,7 @@ function renderDecisionPage(decision, thesisLabels, foundationLabels, relatedEdi
       <button data-copy-link aria-label="Copiar link" title="Copiar link">${icon("link-2",18)}</button>
       <button class="lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",18)}</button></div>
       <div class="edition-kicker">${escapeHtml(identification.tribunal)} · ${escapeHtml(identification.processo)}</div>
-      <h1>${escapeHtml(decision.titulo)}</h1>${reviewNotice}<p class="decision-editorial-label">RESUMO EDITORIAL LITIGANTE</p><p class="edition-summary">${escapeHtml(decision.resumo_predator)}</p>
+      <h1>${escapeHtml(decision.titulo)}</h1>${precedentNotice(decision.contexto.produtos)}${reviewNotice}<p class="decision-editorial-label">RESUMO EDITORIAL LITIGANTE</p><p class="edition-summary">${escapeHtml(decision.resumo_predator)}</p>
       <dl class="decision-identification">${detailItem("Tribunal", identification.tribunal)}${detailItem("Processo", identification.processo)}${detailItem("Tipo de decisão", identification.tipo_decisao, humanize)}${detailItem("Órgão julgador", identification.orgao_julgador)}${detailItem("Relator", identification.relator)}${detailItem("Data de julgamento", displayDate(identification.data_julgamento))}${detailItem("Data de publicação", displayDate(identification.data_publicacao))}</dl>
       ${listSection("Contexto fático", decision.contexto.fatos_relevantes)}
       ${listSection("Perfil do consumidor", decision.contexto.perfis_consumidor)}
@@ -373,7 +380,7 @@ function renderThesisPage(aggregate) {
     content: `<main class="entity-page"><div class="lt-tools"><a class="back" href="${BASE}/teses/">${icon("arrow-left",16)} Banco de Teses</a>
       <button data-copy-link aria-label="Copiar link" title="Copiar link">${icon("link-2",18)}</button>
       <button class="lt-print" title="Imprimir" aria-label="Imprimir">${icon("printer",18)}</button></div>
-      <div class="edition-kicker">TESE EM ACOMPANHAMENTO</div><h1>${escapeHtml(thesis.titulo)}</h1>
+      <div class="edition-kicker">TESE EM ACOMPANHAMENTO</div><h1>${escapeHtml(thesis.titulo)}</h1>${precedentNotice(thesis.produtos)}
       <section class="entity-intro"><div><p class="signal">QUESTÃO JURÍDICA</p><p>${escapeHtml(thesis.questao_juridica)}</p></div><div><p class="signal">SÍNTESE LITIGANTE</p><p>${escapeHtml(thesis.sintese)}</p></div></section>
       ${indicators([["Decisões", String(related.length)],["Tribunais", String(tribunals.length)],["Fundamentos usados", String(foundations.length)],["Última decisão", latest]])}
       ${thesisOutcomes(related, thesis.slug)}
@@ -481,7 +488,7 @@ const jurisprudencePage = shell({
   section: "Jurisprudência", context: "Acervo jurídico",
   title: "Jurisprudência — Litigante",
   description: "Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário.",
-  content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Jurisprudência</h1><p>Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário aplicado a aposentados e pensionistas do INSS.</p></section>
+  content: `<main class="jurisprudence-page"><section class="legal-hero"><p class="signal">INTELIGÊNCIA JURÍDICA</p><h1>Jurisprudência</h1><p>Decisões selecionadas e estruturadas pelo Litigante para pesquisa em Direito Bancário aplicado a aposentados e pensionistas do INSS.</p></section>${precedentNotice(products)}
     <section class="legal-explorer" aria-labelledby="legal-results-title">
       <form class="legal-search-row" data-decision-form><label><span>Pesquisar jurisprudência</span><input type="search" data-decision-search placeholder="Processo, tribunal, tese, tema ou fundamento"></label><button type="submit" data-apply-filters>Aplicar filtros</button><button type="button" data-clear-filters>Limpar filtros</button></form>
       <div class="legal-filter-grid">${selectFilter("tribunal", "Tribunal", tribunals)}${selectFilter("produto", "Produto", products)}${selectFilter("tema", "Tema", themes)}${selectFilter("tese", "Tese", theses, thesisLabels)}${selectFilter("statusTese", "Resultado da tese", thesisStatuses)}</div>

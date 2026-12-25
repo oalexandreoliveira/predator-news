@@ -234,6 +234,7 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
 .decision-review-notice{background:var(--warn-bg);margin:18px 0}
 .decision-review-notice strong{color:var(--warn)}
 .decision-review-notice p,.sample-note p{margin-top:6px}
+.precedent-notice a{text-decoration:underline;text-underline-offset:3px}
 .decision-relations{list-style:none;padding:0}
 .normative-list{padding-left:20px}
 .decision-relations li,.related-decisions article,.edition-intelligence-list article,.decision-source{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:16px}

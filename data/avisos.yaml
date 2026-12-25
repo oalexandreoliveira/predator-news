@@ -1,0 +1,9 @@
+# Aviso exibido nas decisões e teses sobre os produtos indicados.
+# Quando o STJ julgar o tema, atualize o texto ou mude ativo para false.
+tema_1414:
+  ativo: true
+  produtos: [rmc, rcc, cartao_credito_consignado]
+  titulo: "Tema 1.414 do STJ: processos suspensos"
+  texto: "O STJ vai definir os prazos, os critérios de validade e as consequências dos vícios nos contratos de cartão de crédito consignado. O tema ainda não foi julgado e, até a decisão, os processos pendentes sobre a mesma questão estão suspensos em todo o país, exceto os cumprimentos de sentença. O entendimento registrado nesta página pode mudar."
+  conferido_em: "2026-12-25"
+  fonte: "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1414&cod_tema_final=1414"
