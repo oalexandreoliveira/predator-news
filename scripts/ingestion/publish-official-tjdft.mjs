@@ -81,10 +81,18 @@ async function verifyOfficial(url, fetchImpl) {
 export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, maxPages = 1, fetchImpl = globalThis.fetch, dryRun = false, refreshExisting = false } = {}) {
   const existing = new Set((await readdir(DATA_DIR)).filter(name => name.endsWith('.yaml')).map(name => name.slice(0, -5)));
   const records = new Map();
+  const seen = new Map();
+  const funnel = [];
   for (const term of terms) for (let pagina = 0; pagina < maxPages; pagina++) {
     const result = await searchTjdf({ query: term, termosAcessorios: [{ campo: 'base', valor: 'acordaos' }, { campo: 'descricaoClasseCnj', valor: 'APELAÇÃO CÍVEL' }], pagina, tamanho: pageSize, fetchImpl });
-    for (const record of result.records) { const decision = recordToDecision(record); if (decision && (refreshExisting || !existing.has(decision.id))) records.set(decision.id, { record, decision }); }
+    funnel.push({ term, pagina, hits: result.hits, received: result.records.length });
+    for (const record of result.records) { seen.set(record.processo, record); const decision = recordToDecision(record); if (decision && (refreshExisting || !existing.has(decision.id))) records.set(decision.id, { record, decision }); }
     if (result.records.length < pageSize) break;
+  }
+  const totals = { received: seen.size, known: 0, unusable: 0 };
+  for (const record of seen.values()) {
+    if (existing.has(`tjdft-${String(record.processo ?? '').trim().replaceAll('.', '-')}`)) totals.known++;
+    else if (!recordToDecision(record)) totals.unusable++;
   }
   const published = [], blocked = [];
   for (const [id, { decision }] of records) {
@@ -96,12 +104,13 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
     if (!dryRun) await writeFile(join(DATA_DIR, `${id}.yaml`), YAML.stringify(decision), 'utf8');
     published.push(id);
   }
-  return { discovered: records.size, published, blocked, dry_run: dryRun };
+  return { discovered: records.size, published, blocked, dry_run: dryRun, totals, funnel };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 2) });
   console.log(JSON.stringify({
-    discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run,
+    discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run, ...result.totals,
   }));
+  for (const line of result.funnel) console.log(JSON.stringify(line));
 }
