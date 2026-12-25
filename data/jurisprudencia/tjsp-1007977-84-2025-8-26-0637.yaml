@@ -7,10 +7,17 @@ identificacao:
   relator: Wilson Julio Zanluqui
   data_julgamento: 2026-04-13
   data_publicacao: 2026-04-13
-titulo: "Validade da contratação consignada: selfie, IP, hash e saque único, sem compras"
-questao_juridica: Saque único sem compras comprova conhecimento quando a cadeia técnica é robusta?
-ratio_decidendi: O colegiado valorou selfie, IP, hash e saque único, sem compras e, com base nesse conjunto individualizado, concluiu por contrato mantido; fraude, restituição e moral afastados.
-resumo_predator: "18ª Câmara, sob relatoria de Wilson Julio Zanluqui, julgou apelação desprovida. No plano material, decidiu: contrato mantido; fraude, restituição e moral afastados. A prova determinante foi selfie, IP, hash e saque único, sem compras."
+titulo: "Validade da contratação consignada: selfie, IP, hash e saque único, sem
+  compras"
+questao_juridica: Saque único sem compras comprova conhecimento quando a cadeia
+  técnica é robusta?
+ratio_decidendi: O colegiado valorou selfie, IP, hash e saque único, sem compras
+  e, com base nesse conjunto individualizado, concluiu por contrato mantido;
+  fraude, restituição e moral afastados.
+resumo_predator: "18ª Câmara, sob relatoria de Wilson Julio Zanluqui, julgou
+  apelação desprovida. No plano material, decidiu: contrato mantido; fraude,
+  restituição e moral afastados. A prova determinante foi selfie, IP, hash e
+  saque único, sem compras."
 contexto:
   produtos:
     - rmc
@@ -38,11 +45,12 @@ teses:
     status: acolhida
   - slug: fraude_inexistencia_contratacao
     status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
 fundamentos:
   - rastreabilidade_contratacao_digital
   - saque_unico_indicio_mutuo
   - credito_em_conta_comprova_liberacao
-  - uso_reiterado_cartao_indicio_consentimento
 resultado:
   contrato: mantido
   conversao: indeferida

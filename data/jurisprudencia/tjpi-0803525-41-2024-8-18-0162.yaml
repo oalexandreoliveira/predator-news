@@ -8,9 +8,15 @@ identificacao:
   data_julgamento: 2026-03-27
   data_publicacao: null
 titulo: Prescrição afastada e RMC sem amortização invalidada
-questao_juridica: O julgamento examinou a validade e os efeitos da contratação de cartão consignado no caso concreto, considerando as provas documentais, o dever de informação e os pedidos patrimoniais efetivamente formulados.
-ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não demonstrou consentimento informado suficiente ou revelou desvantagem exagerada, com definição individual dos efeitos restitutórios e morais.
-resumo_predator: 3ª Turma Recursal decidiu prescrição afastada e rmc sem amortização invalidada, com recurso improvido e efeitos materiais preservados separadamente no registro.
+questao_juridica: O julgamento examinou a validade e os efeitos da contratação
+  de cartão consignado no caso concreto, considerando as provas documentais, o
+  dever de informação e os pedidos patrimoniais efetivamente formulados.
+ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não
+  demonstrou consentimento informado suficiente ou revelou desvantagem
+  exagerada, com definição individual dos efeitos restitutórios e morais.
+resumo_predator: 3ª Turma Recursal decidiu prescrição afastada e rmc sem
+  amortização invalidada, com recurso improvido e efeitos materiais preservados
+  separadamente no registro.
 contexto:
   produtos:
     - rmc
@@ -37,11 +43,16 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
 fundamentos:
   - autenticidade_nao_equivale_consentimento
   - dever_informacao_qualificado
   - restituicao_conforme_boa_fe_objetiva
   - desconto_indevido_em_beneficio
+  - controle_desvantagem_exagerada
 resultado:
   contrato: anulado
   conversao: nao_aplicavel

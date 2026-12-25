@@ -8,9 +8,15 @@ identificacao:
   data_julgamento: 2024-12-11
   data_publicacao: null
 titulo: RMC sem transparência e dívida sem amortização adequada
-questao_juridica: O julgamento examinou a validade e os efeitos da contratação de cartão consignado no caso concreto, considerando as provas documentais, o dever de informação e os pedidos patrimoniais efetivamente formulados.
-ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não demonstrou consentimento informado suficiente ou revelou desvantagem exagerada, com definição individual dos efeitos restitutórios e morais.
-resumo_predator: 2ª Turma Recursal decidiu rmc sem transparência e dívida sem amortização adequada, com recurso parcialmente provido e efeitos materiais preservados separadamente no registro.
+questao_juridica: O julgamento examinou a validade e os efeitos da contratação
+  de cartão consignado no caso concreto, considerando as provas documentais, o
+  dever de informação e os pedidos patrimoniais efetivamente formulados.
+ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não
+  demonstrou consentimento informado suficiente ou revelou desvantagem
+  exagerada, com definição individual dos efeitos restitutórios e morais.
+resumo_predator: 2ª Turma Recursal decidiu rmc sem transparência e dívida sem
+  amortização adequada, com recurso parcialmente provido e efeitos materiais
+  preservados separadamente no registro.
 contexto:
   produtos:
     - rmc
@@ -36,6 +42,8 @@ teses:
   - slug: repeticao_indebito_descontos
     status: acolhida
   - slug: dano_moral_desconto_consignado
+    status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
     status: acolhida
 fundamentos:
   - autenticidade_nao_equivale_consentimento

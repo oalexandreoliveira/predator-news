@@ -1,4 +1,4 @@
-import { appendFile, mkdir, rename, writeFile } from "node:fs/promises";
+import { appendFile, mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadData } from "./load-data.mjs";
@@ -7,9 +7,9 @@ import { catalogReview } from "../../src/ingestion/classification/catalog-review
 const ROOT = resolve(fileURLToPath(new URL("../..", import.meta.url)));
 
 const labels = {
-  venda_casada: "Venda casada", prazo_decadencial: "Prazo decadencial", repeticao_de_demanda: "Repetição de demanda",
+  prazo_decadencial: "Prazo decadencial", repeticao_de_demanda: "Repetição de demanda",
   sancoes_processuais: "Sanções processuais", encargos_de_sucumbencia: "Encargos de sucumbência",
-  necessidade_de_pericia: "Necessidade de perícia", negativacao: "Negativação", prova_por_gravacao: "Prova por gravação",
+  necessidade_de_pericia: "Necessidade de perícia", negativacao: "Negativação", 
   dever_de_exibir_documentos: "Dever de exibir documentos", prazo_para_cumprimento: "Prazo para cumprimento"
 };
 
@@ -30,7 +30,9 @@ export function reviewSummary({ totals: t, recurring }, source) {
 
 export async function analyzeCatalog({ root = ROOT, observed = new Map(), source = "acervo" } = {}) {
   if (!["acervo", "tjdft"].includes(source)) throw new Error("Origem inválida");
-  const review = catalogReview(await loadData(root), observed);
+  const dismissed = await readFile(join(root, "ingestion", "config", "catalogo-descartes.json"), "utf8")
+    .then(JSON.parse, (error) => { if (error.code === "ENOENT") return {}; throw error; });
+  const review = catalogReview(await loadData(root), observed, dismissed);
   const folder = join(root, "ingestion", "review-queue");
   await mkdir(folder, { recursive: true, mode: 0o700 });
   const path = join(folder, "catalogo-" + source + ".json");

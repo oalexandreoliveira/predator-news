@@ -4,6 +4,7 @@ import { join, resolve } from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { loadData } from "./load-data.mjs";
+import { outcomeConflicts } from "../../src/ingestion/classification/outcome.mjs";
 
 const ROOT = resolve(fileURLToPath(new URL("../..", import.meta.url)));
 const controlledFields = {
@@ -82,6 +83,7 @@ export async function validateData({ root = ROOT, data: suppliedData } = {}) {
       if (!thesisIds.has(thesis.slug)) addError(errors, record.file, `tese inexistente '${thesis.slug}'`);
       checkControlled(errors, record.file, thesis.status, "status_tese", data.taxonomy);
     }
+    for (const topic of outcomeConflicts(decision)) addError(errors, record.file, `tese e resultado se contradizem em ${topic}`);
     for (const slug of decision.fundamentos) if (!foundationIds.has(slug)) addError(errors, record.file, `fundamento inexistente '${slug}'`);
     const context = decision.contexto;
     checkControlled(errors, record.file, context.produtos, "produto", data.taxonomy);

@@ -7,10 +7,18 @@ identificacao:
   relator: ANA CAROLINA FERNANDES PAIVA
   data_julgamento: 2026-01-07
   data_publicacao: 2026-01-07
-titulo: "Validade da contratação consignada: biometria, saque/crédito e conduta processual individual"
-questao_juridica: Como a prova-chave (biometria, saque/crédito e conduta processual individual) sustenta os resultados materiais (contrato mantido; multa por má-fé mantida) efetivamente decididos?
-ratio_decidendi: O colegiado valorou biometria, saque/crédito e conduta processual individual e, com base nesse conjunto individualizado, concluiu por contrato e multa por má-fé mantidos.
-resumo_predator: "1ª Turma Justiça Eficiente, sob relatoria de ANA CAROLINA FERNANDES PAIVA, julgou recurso desprovido. No plano material, decidiu: contrato e multa por má-fé mantidos. A prova determinante foi biometria, saque/crédito e conduta processual individual."
+titulo: "Validade da contratação consignada: biometria, saque/crédito e conduta
+  processual individual"
+questao_juridica: Como a prova-chave (biometria, saque/crédito e conduta
+  processual individual) sustenta os resultados materiais (contrato mantido;
+  multa por má-fé mantida) efetivamente decididos?
+ratio_decidendi: O colegiado valorou biometria, saque/crédito e conduta
+  processual individual e, com base nesse conjunto individualizado, concluiu por
+  contrato e multa por má-fé mantidos.
+resumo_predator: "1ª Turma Justiça Eficiente, sob relatoria de ANA CAROLINA
+  FERNANDES PAIVA, julgou recurso desprovido. No plano material, decidiu:
+  contrato e multa por má-fé mantidos. A prova determinante foi biometria,
+  saque/crédito e conduta processual individual."
 contexto:
   produtos:
     - rmc
@@ -31,6 +39,8 @@ teses:
   - slug: validade_contratacao_analfabeto
     status: acolhida
   - slug: litigancia_predatoria_prova_individualizada
+    status: acolhida
+  - slug: validade_contratacao_digital
     status: acolhida
 fundamentos:
   - rastreabilidade_contratacao_digital

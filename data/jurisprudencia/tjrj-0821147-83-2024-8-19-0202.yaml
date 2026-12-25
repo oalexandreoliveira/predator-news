@@ -9,8 +9,13 @@ identificacao:
   data_publicacao: 2025-12-09
 titulo: "Conversão do cartão consignado: selfie sem metadados; ausência de uso"
 questao_juridica: selfie isolada comprova contratação de idosa?
-ratio_decidendi: O colegiado valorou selfie sem metadados; ausência de uso e, com base nesse conjunto individualizado, concluiu por conversão; dobro; dano moral.
-resumo_predator: "2ª Câmara, sob relatoria de Des(a). RENATA MACHADO COTTA, julgou apelação parcialmente provida. No plano material, decidiu: conversão; dobro; dano moral. A prova determinante foi selfie sem metadados; ausência de uso."
+ratio_decidendi: O colegiado valorou selfie sem metadados; ausência de uso e,
+  com base nesse conjunto individualizado, concluiu por conversão; dobro; dano
+  moral.
+resumo_predator: "2ª Câmara, sob relatoria de Des(a). RENATA MACHADO COTTA,
+  julgou apelação parcialmente provida. No plano material, decidiu: conversão;
+  dobro; dano moral. A prova determinante foi selfie sem metadados; ausência de
+  uso."
 contexto:
   produtos:
     - rmc
@@ -42,6 +47,7 @@ fundamentos:
   - ausencia_uso_cartao_indicio_vicio
   - informacao_sobre_amortizacao_e_custo
   - restituicao_conforme_boa_fe_objetiva
+  - rastreabilidade_contratacao_digital
 resultado:
   contrato: convertido
   conversao: deferida

@@ -7,9 +7,12 @@ identificacao:
   relator: FERNANDO TAVERNARD
   data_julgamento: 2026-08-05
   data_publicacao: 2026-09-10
-titulo: TJDFT delimita efeitos da contratação bancária discutida
-resumo_predator: O acórdão definiu os efeitos jurídicos da controvérsia. A
-  conclusão decorreu de o conjunto documental descrito no acórdão.
+titulo: Sentença desconstituída por exigência de documento
+questao_juridica: O acórdão julgou a contratação de crédito que o acervo acompanha?
+ratio_decidendi: O acórdão trata de outro assunto ou não julgou o mérito da
+  contratação. Por isso, não serve como precedente sobre cartão consignado.
+resumo_predator: Decisão fora do recorte do acervo ou sem julgamento do
+  contrato. Retirada do site até decisão editorial.
 contexto:
   produtos:
     - rcc
@@ -19,15 +22,15 @@ contexto:
     - nao_informado
   meio_contratacao: nao_informado
 provas:
-  - contrato
+  - nao_informado
 teses:
   - slug: vicio_consentimento_cartao_consignado
-    status: resultado_nao_informado
+    status: nao_enfrentada
 fundamentos:
-  - autenticidade_nao_equivale_consentimento
+  - dever_informacao_qualificado
 resultado:
   contrato: nao_informado
-  conversao: nao_aplicavel
+  conversao: nao_informado
   repeticao_indebito: nao_informado
   dano_moral: nao_informado
 fonte:
@@ -35,15 +38,11 @@ fonte:
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2163549/inteiro-teor/35ace8a1-345e-48c3-9b77-c94ba05fcdb4
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2163549/inteiro-teor/35ace8a1-345e-48c3-9b77-c94ba05fcdb4
-  consultado_em: 2026-09-12
+  consultado_em: 2026-12-25
 autoridade: persuasiva
-status: ativo
-questao_juridica: O colegiado examinou se a contratação foi validamente demonstrada.
-ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
-  considerou determinantes o conjunto documental descrito no acórdão, avaliados
-  em conjunto com a distribuição do ônus da prova e a execução do negócio.
+status: em_revisao
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-09-12
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

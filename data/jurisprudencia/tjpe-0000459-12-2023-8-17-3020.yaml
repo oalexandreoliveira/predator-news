@@ -8,9 +8,16 @@ identificacao:
   data_julgamento: 2024-04-18
   data_publicacao: 2024-04-18
 titulo: "Conversão do cartão consignado: ausência de compras, TED e descontos"
-questao_juridica: Como a prova-chave (ausência de compras, TED e descontos) sustenta os resultados materiais (conversão; restituição temporalmente modulada; compensação; moral) efetivamente decididos?
-ratio_decidendi: O colegiado valorou ausência de compras, TED e descontos e, com base nesse conjunto individualizado, concluiu por conversão; simples/dobro por período; compensação; moral.
-resumo_predator: "5ª Câmara Cível, sob relatoria de FABIO EUGENIO DANTAS DE OLIVEIRA LIMA, julgou apelação parcialmente provida. No plano material, decidiu: conversão; simples/dobro por período; compensação; moral. A prova determinante foi ausência de compras, TED e descontos."
+questao_juridica: Como a prova-chave (ausência de compras, TED e descontos)
+  sustenta os resultados materiais (conversão; restituição temporalmente
+  modulada; compensação; moral) efetivamente decididos?
+ratio_decidendi: O colegiado valorou ausência de compras, TED e descontos e, com
+  base nesse conjunto individualizado, concluiu por conversão; simples/dobro por
+  período; compensação; moral.
+resumo_predator: "5ª Câmara Cível, sob relatoria de FABIO EUGENIO DANTAS DE
+  OLIVEIRA LIMA, julgou apelação parcialmente provida. No plano material,
+  decidiu: conversão; simples/dobro por período; compensação; moral. A prova
+  determinante foi ausência de compras, TED e descontos."
 contexto:
   produtos:
     - rmc
@@ -44,12 +51,12 @@ teses:
   - slug: restituicao_por_periodo_dos_descontos
     status: acolhida
 fundamentos:
-  - uso_reiterado_cartao_indicio_consentimento
   - restituicao_conforme_boa_fe_objetiva
   - credito_em_conta_comprova_liberacao
   - credito_comprovado_para_compensacao
   - saldo_liquido_apos_compensacao
   - marco_temporal_dos_descontos
+  - ausencia_uso_cartao_indicio_vicio
 resultado:
   contrato: convertido
   conversao: deferida

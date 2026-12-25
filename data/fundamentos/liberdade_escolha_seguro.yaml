@@ -1,0 +1,14 @@
+slug: liberdade_escolha_seguro
+titulo: Liberdade de recusar o seguro e escolher a seguradora
+formulacao: O seguro vinculado ao crédito é válido quando o consumidor pode
+  recusá-lo ou contratar outra seguradora. A falta de alternativa real indica
+  imposição do produto.
+temas:
+  - consentimento
+  - dever_informacao
+produtos:
+  - seguro_prestamista
+base_normativa:
+  - CDC, art. 39, I
+  - STJ, Tema 972
+status: ativo

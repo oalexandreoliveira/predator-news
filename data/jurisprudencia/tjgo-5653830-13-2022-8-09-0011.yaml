@@ -7,10 +7,16 @@ identificacao:
   relator: SIRLEI MARTINS DA COSTA
   data_julgamento: 2025-09-30
   data_publicacao: 2025-09-30
-titulo: "Validade da contratação consignada: contrato, biometria, geolocalização, compras e saques"
+titulo: "Validade da contratação consignada: contrato, biometria,
+  geolocalização, compras e saques"
 questao_juridica: compras e saques afastam vício e a Súmula 63?
-ratio_decidendi: O colegiado valorou contrato, biometria, geolocalização, compras e saques e, com base nesse conjunto individualizado, concluiu por RMC mantida; nulidade, repetição e dano afastados.
-resumo_predator: "2ª Câmara, sob relatoria de SIRLEI MARTINS DA COSTA, julgou apelação desprovida. No plano material, decidiu: RMC mantida; nulidade, repetição e dano afastados. A prova determinante foi contrato, biometria, geolocalização, compras e saques."
+ratio_decidendi: O colegiado valorou contrato, biometria, geolocalização,
+  compras e saques e, com base nesse conjunto individualizado, concluiu por RMC
+  mantida; nulidade, repetição e dano afastados.
+resumo_predator: "2ª Câmara, sob relatoria de SIRLEI MARTINS DA COSTA, julgou
+  apelação desprovida. No plano material, decidiu: RMC mantida; nulidade,
+  repetição e dano afastados. A prova determinante foi contrato, biometria,
+  geolocalização, compras e saques."
 contexto:
   produtos:
     - rmc
@@ -42,6 +48,7 @@ fundamentos:
   - uso_reiterado_cartao_indicio_consentimento
   - conduta_posterior_como_prova
   - assinatura_como_prova_autoria
+  - rastreabilidade_contratacao_digital
 resultado:
   contrato: mantido
   conversao: indeferida

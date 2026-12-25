@@ -8,9 +8,15 @@ identificacao:
   data_julgamento: 2025-10-20
   data_publicacao: 2025-10-20
 titulo: "Validade da contratação consignada: contrato claro, crédito e uso reiterado"
-questao_juridica: Direito de cancelar libera a margem antes da quitação e o uso reiterado afasta erro substancial?
-ratio_decidendi: O colegiado valorou contrato claro, crédito e uso reiterado e, com base nesse conjunto individualizado, concluiu por contrato mantido; conversão, restituição e moral afastados; cancelamento facultado.
-resumo_predator: "38ª Câmara, sob relatoria de Flavia Beatriz Goncalez da Silva, julgou apelação desprovida. No plano material, decidiu: contrato mantido; conversão, restituição e moral afastados; cancelamento facultado. A prova determinante foi contrato claro, crédito e uso reiterado."
+questao_juridica: Direito de cancelar libera a margem antes da quitação e o uso
+  reiterado afasta erro substancial?
+ratio_decidendi: O colegiado valorou contrato claro, crédito e uso reiterado e,
+  com base nesse conjunto individualizado, concluiu por contrato mantido;
+  conversão, restituição e moral afastados; cancelamento facultado.
+resumo_predator: "38ª Câmara, sob relatoria de Flavia Beatriz Goncalez da Silva,
+  julgou apelação desprovida. No plano material, decidiu: contrato mantido;
+  conversão, restituição e moral afastados; cancelamento facultado. A prova
+  determinante foi contrato claro, crédito e uso reiterado."
 contexto:
   produtos:
     - rmc
@@ -36,10 +42,13 @@ teses:
     status: rejeitada
   - slug: conversao_cartao_em_emprestimo_consignado
     status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
 fundamentos:
   - dever_informacao_qualificado
   - conduta_posterior_como_prova
   - conservacao_negocio_com_reequilibrio
+  - uso_reiterado_cartao_indicio_consentimento
 resultado:
   contrato: mantido
   conversao: indeferida

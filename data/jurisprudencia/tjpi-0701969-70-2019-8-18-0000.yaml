@@ -8,9 +8,15 @@ identificacao:
   data_julgamento: 2020-05-11
   data_publicacao: null
 titulo: RMC inválida convertida em empréstimo consignado
-questao_juridica: O julgamento examinou a validade e os efeitos da contratação de cartão consignado no caso concreto, considerando as provas documentais, o dever de informação e os pedidos patrimoniais efetivamente formulados.
-ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não demonstrou consentimento informado suficiente ou revelou desvantagem exagerada, com definição individual dos efeitos restitutórios e morais.
-resumo_predator: 2ª Câmara Especializada Cível decidiu rmc inválida convertida em empréstimo consignado, com recurso parcialmente provido e efeitos materiais preservados separadamente no registro.
+questao_juridica: O julgamento examinou a validade e os efeitos da contratação
+  de cartão consignado no caso concreto, considerando as provas documentais, o
+  dever de informação e os pedidos patrimoniais efetivamente formulados.
+ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não
+  demonstrou consentimento informado suficiente ou revelou desvantagem
+  exagerada, com definição individual dos efeitos restitutórios e morais.
+resumo_predator: 2ª Câmara Especializada Cível decidiu rmc inválida convertida
+  em empréstimo consignado, com recurso parcialmente provido e efeitos materiais
+  preservados separadamente no registro.
 contexto:
   produtos:
     - rmc
@@ -37,12 +43,15 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: rejeitada
+  - slug: integracao_revisao_desvantagem_exagerada
+    status: acolhida
 fundamentos:
   - autenticidade_nao_equivale_consentimento
   - dever_informacao_qualificado
   - primazia_realidade_economica_operacao
   - restituicao_conforme_boa_fe_objetiva
   - dano_moral_exige_repercussao_concreta
+  - controle_desvantagem_exagerada
 resultado:
   contrato: anulado
   conversao: deferida

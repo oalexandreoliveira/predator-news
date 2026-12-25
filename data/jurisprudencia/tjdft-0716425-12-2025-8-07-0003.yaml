@@ -7,10 +7,13 @@ identificacao:
   relator: ROBSON TEIXEIRA DE FREITAS
   data_julgamento: 2026-11-03
   data_publicacao: 2026-11-16
-titulo: Provas do caso confirmam a contratação consignada
-resumo_predator: O acórdão reconheceu a regularidade da contratação. A conclusão
-  decorreu de os registros eletrônicos e a biometria, com exame da restituição
-  dos descontos e da responsabilidade por dano moral.
+titulo: Cancelar o cartão não elimina o saldo devedor
+questao_juridica: As informações prestadas e as provas do caso sustentam a
+  contratação do cartão consignado?
+ratio_decidendi: O colegiado concluiu que a RMC foi informada de modo adequado e
+  os descontos decorriam de contrato válido.
+resumo_predator: O TJDFT manteve a contratação do cartão consignado. Não há
+  devolução de valores.
 contexto:
   produtos:
     - rmc
@@ -18,58 +21,41 @@ contexto:
   temas:
     - consentimento
     - dever_informacao
-    - contratacao_digital
-    - saque
-    - juros_abusivos
   fatos_relevantes:
     - contrato_claro
-  meio_contratacao: digital
+  meio_contratacao: nao_informado
 provas:
-  - assinatura
-  - comprovante_transferencia
   - contrato
 teses:
   - slug: violacao_dever_informacao_transparencia
     status: rejeitada
-  - slug: validade_contratacao_digital
-    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
   - slug: repeticao_indebito_descontos
     status: rejeitada
-  - slug: dano_moral_desconto_consignado
-    status: resultado_nao_informado
-  - slug: credito_saque_como_prova_negocio
-    status: acolhida
-  - slug: abusividade_rmc_perpetuidade_divida
-    status: resultado_nao_informado
 fundamentos:
   - dever_informacao_qualificado
-  - informacao_sobre_amortizacao_e_custo
-  - rastreabilidade_contratacao_digital
   - restituicao_conforme_boa_fe_objetiva
-  - dano_moral_exige_repercussao_concreta
-  - credito_em_conta_comprova_liberacao
-  - desconto_minimo_sem_amortizacao_adequada
 resultado:
   contrato: mantido
   conversao: nao_aplicavel
   repeticao_indebito: indeferida
   dano_moral: nao_informado
+  processual: Recurso da consumidora desprovido na parte conhecida e recurso do
+    banco parcialmente provido.
+  efeitos_materiais:
+    - Cancelamento do cartão e cessação da RMC
+    - Saldo devedor cobrado pelos meios ordinários
 fonte:
   natureza: jurisprudencia_oficial
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2198179/inteiro-teor/9d7881d4-d40b-41db-a4b5-49e3a5bfa42c
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2198179/inteiro-teor/9d7881d4-d40b-41db-a4b5-49e3a5bfa42c
-  consultado_em: 2026-11-24
+  consultado_em: 2026-12-25
 autoridade: persuasiva
 status: ativo
-questao_juridica: O colegiado examinou se as informações contratuais foram
-  claras e suficientes, se os registros digitais comprovavam autoria e
-  consentimento.
-ratio_decidendi: O TJDFT reconheceu a regularidade da contratação porque
-  considerou determinantes os registros eletrônicos e a biometria, avaliados em
-  conjunto com o dever de informação e a transparência da modalidade.
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-11-24
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

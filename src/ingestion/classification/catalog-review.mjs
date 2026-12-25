@@ -28,6 +28,7 @@ export const thesisSignals = {
   liberacao_margem_desaverbacao: /desaverba|libera(?:r|cao) (?:d?a )?(?:reserva de )?margem|retir(?:ar|ada) (?:d?a )?averbacao/,
   reducao_indenizacao_dano_moral: /(?:reduziu|reduz\w*|reducao|minoracao).{0,42}(?:indenizacao|dano moral|quantum)|(?:indenizacao|dano moral|quantum).{0,32}(?:reduz|reduca|minorad)/,
   conversao_sem_pedido_expresso: /(?:extra petita.{0,70}conversao|conversao.{0,70}extra petita)|(?:conversao|converter).{0,68}(?:nao constava|sem pedido|fora dos pedidos)|(?:ausencia de|sem) pedido (?:expresso )?de conversao/,
+  venda_casada: /venda casada|contratacao condicionada/,
   prova_vinculada_a_operacao: /(?:documento|instrumento|contrato).{0,60}(?:diverso|outra operacao|distint[ao]s? d|operacoes diferentes)|(?:registros?|biometria|documentacao digital).{0,40}sem (?:vinculo|cadeia)|nao vinculou.{0,28}registro|conjunto eletronico individualizado/
 };
 
@@ -68,19 +69,19 @@ export const foundationSignals = {
   proporcionalidade_do_valor_indenizatorio: /(?:reduz|reduca|minora|proporcionalidade).{0,45}(?:quantum|indenizacao|dano moral)|dano moral reduzido/,
   congruencia_com_os_pedidos: /extra petita|fora dos pedidos|sem pedido (?:da parte|de conversao)|conversao.{0,30}nao constava/,
   correspondencia_instrumento_operacao: /(?:contrato|instrumentos?|documentos?).{0,55}(?:diverso|outra operacao|distint[ao]s?|operacoes diferentes)/,
+  liberdade_escolha_seguro: /(?:recusar|escolha|facultat\w*).{0,60}segur|segur.{0,60}(?:facultat\w*|livre escolha|alternativa)/,
+  gravacao_como_prova_esclarecimento: /gravac(?:ao|oes) (?:telefonicas?|de voz|de audio|audiovisua(?:l|is))|audio da contratacao/,
   vinculo_registro_digital_adesao: /(?:biometria|documentacao digital).{0,44}sem (?:vinculo|cadeia)|registros digitais ao negocio|conjunto eletronico individualizado/
 };
 
 // Review labels only. No publication or automatic addition to the vocabulary.
 const watch = {
-  venda_casada: /venda casada|contratacao condicionada/,
   prazo_decadencial: /decadencia|prazo decadencial/,
   repeticao_de_demanda: /litispendencia|coisa julgada/,
   sancoes_processuais: /multa por litigancia|embargos protelatorios/,
   encargos_de_sucumbencia: /honorarios (?:de sucumbencia|advocaticios|recursais)|ajuste de oficio dos honorarios/,
   necessidade_de_pericia: /cerceamento de defesa|indeferimento da prova pericial/,
   negativacao: /inscricao indevida|negativacao/,
-  prova_por_gravacao: /gravacao (?:telefonica|de voz|audiovisual)|audio da contratacao/,
   dever_de_exibir_documentos: /ordem de (?:exibicao|apresentar)|exibicao (?:de|dos) (?:comprovantes|contratos|documentos)/,
   prazo_para_cumprimento: /prazo de.{0,24}dias para (?:liberar|cessar|retirar|desaverbar)|multa diaria/
 };
@@ -110,13 +111,13 @@ export function examine(decision, record) {
   const grounds = match(foundationSignals).filter(g => g.slug !== 'saldo_liquido_apos_compensacao' || creditOffset);
   const topics = match(watch).map(item => ({
     ...item,
-    kind: ['prova_por_gravacao', 'dever_de_exibir_documentos', 'prazo_para_cumprimento'].includes(item.slug)
+    kind: ['dever_de_exibir_documentos', 'prazo_para_cumprimento'].includes(item.slug)
       ? 'fundamento' : 'tese'
   }));
   return {id:decision.id, theses, grounds, topics};
 }
 
-export function catalogReview(data, observed = new Map()) {
+export function catalogReview(data, observed = new Map(), dismissed = {}) {
   const activeSlugs = records => new Set(records.filter(x => x.value.status === 'ativo').map(x => x.value.slug));
   const catalog = activeSlugs(data.theses);
   const reasons = activeSlugs(data.foundations);
@@ -131,12 +132,14 @@ export function catalogReview(data, observed = new Map()) {
     const signals = observed.has(d.id) ? observed.get(d.id) : examine(d);
     if (!signals || signals.id !== d.id || d.status !== 'ativo' || isRestricted(d)) continue;
     seen.add(d.id);
+    // Vínculos já examinados e recusados por ficha não voltam à fila.
+    const refused = new Set(dismissed[d.id] ?? []);
     totals.decisions++;
     const assigned = new Set((d.teses ?? []).map(x => x.slug));
     const current = new Set(d.fundamentos ?? []);
-    const proposedTheses = signals.theses.filter(t => catalog.has(t.slug) && !assigned.has(t.slug));
-    const proposedGrounds = signals.grounds.filter(f => reasons.has(f.slug) && !current.has(f.slug));
-    const candidates = signals.topics.filter(t => !catalog.has(t.slug) && !reasons.has(t.slug));
+    const proposedTheses = signals.theses.filter(t => catalog.has(t.slug) && !assigned.has(t.slug) && !refused.has(t.slug));
+    const proposedGrounds = signals.grounds.filter(f => reasons.has(f.slug) && !current.has(f.slug) && !refused.has(f.slug));
+    const candidates = signals.topics.filter(t => !catalog.has(t.slug) && !reasons.has(t.slug) && !refused.has(t.slug));
     const pending = d.revisao?.status === 'automatizada_pendente_revisao_humana' || !assigned.size || !current.size;
     if (!proposedTheses.length && !proposedGrounds.length && !candidates.length && !pending) continue;
     totals.missingTheses += proposedTheses.length;

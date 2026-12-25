@@ -39,8 +39,12 @@ export function classifyOfficialRecord(record) {
   return { products: [...new Set(products)], themes: [...new Set(themes)] };
 }
 
+// Assuntos que citam seguro ou cartão sem julgar a contratação de crédito.
+const OUT_OF_SCOPE = /\bconsorcio\b|procon\b|falsa central|seguro de vida em grupo|indeferimento da peticao inicial|sem resolucao do merito|sentenca (?:cassada|desconstituida)/;
+
 export function recordToDecision(record, { consultedAt = today() } = {}) {
   if (isRestricted(null, record)) return null;
+  if (OUT_OF_SCOPE.test(fold(record?.ementa).slice(0, 900))) return null;
   const processo = String(record?.processo ?? '').trim();
   const url = buildTjdfDecisionUrl(record);
   const fullText = String(record?.inteiroTeor ?? record?.ementa ?? '').trim();

@@ -9,16 +9,43 @@ identificacao:
   data_publicacao: null
 titulo: "Biometria, termo de consentimento e pedido de saque confirmam a adesão ao RCC"
 questao_juridica: "O teto de juros do empréstimo comum se aplicava ao cartão de benefício?"
-ratio_decidendi: "A consumidora reconhecia a operação, mas dizia ter escolhido outro produto. O banco apresentou os termos de adesão, consentimento e saque com registro de biometria facial, horário e IP. A Câmara não identificou prova de erro na escolha."
-resumo_predator: "O TJMA manteve o cartão de benefício. Rejeitou a conversão e a aplicação do teto de outra modalidade de crédito, além dos pedidos de devolução e de indenização."
+ratio_decidendi: "A consumidora reconhecia a operação, mas dizia ter escolhido
+  outro produto. O banco apresentou os termos de adesão, consentimento e saque
+  com registro de biometria facial, horário e IP. A Câmara não identificou prova
+  de erro na escolha."
+resumo_predator: "O TJMA manteve o cartão de benefício. Rejeitou a conversão e a
+  aplicação do teto de outra modalidade de crédito, além dos pedidos de
+  devolução e de indenização."
 contexto:
-  produtos: ["rcc","cartao_credito_consignado"]
-  temas: ["contratacao_digital","consentimento","juros_abusivos"]
-  fatos_relevantes: ["contrato_claro"]
+  produtos: [ "rcc", "cartao_credito_consignado" ]
+  temas: [ "contratacao_digital", "consentimento", "juros_abusivos" ]
+  fatos_relevantes: [ "contrato_claro" ]
   meio_contratacao: "digital"
-provas: ["contrato","termo_consentimento","assinatura"]
-teses: [{"slug":"validade_contratacao_digital","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"violacao_dever_informacao_transparencia","status":"rejeitada"},{"slug":"conversao_cartao_em_emprestimo_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"},{"slug":"aplicacao_teto_juros_consignado","status":"rejeitada"}]
-fundamentos: ["rastreabilidade_contratacao_digital","dever_informacao_qualificado","onus_instituicao_provar_contratacao","limite_juros_por_produto"]
+provas: [ "contrato", "termo_consentimento", "assinatura" ]
+teses:
+  - slug: validade_contratacao_digital
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+  - slug: aplicacao_teto_juros_consignado
+    status: rejeitada
+  - slug: credito_saque_como_prova_negocio
+    status: acolhida
+fundamentos:
+  [
+    "rastreabilidade_contratacao_digital",
+    "dever_informacao_qualificado",
+    "onus_instituicao_provar_contratacao",
+    "limite_juros_por_produto"
+  ]
 resultado:
   contrato: "mantido"
   conversao: "indeferida"
@@ -29,8 +56,10 @@ resultado:
 fonte:
   natureza: "jurisprudencia_agregada_auditavel"
   recuperado_via: "jusratio"
-  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-67bf3371e145734e/inteiro-teor"
-  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-67bf3371e145734e/inteiro-teor"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-67bf3371e145734\
+    e/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-67bf3371e14\
+    5734e/inteiro-teor"
   consultado_em: "2026-12-24"
 autoridade: "persuasiva"
 status: "ativo"

@@ -1,0 +1,15 @@
+slug: venda_casada
+titulo: Venda casada na contratação de crédito
+questao_juridica: O seguro ou outro produto foi escolhido livremente ou imposto
+  como condição para obter o crédito?
+sintese: A oferta conjunta não basta para caracterizar venda casada. O exame
+  recai sobre a possibilidade real de recusar o produto e de escolher outro
+  fornecedor, além da prova de condicionamento do crédito.
+produtos:
+  - seguro_prestamista
+  - cartao_credito_consignado
+  - rmc
+  - rcc
+fundamentos:
+  - liberdade_escolha_seguro
+status: ativo

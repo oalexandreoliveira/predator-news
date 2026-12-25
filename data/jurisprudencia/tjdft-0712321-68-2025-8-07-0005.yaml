@@ -7,55 +7,44 @@ identificacao:
   relator: SÉRGIO ROCHA
   data_julgamento: 2026-11-30
   data_publicacao: 2026-12-16
-titulo: TJDFT delimita efeitos da contratação bancária discutida
-resumo_predator: O acórdão definiu os efeitos jurídicos da controvérsia. A
-  conclusão decorreu de o conjunto documental descrito no acórdão, com exame da
-  restituição dos descontos.
+titulo: Propostas autônomas validam o seguro prestamista
+questao_juridica: O seguro prestamista foi contratado com liberdade de escolha
+  ou imposto junto com o crédito?
+ratio_decidendi: O colegiado concluiu que o seguro foi contratado em propostas
+  autônomas, com facultatividade expressa e aceites específicos.
+resumo_predator: O TJDFT manteve o seguro prestamista.
 contexto:
   produtos:
     - seguro_prestamista
   temas:
     - dever_informacao
-    - juros_abusivos
   fatos_relevantes:
-    - nao_informado
+    - contrato_claro
   meio_contratacao: nao_informado
 provas:
   - contrato
 teses:
-  - slug: violacao_dever_informacao_transparencia
-    status: resultado_nao_informado
-  - slug: vicio_consentimento_cartao_consignado
-    status: resultado_nao_informado
-  - slug: repeticao_indebito_descontos
-    status: acolhida
-  - slug: abusividade_rmc_perpetuidade_divida
+  - slug: venda_casada
     status: rejeitada
 fundamentos:
-  - dever_informacao_qualificado
-  - informacao_sobre_amortizacao_e_custo
-  - autenticidade_nao_equivale_consentimento
-  - restituicao_conforme_boa_fe_objetiva
-  - desconto_minimo_sem_amortizacao_adequada
+  - liberdade_escolha_seguro
 resultado:
-  contrato: nao_informado
+  contrato: mantido
   conversao: nao_aplicavel
-  repeticao_indebito: dobro
+  repeticao_indebito: nao_informado
   dano_moral: nao_informado
+  processual: Recurso desprovido.
+  efeitos_materiais: []
 fonte:
   natureza: jurisprudencia_oficial
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2211249/inteiro-teor/f6733eec-8629-457d-8884-54094e0456ac
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2211249/inteiro-teor/f6733eec-8629-457d-8884-54094e0456ac
-  consultado_em: 2026-12-18
+  consultado_em: 2026-12-25
 autoridade: persuasiva
 status: ativo
-questao_juridica: O colegiado examinou se as informações contratuais foram claras e suficientes.
-ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
-  considerou determinantes o conjunto documental descrito no acórdão, avaliados
-  em conjunto com o dever de informação e a transparência da modalidade.
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-12-18
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

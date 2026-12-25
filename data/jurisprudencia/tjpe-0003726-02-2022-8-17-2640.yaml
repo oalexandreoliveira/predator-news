@@ -7,10 +7,18 @@ identificacao:
   relator: DAMIAO SEVERIANO DE SOUSA
   data_julgamento: 2023-12-22
   data_publicacao: 2023-12-22
-titulo: "Conversão do cartão consignado: crédito inicial sem compras e descontos sucessivos"
-questao_juridica: Como a prova-chave (crédito inicial sem compras e descontos sucessivos) sustenta os resultados materiais (prescrição rejeitada; conversão; dobro modulado; moral afastado) efetivamente decididos?
-ratio_decidendi: O colegiado valorou crédito inicial sem compras e descontos sucessivos e, com base nesse conjunto individualizado, concluiu por prescrição rejeitada; conversão; dobro modulado; moral afastado.
-resumo_predator: "1ª Câmara Regional de Caruaru, sob relatoria de DAMIAO SEVERIANO DE SOUSA, julgou apelação parcialmente provida. No plano material, decidiu: prescrição rejeitada; conversão; dobro modulado; moral afastado. A prova determinante foi crédito inicial sem compras e descontos sucessivos."
+titulo: "Conversão do cartão consignado: crédito inicial sem compras e descontos
+  sucessivos"
+questao_juridica: Como a prova-chave (crédito inicial sem compras e descontos
+  sucessivos) sustenta os resultados materiais (prescrição rejeitada; conversão;
+  dobro modulado; moral afastado) efetivamente decididos?
+ratio_decidendi: O colegiado valorou crédito inicial sem compras e descontos
+  sucessivos e, com base nesse conjunto individualizado, concluiu por prescrição
+  rejeitada; conversão; dobro modulado; moral afastado.
+resumo_predator: "1ª Câmara Regional de Caruaru, sob relatoria de DAMIAO
+  SEVERIANO DE SOUSA, julgou apelação parcialmente provida. No plano material,
+  decidiu: prescrição rejeitada; conversão; dobro modulado; moral afastado. A
+  prova determinante foi crédito inicial sem compras e descontos sucessivos."
 contexto:
   produtos:
     - rmc
@@ -38,17 +46,17 @@ teses:
   - slug: conversao_cartao_em_emprestimo_consignado
     status: acolhida
   - slug: prescricao_termo_inicial_rmc
-    status: acolhida
+    status: rejeitada
   - slug: dano_moral_desconto_consignado
     status: rejeitada
   - slug: restituicao_por_periodo_dos_descontos
     status: acolhida
 fundamentos:
   - descontos_sucessivos_e_prescricao
-  - uso_reiterado_cartao_indicio_consentimento
   - informacao_sobre_amortizacao_e_custo
   - restituicao_conforme_boa_fe_objetiva
   - marco_temporal_dos_descontos
+  - ausencia_uso_cartao_indicio_vicio
 resultado:
   contrato: convertido
   conversao: deferida

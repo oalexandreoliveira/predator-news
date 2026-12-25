@@ -9,8 +9,13 @@ identificacao:
   data_publicacao: 2025-12-11
 titulo: "Conversão do cartão consignado: desconto mínimo e ausência de amortização"
 questao_juridica: como modular restituição em contrato abusivo que perpetua dívida?
-ratio_decidendi: O colegiado valorou desconto mínimo e ausência de amortização e, com base nesse conjunto individualizado, concluiu por conversão; simples antes do marco e dobro depois; dano moral.
-resumo_predator: "4ª Câmara, sob relatoria de MARIA CRISTINA COSTA MORGADO, julgou apelação parcialmente provida. No plano material, decidiu: conversão; simples antes do marco e dobro depois; dano moral. A prova determinante foi desconto mínimo e ausência de amortização."
+ratio_decidendi: O colegiado valorou desconto mínimo e ausência de amortização
+  e, com base nesse conjunto individualizado, concluiu por conversão; simples
+  antes do marco e dobro depois; dano moral.
+resumo_predator: "4ª Câmara, sob relatoria de MARIA CRISTINA COSTA MORGADO,
+  julgou apelação parcialmente provida. No plano material, decidiu: conversão;
+  simples antes do marco e dobro depois; dano moral. A prova determinante foi
+  desconto mínimo e ausência de amortização."
 contexto:
   produtos:
     - rmc
@@ -35,12 +40,15 @@ teses:
     status: parcialmente_acolhida
   - slug: restituicao_por_periodo_dos_descontos
     status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
 fundamentos:
   - informacao_sobre_amortizacao_e_custo
   - dever_informacao_qualificado
   - restituicao_conforme_boa_fe_objetiva
   - hipervulnerabilidade_consumidor_idoso
   - marco_temporal_dos_descontos
+  - desconto_minimo_sem_amortizacao_adequada
 resultado:
   contrato: convertido
   conversao: deferida

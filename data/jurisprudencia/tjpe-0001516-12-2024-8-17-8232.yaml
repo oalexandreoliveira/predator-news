@@ -7,10 +7,18 @@ identificacao:
   relator: ANA CAROLINA FERNANDES PAIVA
   data_julgamento: 2025-12-22
   data_publicacao: 2025-12-22
-titulo: "Conversão do cartão consignado: biometria/vídeo sem informação qualificada; crédito recebido"
-questao_juridica: Como a prova-chave (biometria/vídeo sem informação qualificada; crédito recebido) sustenta os resultados materiais (conversão; dobro; compensação; moral de R$ 5 mil) efetivamente decididos?
-ratio_decidendi: O colegiado valorou biometria/vídeo sem informação qualificada; crédito recebido e, com base nesse conjunto individualizado, concluiu por conversão; dobro; compensação; moral.
-resumo_predator: "1ª Turma Justiça Eficiente, sob relatoria de ANA CAROLINA FERNANDES PAIVA, julgou recurso bancário parcialmente provido. No plano material, decidiu: conversão; dobro; compensação; moral. A prova determinante foi biometria/vídeo sem informação qualificada; crédito recebido."
+titulo: "Conversão do cartão consignado: biometria/vídeo sem informação
+  qualificada; crédito recebido"
+questao_juridica: Como a prova-chave (biometria/vídeo sem informação
+  qualificada; crédito recebido) sustenta os resultados materiais (conversão;
+  dobro; compensação; moral de R$ 5 mil) efetivamente decididos?
+ratio_decidendi: O colegiado valorou biometria/vídeo sem informação qualificada;
+  crédito recebido e, com base nesse conjunto individualizado, concluiu por
+  conversão; dobro; compensação; moral.
+resumo_predator: "1ª Turma Justiça Eficiente, sob relatoria de ANA CAROLINA
+  FERNANDES PAIVA, julgou recurso bancário parcialmente provido. No plano
+  material, decidiu: conversão; dobro; compensação; moral. A prova determinante
+  foi biometria/vídeo sem informação qualificada; crédito recebido."
 contexto:
   produtos:
     - rmc
@@ -48,6 +56,7 @@ fundamentos:
   - dever_informacao_qualificado
   - credito_comprovado_para_compensacao
   - saldo_liquido_apos_compensacao
+  - credito_em_conta_comprova_liberacao
 resultado:
   contrato: convertido
   conversao: deferida

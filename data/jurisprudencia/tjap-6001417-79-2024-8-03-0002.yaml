@@ -8,30 +8,63 @@ identificacao:
   data_julgamento: "2026-06-08"
   data_publicacao: "2026-06-12"
 titulo: "Assinatura a rogo e recibo de saque não demonstram consentimento informado"
-questao_juridica: "O comprovante identificava o destino do saque e a adesão esclarecida da pensionista?"
-ratio_decidendi: "A Câmara Única não encontrou prova de que a pensionista idosa e analfabeta compreendeu o cartão consignado. O comprovante de R$ 1.060 não demonstrava que o valor entrou em conta de sua titularidade. A assinatura a rogo, sozinha, não supriu essas lacunas."
-resumo_predator: "O colegiado rejeitou o agravo do banco. Permaneceram a nulidade do contrato, a suspensão dos descontos, a restituição e a indenização moral. O acórdão não especifica a modalidade de devolução."
+questao_juridica: "O comprovante identificava o destino do saque e a adesão
+  esclarecida da pensionista?"
+ratio_decidendi: "A Câmara Única não encontrou prova de que a pensionista idosa
+  e analfabeta compreendeu o cartão consignado. O comprovante de R$ 1.060 não
+  demonstrava que o valor entrou em conta de sua titularidade. A assinatura a
+  rogo, sozinha, não supriu essas lacunas."
+resumo_predator: "O colegiado rejeitou o agravo do banco. Permaneceram a
+  nulidade do contrato, a suspensão dos descontos, a restituição e a indenização
+  moral. O acórdão não especifica a modalidade de devolução."
 contexto:
-  produtos: ["rmc","cartao_credito_consignado"]
-  temas: ["contratacao_analfabeto","dever_informacao","saque","desconto_beneficio"]
-  fatos_relevantes: ["desconto_beneficio"]
+  produtos: [ "rmc", "cartao_credito_consignado" ]
+  temas:
+    [
+      "contratacao_analfabeto",
+      "dever_informacao",
+      "saque",
+      "desconto_beneficio"
+    ]
+  fatos_relevantes: [ "desconto_beneficio" ]
   meio_contratacao: "nao_informado"
-  perfis_consumidor: ["idoso","analfabeto","aposentado_pensionista"]
-provas: ["contrato","assinatura_rogo"]
-teses: [{"slug":"hipervulnerabilidade_consumidor_idoso","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"validade_contratacao_analfabeto","status":"rejeitada"},{"slug":"credito_saque_como_prova_negocio","status":"rejeitada"}]
-fundamentos: ["dever_informacao_qualificado","hipervulnerabilidade_consumidor_idoso","onus_instituicao_provar_contratacao","formalidades_contratacao_analfabeto"]
+  perfis_consumidor: [ "idoso", "analfabeto", "aposentado_pensionista" ]
+provas: [ "contrato", "assinatura_rogo" ]
+teses:
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: acolhida
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+  - slug: validade_contratacao_analfabeto
+    status: rejeitada
+  - slug: credito_saque_como_prova_negocio
+    status: rejeitada
+  - slug: forca_probatoria_assinatura
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - hipervulnerabilidade_consumidor_idoso
+  - onus_instituicao_provar_contratacao
+  - formalidades_contratacao_analfabeto
+  - autenticidade_nao_equivale_consentimento
 resultado:
   contrato: "anulado"
   conversao: "nao_aplicavel"
   repeticao_indebito: "nao_informado"
   dano_moral: "deferido"
   processual: "Agravo interno do banco desprovido por unanimidade."
-  efeitos_materiais: ["Suspensão dos descontos","Mantidas restituição e indenização"]
+  efeitos_materiais: [ "Suspensão dos descontos", "Mantidas restituição e indenização" ]
 fonte:
   natureza: "jurisprudencia_oficial"
   recuperado_via: "portal_tribunal"
-  url_original: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.seam?x=26061013020063700000007188645"
-  url_inteiro_teor: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.seam?x=26061013020063700000007188645"
+  url_original: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listView.s\
+    eam?x=26061013020063700000007188645"
+  url_inteiro_teor: "https://pje.tjap.jus.br/2g/Processo/ConsultaDocumento/listVi\
+    ew.seam?x=26061013020063700000007188645"
   consultado_em: "2026-12-24"
 autoridade: "persuasiva"
 status: "ativo"

@@ -7,10 +7,18 @@ identificacao:
   relator: ABELARDO TADEU DA SILVA SANTOS
   data_julgamento: 2022-03-11
   data_publicacao: 2022-03-11
-titulo: "Validade da contratação consignada: entrega, compras regulares, saques e faturas"
-questao_juridica: Como a prova-chave (entrega, compras regulares, saques e faturas) sustenta os resultados materiais (contrato mantido) efetivamente decididos?
-ratio_decidendi: O colegiado valorou entrega, compras regulares, saques e faturas e, com base nesse conjunto individualizado, concluiu por contrato mantido.
-resumo_predator: "1ª Turma Recursal da Capital, sob relatoria de ABELARDO TADEU DA SILVA SANTOS, julgou recurso desprovido. No plano material, decidiu: contrato mantido. A prova determinante foi entrega, compras regulares, saques e faturas."
+titulo: "Validade da contratação consignada: entrega, compras regulares, saques
+  e faturas"
+questao_juridica: Como a prova-chave (entrega, compras regulares, saques e
+  faturas) sustenta os resultados materiais (contrato mantido) efetivamente
+  decididos?
+ratio_decidendi: O colegiado valorou entrega, compras regulares, saques e
+  faturas e, com base nesse conjunto individualizado, concluiu por contrato
+  mantido.
+resumo_predator: "1ª Turma Recursal da Capital, sob relatoria de ABELARDO TADEU
+  DA SILVA SANTOS, julgou recurso desprovido. No plano material, decidiu:
+  contrato mantido. A prova determinante foi entrega, compras regulares, saques
+  e faturas."
 contexto:
   produtos:
     - rmc
@@ -34,7 +42,7 @@ teses:
   - slug: uso_reiterado_confirma_contratacao
     status: acolhida
   - slug: violacao_dever_informacao_transparencia
-    status: acolhida
+    status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
     status: rejeitada
   - slug: abusividade_rmc_perpetuidade_divida

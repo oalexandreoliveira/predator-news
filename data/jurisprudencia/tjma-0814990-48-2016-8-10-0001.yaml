@@ -9,16 +9,33 @@ identificacao:
   data_publicacao: "2021-10-01"
 titulo: "Saque e compras demonstrados nas faturas levam à reforma da sentença"
 questao_juridica: "As faturas documentavam o uso do cartão para outras operações além do saque?"
-ratio_decidendi: "A Câmara identificou compras e saque em oportunidades distintas. Concluiu que o histórico de utilização demonstrava adesão ao cartão e respaldava os descontos."
-resumo_predator: "O TJMA deu provimento à apelação do banco. A reforma da sentença afastou a restituição dos descontos e a condenação por danos morais."
+ratio_decidendi: "A Câmara identificou compras e saque em oportunidades
+  distintas. Concluiu que o histórico de utilização demonstrava adesão ao cartão
+  e respaldava os descontos."
+resumo_predator: "O TJMA deu provimento à apelação do banco. A reforma da
+  sentença afastou a restituição dos descontos e a condenação por danos morais."
 contexto:
-  produtos: ["cartao_credito_consignado"]
-  temas: ["prova_contratacao","uso_cartao","saque"]
-  fatos_relevantes: ["uso_reiterado_cartao"]
+  produtos: [ "cartao_credito_consignado" ]
+  temas: [ "prova_contratacao", "uso_cartao", "saque" ]
+  fatos_relevantes: [ "uso_reiterado_cartao" ]
   meio_contratacao: "nao_informado"
-provas: ["faturas","historico_uso"]
-teses: [{"slug":"uso_reiterado_confirma_contratacao","status":"acolhida"},{"slug":"vicio_consentimento_cartao_consignado","status":"rejeitada"},{"slug":"repeticao_indebito_descontos","status":"rejeitada"},{"slug":"dano_moral_desconto_consignado","status":"rejeitada"}]
-fundamentos: ["uso_reiterado_cartao_indicio_consentimento","conduta_posterior_como_prova"]
+provas: [ "faturas", "historico_uso" ]
+teses:
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+  - slug: credito_saque_como_prova_negocio
+    status: acolhida
+fundamentos:
+  [
+    "uso_reiterado_cartao_indicio_consentimento",
+    "conduta_posterior_como_prova"
+  ]
 resultado:
   contrato: "mantido"
   conversao: "nao_aplicavel"
@@ -29,8 +46,10 @@ resultado:
 fonte:
   natureza: "jurisprudencia_agregada_auditavel"
   recuperado_via: "jusratio"
-  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-417b2cbe8bed9375/inteiro-teor"
-  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-417b2cbe8bed9375/inteiro-teor"
+  url_original: "https://api.jusratio.com.br/v1/docs/tjma-acordao-417b2cbe8bed937\
+    5/inteiro-teor"
+  url_inteiro_teor: "https://api.jusratio.com.br/v1/docs/tjma-acordao-417b2cbe8be\
+    d9375/inteiro-teor"
   consultado_em: "2026-12-24"
 autoridade: "persuasiva"
 status: "ativo"

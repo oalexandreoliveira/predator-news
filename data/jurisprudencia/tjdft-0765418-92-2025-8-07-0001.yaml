@@ -7,10 +7,13 @@ identificacao:
   relator: FABRÍCIO FONTOURA BEZERRA
   data_julgamento: 2026-08-12
   data_publicacao: 2026-08-28
-titulo: TJDFT delimita efeitos da contratação bancária discutida
-resumo_predator: O acórdão definiu os efeitos jurídicos da controvérsia. A
-  conclusão decorreu de a documentação e a utilização posterior do cartão, com
-  exame da restituição dos descontos e da responsabilidade por dano moral.
+titulo: Contratação comprovada mantém a RMC e afasta o Tema 1.414
+questao_juridica: As informações prestadas e as provas do caso sustentam a
+  contratação do cartão consignado?
+ratio_decidendi: O colegiado concluiu que o banco comprovou a contratação e o
+  cumprimento do dever de informação.
+resumo_predator: O TJDFT manteve a contratação do cartão consignado. Não há
+  devolução de valores. O dano moral foi afastado.
 contexto:
   produtos:
     - rmc
@@ -18,60 +21,41 @@ contexto:
   temas:
     - consentimento
     - dever_informacao
-    - uso_cartao
-    - saque
-    - juros_abusivos
   fatos_relevantes:
-    - nao_informado
+    - contrato_claro
   meio_contratacao: nao_informado
 provas:
-  - historico_uso
-  - comprovante_transferencia
   - contrato
 teses:
   - slug: violacao_dever_informacao_transparencia
-    status: resultado_nao_informado
+    status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
-    status: resultado_nao_informado
+    status: rejeitada
   - slug: repeticao_indebito_descontos
-    status: acolhida
+    status: rejeitada
   - slug: dano_moral_desconto_consignado
-    status: resultado_nao_informado
-  - slug: uso_reiterado_confirma_contratacao
-    status: resultado_nao_informado
-  - slug: credito_saque_como_prova_negocio
-    status: resultado_nao_informado
-  - slug: abusividade_rmc_perpetuidade_divida
-    status: resultado_nao_informado
+    status: rejeitada
 fundamentos:
   - dever_informacao_qualificado
-  - informacao_sobre_amortizacao_e_custo
-  - autenticidade_nao_equivale_consentimento
   - restituicao_conforme_boa_fe_objetiva
   - dano_moral_exige_repercussao_concreta
-  - conduta_posterior_como_prova
-  - credito_em_conta_comprova_liberacao
-  - desconto_minimo_sem_amortizacao_adequada
 resultado:
-  contrato: nao_informado
+  contrato: mantido
   conversao: nao_aplicavel
-  repeticao_indebito: dobro
+  repeticao_indebito: indeferida
   dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais: []
 fonte:
   natureza: jurisprudencia_oficial
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2163067/inteiro-teor/89da4c3a-9073-41ae-befe-56c7eb2a9b19
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2163067/inteiro-teor/89da4c3a-9073-41ae-befe-56c7eb2a9b19
-  consultado_em: 2026-08-30
+  consultado_em: 2026-12-25
 autoridade: persuasiva
 status: ativo
-questao_juridica: O colegiado examinou se as informações contratuais foram claras e suficientes.
-ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
-  considerou determinantes a documentação e a utilização posterior do cartão,
-  avaliados em conjunto com o dever de informação e a transparência da
-  modalidade.
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-08-30
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

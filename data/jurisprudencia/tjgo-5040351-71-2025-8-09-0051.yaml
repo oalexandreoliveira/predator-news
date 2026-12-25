@@ -9,8 +9,13 @@ identificacao:
   data_publicacao: 2025-12-05
 titulo: "Validade da contratação consignada: biometria, crédito e gravação audiovisual"
 questao_juridica: vídeo de esclarecimento comprova consentimento no RCC?
-ratio_decidendi: O colegiado valorou biometria, crédito e gravação audiovisual e, com base nesse conjunto individualizado, concluiu por RCC mantido; conversão, repetição e dano afastados.
-resumo_predator: "9ª Câmara, sob relatoria de PERICLES DI MONTEZUMA CASTRO MOURA, julgou agravo interno desprovido. No plano material, decidiu: RCC mantido; conversão, repetição e dano afastados. A prova determinante foi biometria, crédito e gravação audiovisual."
+ratio_decidendi: O colegiado valorou biometria, crédito e gravação audiovisual
+  e, com base nesse conjunto individualizado, concluiu por RCC mantido;
+  conversão, repetição e dano afastados.
+resumo_predator: "9ª Câmara, sob relatoria de PERICLES DI MONTEZUMA CASTRO
+  MOURA, julgou agravo interno desprovido. No plano material, decidiu: RCC
+  mantido; conversão, repetição e dano afastados. A prova determinante foi
+  biometria, crédito e gravação audiovisual."
 contexto:
   produtos:
     - rmc
@@ -33,13 +38,14 @@ teses:
   - slug: validade_contratacao_digital
     status: acolhida
   - slug: violacao_dever_informacao_transparencia
-    status: acolhida
+    status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
     status: rejeitada
 fundamentos:
   - rastreabilidade_contratacao_digital
   - dever_informacao_qualificado
   - credito_em_conta_comprova_liberacao
+  - gravacao_como_prova_esclarecimento
 resultado:
   contrato: mantido
   conversao: indeferida

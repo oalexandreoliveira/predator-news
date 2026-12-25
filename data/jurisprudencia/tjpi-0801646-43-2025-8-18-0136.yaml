@@ -8,9 +8,15 @@ identificacao:
   data_julgamento: 2026-03-03
   data_publicacao: null
 titulo: Pagamento mínimo sem amortização torna RMC abusiva
-questao_juridica: O julgamento examinou a validade e os efeitos da contratação de cartão consignado no caso concreto, considerando as provas documentais, o dever de informação e os pedidos patrimoniais efetivamente formulados.
-ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não demonstrou consentimento informado suficiente ou revelou desvantagem exagerada, com definição individual dos efeitos restitutórios e morais.
-resumo_predator: 2ª Turma Recursal decidiu pagamento mínimo sem amortização torna rmc abusiva, com recurso desprovido e efeitos materiais preservados separadamente no registro.
+questao_juridica: O julgamento examinou a validade e os efeitos da contratação
+  de cartão consignado no caso concreto, considerando as provas documentais, o
+  dever de informação e os pedidos patrimoniais efetivamente formulados.
+ratio_decidendi: A modalidade foi invalidada ou readequada porque a prova não
+  demonstrou consentimento informado suficiente ou revelou desvantagem
+  exagerada, com definição individual dos efeitos restitutórios e morais.
+resumo_predator: 2ª Turma Recursal decidiu pagamento mínimo sem amortização
+  torna rmc abusiva, com recurso desprovido e efeitos materiais preservados
+  separadamente no registro.
 contexto:
   produtos:
     - rmc
@@ -37,11 +43,17 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
 fundamentos:
   - autenticidade_nao_equivale_consentimento
   - dever_informacao_qualificado
   - restituicao_conforme_boa_fe_objetiva
   - desconto_indevido_em_beneficio
+  - desconto_minimo_sem_amortizacao_adequada
+  - descontos_sucessivos_e_prescricao
 resultado:
   contrato: anulado
   conversao: nao_aplicavel

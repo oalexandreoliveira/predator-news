@@ -9,8 +9,13 @@ identificacao:
   data_publicacao: 2025-06-03
 titulo: "Validade da contratação consignada: assinatura, TCE, saques e compras"
 questao_juridica: uso efetivo afasta erro e conversão?
-ratio_decidendi: O colegiado valorou assinatura, TCE, saques e compras e, com base nesse conjunto individualizado, concluiu por contrato mantido; restituição e dano afastados.
-resumo_predator: "18ª Câmara, sob relatoria de Des(a). MARIA REGINA FONSECA NOVA ALVES, julgou apelação desprovida. No plano material, decidiu: contrato mantido; restituição e dano afastados. A prova determinante foi assinatura, TCE, saques e compras."
+ratio_decidendi: O colegiado valorou assinatura, TCE, saques e compras e, com
+  base nesse conjunto individualizado, concluiu por contrato mantido;
+  restituição e dano afastados.
+resumo_predator: "18ª Câmara, sob relatoria de Des(a). MARIA REGINA FONSECA NOVA
+  ALVES, julgou apelação desprovida. No plano material, decidiu: contrato
+  mantido; restituição e dano afastados. A prova determinante foi assinatura,
+  TCE, saques e compras."
 contexto:
   produtos:
     - rmc
@@ -38,6 +43,8 @@ teses:
   - slug: uso_reiterado_confirma_contratacao
     status: acolhida
   - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
     status: rejeitada
 fundamentos:
   - assinatura_como_prova_autoria

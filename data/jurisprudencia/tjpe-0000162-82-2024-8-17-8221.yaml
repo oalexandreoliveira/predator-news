@@ -7,10 +7,18 @@ identificacao:
   relator: ANA CAROLINA FERNANDES PAIVA
   data_julgamento: 2026-03-05
   data_publicacao: 2026-03-05
-titulo: "Conversão do cartão consignado: impressão digital, assinatura a rogo e saque único"
-questao_juridica: Como a prova-chave (impressão digital, assinatura a rogo e saque único) sustenta os resultados materiais (conversão; dobro; moral) efetivamente decididos?
-ratio_decidendi: O colegiado valorou impressão digital, assinatura a rogo e saque único e, com base nesse conjunto individualizado, concluiu por conversão; dobro; moral.
-resumo_predator: "1ª Turma Justiça Eficiente, 3º Gab., sob relatoria de ANA CAROLINA FERNANDES PAIVA, julgou recurso provido. No plano material, decidiu: conversão; dobro; moral. A prova determinante foi impressão digital, assinatura a rogo e saque único."
+titulo: "Conversão do cartão consignado: impressão digital, assinatura a rogo e
+  saque único"
+questao_juridica: Como a prova-chave (impressão digital, assinatura a rogo e
+  saque único) sustenta os resultados materiais (conversão; dobro; moral)
+  efetivamente decididos?
+ratio_decidendi: O colegiado valorou impressão digital, assinatura a rogo e
+  saque único e, com base nesse conjunto individualizado, concluiu por
+  conversão; dobro; moral.
+resumo_predator: "1ª Turma Justiça Eficiente, 3º Gab., sob relatoria de ANA
+  CAROLINA FERNANDES PAIVA, julgou recurso provido. No plano material, decidiu:
+  conversão; dobro; moral. A prova determinante foi impressão digital,
+  assinatura a rogo e saque único."
 contexto:
   produtos:
     - rmc
@@ -41,6 +49,7 @@ fundamentos:
   - formalidades_contratacao_analfabeto
   - ausencia_uso_cartao_indicio_vicio
   - primazia_realidade_economica_operacao
+  - saque_unico_indicio_mutuo
 resultado:
   contrato: convertido
   conversao: deferida

@@ -45,8 +45,8 @@ test('cada uma das oito teses tem evidência para seus fundamentos em fichas vin
 test('sinais da fonte entram na fila sem mudar a revisão, expor trechos ou inferir acolhimento', () => {
   const input = sample(decision, decision);
   const original = structuredClone(input.decisions);
-  const record = { ementa: 'COMPENSAÇÃO DO CRÉDITO RECEBIDO rejeitada. Venda casada afastada.',
-    inteiroTeor: 'Elemento sintético confidencial. Gravação telefônica.' };
+  const record = { ementa: 'COMPENSAÇÃO DO CRÉDITO RECEBIDO rejeitada. Prazo decadencial afastado.',
+    inteiroTeor: 'Elemento sintético confidencial. Ordem de exibição de documentos.' };
   const signals = examine(decision, record);
   const observed = new Map([[decision.id, signals]]);
   const report = catalogReview(input, observed);
@@ -88,4 +88,13 @@ test('o resultado filtrado deve pertencer à própria tese', () => {
   assert.equal(matchesDecision(record, { tese: 'credito', statusTese: 'rejeitada' }), false);
   assert.equal(matchesDecision(record, { tese: 'conversao', statusTese: 'rejeitada' }), true);
   assert.equal(matchesDecision(record, { statusTese: 'acolhida' }), true);
+});
+
+test('vínculo recusado para uma ficha não retorna à fila dela', () => {
+  const observed = new Map([[decision.id, examine(decision, { ementa: 'Compensação do crédito recebido.' })]]);
+  const before = catalogReview(sample(decision), observed).queue[0];
+  const slugs = [...before.proposedTheses, ...before.proposedGrounds, ...before.candidates].map(x => x.slug);
+  assert.ok(slugs.length);
+  assert.deepEqual(catalogReview(sample(decision), observed, { [decision.id]: slugs }).queue, []);
+  assert.equal(catalogReview(sample(decision), observed, { outra: slugs }).queue.length, 1);
 });

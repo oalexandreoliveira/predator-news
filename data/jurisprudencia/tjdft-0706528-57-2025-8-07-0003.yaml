@@ -7,10 +7,12 @@ identificacao:
   relator: FABRÍCIO FONTOURA BEZERRA
   data_julgamento: 2026-07-22
   data_publicacao: 2026-07-31
-titulo: TJDFT delimita efeitos da contratação bancária discutida
-resumo_predator: O acórdão definiu os efeitos jurídicos da controvérsia. A
-  conclusão decorreu de o conjunto documental descrito no acórdão, com exame da
-  restituição dos descontos e da responsabilidade por dano moral.
+titulo: Consórcio imobiliário
+questao_juridica: O acórdão julgou a contratação de crédito que o acervo acompanha?
+ratio_decidendi: O acórdão trata de outro assunto ou não julgou o mérito da
+  contratação. Por isso, não serve como precedente sobre cartão consignado.
+resumo_predator: Decisão fora do recorte do acervo ou sem julgamento do
+  contrato. Retirada do site até decisão editorial.
 contexto:
   produtos:
     - seguro_prestamista
@@ -20,21 +22,15 @@ contexto:
     - nao_informado
   meio_contratacao: nao_informado
 provas:
-  - contrato
+  - nao_informado
 teses:
   - slug: vicio_consentimento_cartao_consignado
-    status: resultado_nao_informado
-  - slug: repeticao_indebito_descontos
-    status: acolhida
-  - slug: dano_moral_desconto_consignado
-    status: resultado_nao_informado
+    status: nao_enfrentada
 fundamentos:
-  - autenticidade_nao_equivale_consentimento
-  - restituicao_conforme_boa_fe_objetiva
-  - dano_moral_exige_repercussao_concreta
+  - dever_informacao_qualificado
 resultado:
   contrato: nao_informado
-  conversao: nao_aplicavel
+  conversao: nao_informado
   repeticao_indebito: nao_informado
   dano_moral: nao_informado
 fonte:
@@ -42,15 +38,11 @@ fonte:
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2150132/inteiro-teor/295a92bc-bbcb-4fcb-b85c-68967a2f3cd8
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2150132/inteiro-teor/295a92bc-bbcb-4fcb-b85c-68967a2f3cd8
-  consultado_em: 2026-08-12
+  consultado_em: 2026-12-25
 autoridade: persuasiva
-status: ativo
-questao_juridica: O colegiado examinou se a contratação foi validamente demonstrada.
-ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
-  considerou determinantes o conjunto documental descrito no acórdão, avaliados
-  em conjunto com a distribuição do ônus da prova e a execução do negócio.
+status: em_revisao
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-08-13
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

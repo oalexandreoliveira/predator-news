@@ -27,3 +27,10 @@ A fila local está em `ingestion/review-queue/catalogo-acervo.json`. O arquivo `
 - Confira `candidates` para assuntos sem verbete e `recurring` para a frequência por ficha. A lista de sinais é limitada. Em toda ficha com `verifyCurrent`, procure também teses e razões decisivas ausentes do vocabulário.
 - Registre o resultado de cada tese separadamente. Confira se a prova pertence à operação e se o fundamento sustenta aquela conclusão. Exija aprovação humana antes de promover propostas. A análise não escreve em `data/` nem substitui classificações revisadas.
 - Ao incluir verbetes, atualize as regras em `src/ingestion/classification/catalog-review.mjs`, os vínculos e os testes. Valide com `npm run check:release` antes de publicar.
+
+## Leitura do resultado e trava de coerência
+
+- `src/ingestion/classification/outcome.mjs` lê o cabeçalho e o dispositivo da ementa. A alegação da parte não conta como decisão. Sinais ausentes ou contraditórios ficam como `nao_informado`.
+- `npm run validate:data` falha quando a tese contraria o resultado em repetição, dano moral, conversão ou vício de consentimento.
+- Só fichas com status `ativo` entram no site. As demais permanecem na base para decisão editorial.
+- `ingestion/config/catalogo-descartes.json` guarda, por ficha, os vínculos já examinados e recusados.

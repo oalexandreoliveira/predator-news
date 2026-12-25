@@ -8,9 +8,16 @@ identificacao:
   data_julgamento: 2026-05-19
   data_publicacao: 2026-05-19
 titulo: "Invalidade da contratação consignada: ausência de uso e informação; descontos"
-questao_juridica: Como a prova-chave (ausência de uso e informação; descontos) sustenta os resultados materiais (invalidade; dobro; moral) efetivamente decididos?
-ratio_decidendi: O colegiado valorou ausência de uso e informação; descontos e, com base nesse conjunto individualizado, concluiu por invalidade; dobro; moral.
-resumo_predator: "1ª Turma Justiça Eficiente, 3º Gab., sob relatoria de ANA CAROLINA FERNANDES PAIVA, julgou recurso do consumidor provido. No plano material, decidiu: invalidade; dobro; moral. A prova determinante foi ausência de uso e informação; descontos."
+questao_juridica: Como a prova-chave (ausência de uso e informação; descontos)
+  sustenta os resultados materiais (invalidade; dobro; moral) efetivamente
+  decididos?
+ratio_decidendi: O colegiado valorou ausência de uso e informação; descontos e,
+  com base nesse conjunto individualizado, concluiu por invalidade; dobro;
+  moral.
+resumo_predator: "1ª Turma Justiça Eficiente, 3º Gab., sob relatoria de ANA
+  CAROLINA FERNANDES PAIVA, julgou recurso do consumidor provido. No plano
+  material, decidiu: invalidade; dobro; moral. A prova determinante foi ausência
+  de uso e informação; descontos."
 contexto:
   produtos:
     - rmc
@@ -40,6 +47,7 @@ fundamentos:
   - dever_informacao_qualificado
   - hipervulnerabilidade_consumidor_idoso
   - desconto_indevido_em_beneficio
+  - ausencia_uso_cartao_indicio_vicio
 resultado:
   contrato: anulado
   conversao: nao_aplicavel

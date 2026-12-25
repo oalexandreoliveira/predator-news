@@ -9,8 +9,12 @@ identificacao:
   data_publicacao: 2026-03-18
 titulo: "Invalidade da contratação consignada: biometria; informação insuficiente"
 questao_juridica: biometria isolada supre informação qualificada?
-ratio_decidendi: O colegiado valorou biometria; informação insuficiente e, com base nesse conjunto individualizado, concluiu por nulidade; dobro; dano moral de R$ 20 mil.
-resumo_predator: "17ª Câmara, sob relatoria de Mauro Pena Rocha (JD), julgou apelação provida. No plano material, decidiu: nulidade; dobro; dano moral de R$ 20 mil. A prova determinante foi biometria; informação insuficiente."
+ratio_decidendi: O colegiado valorou biometria; informação insuficiente e, com
+  base nesse conjunto individualizado, concluiu por nulidade; dobro; dano moral
+  de R$ 20 mil.
+resumo_predator: "17ª Câmara, sob relatoria de Mauro Pena Rocha (JD), julgou
+  apelação provida. No plano material, decidiu: nulidade; dobro; dano moral de
+  R$ 20 mil. A prova determinante foi biometria; informação insuficiente."
 contexto:
   produtos:
     - rmc
@@ -36,6 +40,8 @@ teses:
     status: acolhida
   - slug: dano_moral_desconto_consignado
     status: acolhida
+  - slug: validade_contratacao_digital
+    status: rejeitada
 fundamentos:
   - dever_informacao_qualificado
   - autenticidade_nao_equivale_consentimento

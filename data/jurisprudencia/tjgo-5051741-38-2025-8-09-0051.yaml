@@ -9,8 +9,13 @@ identificacao:
   data_publicacao: 2025-11-19
 titulo: "Validade da contratação consignada: assinatura eletrônica, TCE e saque"
 questao_juridica: saque isolado, com TCE, demonstra ciência suficiente para distinguishing?
-ratio_decidendi: O colegiado valorou assinatura eletrônica, TCE e saque e, com base nesse conjunto individualizado, concluiu por RMC mantida; nulidade, repetição e dano afastados.
-resumo_predator: "4ª Câmara, sob relatoria de MARIA CRISTINA COSTA MORGADO, julgou apelação desprovida. No plano material, decidiu: RMC mantida; nulidade, repetição e dano afastados. A prova determinante foi assinatura eletrônica, TCE e saque."
+ratio_decidendi: O colegiado valorou assinatura eletrônica, TCE e saque e, com
+  base nesse conjunto individualizado, concluiu por RMC mantida; nulidade,
+  repetição e dano afastados.
+resumo_predator: "4ª Câmara, sob relatoria de MARIA CRISTINA COSTA MORGADO,
+  julgou apelação desprovida. No plano material, decidiu: RMC mantida; nulidade,
+  repetição e dano afastados. A prova determinante foi assinatura eletrônica,
+  TCE e saque."
 contexto:
   produtos:
     - rmc
@@ -34,6 +39,8 @@ teses:
     status: rejeitada
   - slug: abusividade_rmc_perpetuidade_divida
     status: rejeitada
+  - slug: validade_contratacao_digital
+    status: acolhida
 fundamentos:
   - assinatura_como_prova_autoria
   - saque_unico_indicio_mutuo

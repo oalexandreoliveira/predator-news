@@ -427,7 +427,8 @@ for (const name of names) editions.push(parseEdition(await readFile(join(CONTENT
 editions.sort((a, b) => b.data.localeCompare(a.data));
 if (!editions.length) throw new Error("Nenhuma edição encontrada");
 
-const decisions = legalData.decisions.map(({ value }) => value).sort((a, b) => {
+// Fichas em revisão ou arquivadas permanecem na base e ficam fora do site.
+const decisions = legalData.decisions.map(({ value }) => value).filter((decision) => decision.status === "ativo").sort((a, b) => {
   const dateA = a.identificacao.data_julgamento || a.identificacao.data_publicacao || "";
   const dateB = b.identificacao.data_julgamento || b.identificacao.data_publicacao || "";
   return dateB.localeCompare(dateA) || a.id.localeCompare(b.id);

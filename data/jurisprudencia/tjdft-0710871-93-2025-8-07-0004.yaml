@@ -7,10 +7,13 @@ identificacao:
   relator: HECTOR VALVERDE SANTANNA
   data_julgamento: 2026-10-07
   data_publicacao: 2026-10-28
-titulo: Falha informacional compromete a contratação consignada
-resumo_predator: O acórdão reconheceu vício relevante na contratação. A
-  conclusão decorreu de o conjunto documental descrito no acórdão, com exame da
-  restituição dos descontos e da responsabilidade por dano moral.
+titulo: Dívida sem termo final leva à conversão e à devolução em dobro
+questao_juridica: As informações prestadas e as provas do caso sustentam a
+  contratação do cartão consignado?
+ratio_decidendi: O colegiado concluiu que a dívida não tinha previsão objetiva
+  de quitação e a pessoa idosa pretendia um empréstimo comum.
+resumo_predator: O TJDFT converteu o cartão em empréstimo consignado. A
+  devolução é em dobro. Houve condenação por dano moral.
 contexto:
   produtos:
     - rmc
@@ -19,50 +22,55 @@ contexto:
     - consentimento
     - dever_informacao
     - juros_abusivos
+  perfis_consumidor:
+    - idoso
   fatos_relevantes:
     - contrato_diverso
   meio_contratacao: nao_informado
-  perfis_consumidor:
-    - idoso
 provas:
-  - contrato
+  - nao_informado
 teses:
   - slug: violacao_dever_informacao_transparencia
     status: acolhida
-  - slug: repeticao_indebito_descontos
+  - slug: vicio_consentimento_cartao_consignado
     status: acolhida
-  - slug: dano_moral_desconto_consignado
-    status: resultado_nao_informado
   - slug: hipervulnerabilidade_consumidor_idoso
     status: acolhida
   - slug: abusividade_rmc_perpetuidade_divida
     status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
 fundamentos:
   - dever_informacao_qualificado
   - informacao_sobre_amortizacao_e_custo
-  - restituicao_conforme_boa_fe_objetiva
-  - dano_moral_exige_repercussao_concreta
   - hipervulnerabilidade_consumidor_idoso
   - desconto_minimo_sem_amortizacao_adequada
+  - conservacao_negocio_com_reequilibrio
+  - restituicao_conforme_boa_fe_objetiva
+  - desconto_indevido_em_beneficio
 resultado:
-  contrato: inexistente
-  conversao: nao_aplicavel
+  contrato: convertido
+  conversao: deferida
   repeticao_indebito: dobro
-  dano_moral: indeferido
+  dano_moral: deferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Conversão em empréstimo consignado
+    - Dano moral mantido em R$ 5.000
 fonte:
   natureza: jurisprudencia_oficial
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2189436/inteiro-teor/7185f7ad-62a3-4b75-be0d-08999ee1c57d
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2189436/inteiro-teor/7185f7ad-62a3-4b75-be0d-08999ee1c57d
-  consultado_em: 2026-11-06
+  consultado_em: 2026-12-25
 autoridade: persuasiva
 status: ativo
-questao_juridica: O colegiado examinou se as informações contratuais foram claras e suficientes.
-ratio_decidendi: O TJDFT reconheceu vício relevante na contratação porque
-  considerou determinantes o conjunto documental descrito no acórdão, avaliados
-  em conjunto com o dever de informação e a transparência da modalidade.
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-11-06
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

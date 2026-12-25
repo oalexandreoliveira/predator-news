@@ -7,10 +7,17 @@ identificacao:
   relator: Marcio Bonetti
   data_julgamento: 2026-04-14
   data_publicacao: 2026-04-14
-titulo: "Validade da contratação consignada: biometria, geolocalização, fotografia e termo"
-questao_juridica: Ausência de compras invalida RCC quando termo e autenticação são claros, e rolagem sem prazo é abusiva por si?
-ratio_decidendi: O colegiado valorou biometria, geolocalização, fotografia e termo e, com base nesse conjunto individualizado, concluiu por contrato mantido; conversão, restituição e moral afastados.
-resumo_predator: "Núcleo 4.0-T. II, sob relatoria de Marcio Bonetti, julgou apelação desprovida. No plano material, decidiu: contrato mantido; conversão, restituição e moral afastados. A prova determinante foi biometria, geolocalização, fotografia e termo."
+titulo: "Validade da contratação consignada: biometria, geolocalização,
+  fotografia e termo"
+questao_juridica: Ausência de compras invalida RCC quando termo e autenticação
+  são claros, e rolagem sem prazo é abusiva por si?
+ratio_decidendi: O colegiado valorou biometria, geolocalização, fotografia e
+  termo e, com base nesse conjunto individualizado, concluiu por contrato
+  mantido; conversão, restituição e moral afastados.
+resumo_predator: "Núcleo 4.0-T. II, sob relatoria de Marcio Bonetti, julgou
+  apelação desprovida. No plano material, decidiu: contrato mantido; conversão,
+  restituição e moral afastados. A prova determinante foi biometria,
+  geolocalização, fotografia e termo."
 contexto:
   produtos:
     - rmc
@@ -34,17 +41,18 @@ teses:
   - slug: validade_contratacao_digital
     status: acolhida
   - slug: violacao_dever_informacao_transparencia
-    status: acolhida
+    status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
     status: rejeitada
   - slug: abusividade_rmc_perpetuidade_divida
     status: rejeitada
   - slug: conversao_cartao_em_emprestimo_consignado
     status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
 fundamentos:
   - rastreabilidade_contratacao_digital
   - dever_informacao_qualificado
-  - uso_reiterado_cartao_indicio_consentimento
 resultado:
   contrato: mantido
   conversao: indeferida

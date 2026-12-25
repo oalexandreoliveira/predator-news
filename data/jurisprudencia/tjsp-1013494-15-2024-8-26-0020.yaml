@@ -8,9 +8,15 @@ identificacao:
   data_julgamento: 2026-03-20
   data_publicacao: 2026-03-20
 titulo: "Validade da contratação consignada: assinatura, biometria, IP, termo e saque"
-questao_juridica: Trilha digital e aproveitamento do saque justificam reformar sentença que havia convertido o produto?
-ratio_decidendi: O colegiado valorou assinatura, biometria, IP, termo e saque e, com base nesse conjunto individualizado, concluiu por validade restaurada; conversão e moral afastados.
-resumo_predator: "20ª Câmara, sob relatoria de Maria Salete Corrêa Dias, julgou recurso bancário provido. No plano material, decidiu: validade restaurada; conversão e moral afastados. A prova determinante foi assinatura, biometria, IP, termo e saque."
+questao_juridica: Trilha digital e aproveitamento do saque justificam reformar
+  sentença que havia convertido o produto?
+ratio_decidendi: O colegiado valorou assinatura, biometria, IP, termo e saque e,
+  com base nesse conjunto individualizado, concluiu por validade restaurada;
+  conversão e moral afastados.
+resumo_predator: "20ª Câmara, sob relatoria de Maria Salete Corrêa Dias, julgou
+  recurso bancário provido. No plano material, decidiu: validade restaurada;
+  conversão e moral afastados. A prova determinante foi assinatura, biometria,
+  IP, termo e saque."
 contexto:
   produtos:
     - rmc
@@ -35,7 +41,7 @@ teses:
   - slug: forca_probatoria_assinatura
     status: acolhida
   - slug: violacao_dever_informacao_transparencia
-    status: acolhida
+    status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
     status: rejeitada
   - slug: conversao_cartao_em_emprestimo_consignado

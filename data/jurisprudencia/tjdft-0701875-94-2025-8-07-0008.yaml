@@ -7,10 +7,14 @@ identificacao:
   relator: ROBSON BARBOSA DE AZEVEDO
   data_julgamento: 2026-07-22
   data_publicacao: 2026-08-03
-titulo: Provas do caso confirmam a contratação consignada
-resumo_predator: O acórdão reconheceu a regularidade da contratação. A conclusão
-  decorreu de a documentação e a utilização posterior do cartão, com exame da
-  restituição dos descontos e da responsabilidade por dano moral.
+titulo: Contrato, crédito e faturas mostram ciência da modalidade
+questao_juridica: As informações prestadas e as provas do caso sustentam a
+  contratação do cartão consignado?
+ratio_decidendi: O colegiado concluiu que a assinatura dos instrumentos, a
+  liberação dos valores e o recebimento das faturas afastavam a alegação de
+  vício.
+resumo_predator: O TJDFT manteve a contratação do cartão consignado. Não há
+  devolução de valores.
 contexto:
   produtos:
     - rmc
@@ -18,60 +22,45 @@ contexto:
   temas:
     - consentimento
     - dever_informacao
-    - prova_contratacao
-    - uso_cartao
-    - juros_abusivos
+    - saque
   fatos_relevantes:
     - contrato_claro
   meio_contratacao: nao_informado
 provas:
-  - assinatura
-  - historico_uso
   - contrato
+  - comprovante_transferencia
+  - faturas
 teses:
   - slug: violacao_dever_informacao_transparencia
     status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
     status: rejeitada
-  - slug: forca_probatoria_assinatura
+  - slug: credito_saque_como_prova_negocio
     status: acolhida
   - slug: repeticao_indebito_descontos
-    status: acolhida
-  - slug: dano_moral_desconto_consignado
-    status: resultado_nao_informado
-  - slug: uso_reiterado_confirma_contratacao
-    status: acolhida
-  - slug: abusividade_rmc_perpetuidade_divida
-    status: resultado_nao_informado
+    status: rejeitada
 fundamentos:
   - dever_informacao_qualificado
-  - informacao_sobre_amortizacao_e_custo
-  - autenticidade_nao_equivale_consentimento
-  - assinatura_como_prova_autoria
+  - credito_em_conta_comprova_liberacao
   - restituicao_conforme_boa_fe_objetiva
-  - dano_moral_exige_repercussao_concreta
-  - conduta_posterior_como_prova
-  - desconto_minimo_sem_amortizacao_adequada
 resultado:
   contrato: mantido
   conversao: nao_aplicavel
-  repeticao_indebito: nao_informado
+  repeticao_indebito: indeferida
   dano_moral: nao_informado
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Saldo devedor mantido mesmo após eventual cancelamento do cartão
 fonte:
   natureza: jurisprudencia_oficial
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2154998/inteiro-teor/d49e00e0-de0b-4f2d-b051-18b7a588bcd7
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2154998/inteiro-teor/d49e00e0-de0b-4f2d-b051-18b7a588bcd7
-  consultado_em: 2026-08-12
+  consultado_em: 2026-12-25
 autoridade: persuasiva
 status: ativo
-questao_juridica: O colegiado examinou se as informações contratuais foram claras e suficientes.
-ratio_decidendi: O TJDFT reconheceu a regularidade da contratação porque
-  considerou determinantes a documentação e a utilização posterior do cartão,
-  avaliados em conjunto com o dever de informação e a transparência da
-  modalidade.
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-08-13
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

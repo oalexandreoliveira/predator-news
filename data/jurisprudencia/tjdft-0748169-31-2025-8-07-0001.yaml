@@ -7,10 +7,13 @@ identificacao:
   relator: ROBSON BARBOSA DE AZEVEDO
   data_julgamento: 2026-07-22
   data_publicacao: 2026-08-04
-titulo: Provas do caso confirmam a contratação consignada
-resumo_predator: O acórdão reconheceu a regularidade da contratação. A conclusão
-  decorreu de a documentação e a utilização posterior do cartão, com exame da
-  restituição dos descontos e da responsabilidade por dano moral.
+titulo: Uso do cartão contradiz a inicial e mantém multa por má-fé
+questao_juridica: As informações prestadas e as provas do caso sustentam a
+  contratação do cartão consignado?
+ratio_decidendi: O colegiado concluiu que a informação foi prestada e o uso
+  efetivo do cartão contrariava a versão apresentada no processo.
+resumo_predator: O TJDFT manteve a contratação do cartão consignado. Não há
+  devolução de valores. O dano moral foi afastado.
 contexto:
   produtos:
     - rmc
@@ -19,55 +22,51 @@ contexto:
     - consentimento
     - dever_informacao
     - uso_cartao
-    - saque
   fatos_relevantes:
     - contrato_claro
+    - uso_reiterado_cartao
   meio_contratacao: nao_informado
 provas:
-  - historico_uso
-  - comprovante_transferencia
   - contrato
+  - historico_uso
 teses:
   - slug: violacao_dever_informacao_transparencia
     status: rejeitada
   - slug: vicio_consentimento_cartao_consignado
     status: rejeitada
-  - slug: repeticao_indebito_descontos
-    status: acolhida
-  - slug: dano_moral_desconto_consignado
-    status: resultado_nao_informado
   - slug: uso_reiterado_confirma_contratacao
     status: acolhida
-  - slug: credito_saque_como_prova_negocio
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+  - slug: litigancia_predatoria_prova_individualizada
     status: acolhida
 fundamentos:
   - dever_informacao_qualificado
-  - informacao_sobre_amortizacao_e_custo
-  - autenticidade_nao_equivale_consentimento
+  - uso_reiterado_cartao_indicio_consentimento
+  - conduta_posterior_como_prova
   - restituicao_conforme_boa_fe_objetiva
   - dano_moral_exige_repercussao_concreta
-  - conduta_posterior_como_prova
-  - credito_em_conta_comprova_liberacao
+  - ma_fe_exige_conduta_individualizada
 resultado:
   contrato: mantido
   conversao: nao_aplicavel
   repeticao_indebito: indeferida
-  dano_moral: nao_informado
+  dano_moral: indeferido
+  processual: Recurso desprovido, por maioria.
+  efeitos_materiais:
+    - Multa por litigância de má-fé mantida
 fonte:
   natureza: jurisprudencia_oficial
   recuperado_via: portal_tribunal
   url_original: https://jurisdf.tjdft.jus.br/acordaos/2155006/inteiro-teor/0c03648f-ece5-4f82-bbbc-c6670f90a339
   url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2155006/inteiro-teor/0c03648f-ece5-4f82-bbbc-c6670f90a339
-  consultado_em: 2026-08-12
+  consultado_em: 2026-12-25
 autoridade: persuasiva
 status: ativo
-questao_juridica: O colegiado examinou se as informações contratuais foram claras e suficientes.
-ratio_decidendi: O TJDFT reconheceu a regularidade da contratação porque
-  considerou determinantes a documentação e a utilização posterior do cartão,
-  avaliados em conjunto com o dever de informação e a transparência da
-  modalidade.
 revisao:
-  status: confirmada_por_humano
-  analisado_em: 2026-08-13
-  revisado_em: 2026-12-24
-  revisor: Alexandre Oliveira
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

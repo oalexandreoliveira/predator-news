@@ -7,10 +7,16 @@ identificacao:
   relator: ALGOMIRO CARVALHO NETO
   data_julgamento: 2025-12-02
   data_publicacao: 2025-12-02
-titulo: "Validade da contratação consignada: assinatura e termo; margem averbada sem desconto"
+titulo: "Validade da contratação consignada: assinatura e termo; margem averbada
+  sem desconto"
 questao_juridica: mera averbação sem utilização ou prejuízo configura ilícito ou dano moral?
-ratio_decidendi: O colegiado valorou assinatura e termo; margem averbada sem desconto e, com base nesse conjunto individualizado, concluiu por RCC mantido; ilícito e dano afastados.
-resumo_predator: "5ª Câmara, sob relatoria de ALGOMIRO CARVALHO NETO, julgou apelação desprovida. No plano material, decidiu: RCC mantido; ilícito e dano afastados. A prova determinante foi assinatura e termo; margem averbada sem desconto."
+ratio_decidendi: O colegiado valorou assinatura e termo; margem averbada sem
+  desconto e, com base nesse conjunto individualizado, concluiu por RCC mantido;
+  ilícito e dano afastados.
+resumo_predator: "5ª Câmara, sob relatoria de ALGOMIRO CARVALHO NETO, julgou
+  apelação desprovida. No plano material, decidiu: RCC mantido; ilícito e dano
+  afastados. A prova determinante foi assinatura e termo; margem averbada sem
+  desconto."
 contexto:
   produtos:
     - rmc
@@ -29,7 +35,7 @@ provas:
   - assinatura
 teses:
   - slug: vicio_consentimento_cartao_consignado
-    status: acolhida
+    status: rejeitada
   - slug: abusividade_rmc_perpetuidade_divida
     status: rejeitada
   - slug: dano_moral_desconto_consignado

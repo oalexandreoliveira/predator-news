@@ -8,24 +8,58 @@ identificacao:
   data_julgamento: "2026-01-15"
   data_publicacao: null
 titulo: "Contrato assinado omitia dados de custo e prazo da obrigação"
-questao_juridica: "A assinatura supria a falta de informações sobre financiamento, taxa de juros e quitação?"
-ratio_decidendi: "O instrumento não explicava o valor financiado, os juros, a duração da obrigação e o efeito do desconto mínimo. A Câmara concluiu que a assinatura não demonstrava consentimento esclarecido."
-resumo_predator: "O TJES invalidou o contrato e determinou a compensação do crédito recebido. O dispositivo aplica a restituição em dobro a partir de 30/03/2021 e a simples ao período anterior. Outro trecho da ementa situa a dobra após essa data. A indenização foi de R$ 3 mil."
+questao_juridica: "A assinatura supria a falta de informações sobre
+  financiamento, taxa de juros e quitação?"
+ratio_decidendi: "O instrumento não explicava o valor financiado, os juros, a
+  duração da obrigação e o efeito do desconto mínimo. A Câmara concluiu que a
+  assinatura não demonstrava consentimento esclarecido."
+resumo_predator: "O TJES invalidou o contrato e determinou a compensação do
+  crédito recebido. O dispositivo aplica a restituição em dobro a partir de
+  30/03/2021 e a simples ao período anterior. Outro trecho da ementa situa a
+  dobra após essa data. A indenização foi de R$ 3 mil."
 contexto:
-  produtos: ["rmc","cartao_credito_consignado"]
-  temas: ["dever_informacao","consentimento","desconto_beneficio"]
-  fatos_relevantes: ["desconto_beneficio"]
+  produtos: [ "rmc", "cartao_credito_consignado" ]
+  temas: [ "dever_informacao", "consentimento", "desconto_beneficio" ]
+  fatos_relevantes: [ "desconto_beneficio" ]
   meio_contratacao: "nao_informado"
-provas: ["contrato","assinatura"]
-teses: [{"slug":"vicio_consentimento_cartao_consignado","status":"acolhida"},{"slug":"violacao_dever_informacao_transparencia","status":"acolhida"},{"slug":"dano_moral_desconto_consignado","status":"acolhida"},{"slug":"repeticao_indebito_descontos","status":"parcialmente_acolhida"},{"slug":"compensacao_do_credito_recebido","status":"acolhida"},{"slug":"restituicao_por_periodo_dos_descontos","status":"acolhida"}]
-fundamentos: ["autenticidade_nao_equivale_consentimento","informacao_sobre_amortizacao_e_custo","desconto_minimo_sem_amortizacao_adequada","desconto_indevido_em_beneficio","credito_comprovado_para_compensacao","saldo_liquido_apos_compensacao","marco_temporal_dos_descontos"]
+provas: [ "contrato", "assinatura" ]
+teses:
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: parcialmente_acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: restituicao_por_periodo_dos_descontos
+    status: acolhida
+  - slug: forca_probatoria_assinatura
+    status: rejeitada
+fundamentos:
+  [
+    "autenticidade_nao_equivale_consentimento",
+    "informacao_sobre_amortizacao_e_custo",
+    "desconto_minimo_sem_amortizacao_adequada",
+    "desconto_indevido_em_beneficio",
+    "credito_comprovado_para_compensacao",
+    "saldo_liquido_apos_compensacao",
+    "marco_temporal_dos_descontos"
+  ]
 resultado:
   contrato: "anulado"
   conversao: "nao_aplicavel"
   repeticao_indebito: "mista"
   dano_moral: "deferido"
   processual: "Apelação do consumidor provida por unanimidade."
-  efeitos_materiais: ["Compensação dos valores depositados","Restituição conforme a data do desconto","Dano moral de R$ 3.000"]
+  efeitos_materiais:
+    [
+      "Compensação dos valores depositados",
+      "Restituição conforme a data do desconto",
+      "Dano moral de R$ 3.000"
+    ]
 fonte:
   natureza: "jurisprudencia_agregada_auditavel"
   recuperado_via: "jusratio"
