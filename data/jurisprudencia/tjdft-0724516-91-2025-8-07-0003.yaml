@@ -44,7 +44,7 @@ fonte:
 autoridade: persuasiva
 status: ativo
 revisao:
-  status: automatizada_pendente_revisao_humana
+  status: confirmada_por_humano
   analisado_em: 2026-12-25
-  revisado_em: null
-  revisor: null
+  revisado_em: 2026-12-25
+  revisor: Alexandre Oliveira
