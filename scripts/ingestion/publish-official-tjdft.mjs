@@ -90,7 +90,7 @@ async function verifyOfficial(url, fetchImpl) {
   }, { fetchImpl });
 }
 
-export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, maxPages = 1, fetchImpl = globalThis.fetch, dryRun = false, refreshExisting = false } = {}) {
+export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, maxPages = 1, fetchImpl = globalThis.fetch, dryRun = false, refreshExisting = false, maxNew = Infinity } = {}) {
   const existing = new Set((await readdir(DATA_DIR)).filter(name => name.endsWith('.yaml')).map(name => name.slice(0, -5)));
   const records = new Map();
   const seen = new Map();
@@ -110,7 +110,9 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
     }
   }
   const published = [], blocked = [];
-  for (const [id, { decision }] of records) {
+  const newest = [...records].sort(([, a], [, b]) => String(b.decision.identificacao.data_julgamento).localeCompare(String(a.decision.identificacao.data_julgamento)));
+  for (const [id, { decision }] of newest) {
+    if (published.length >= maxNew) break;
     if (existing.has(id) && reviewedDecision(YAML.parse(await readFile(join(DATA_DIR, id + '.yaml'), 'utf8')))) {
       blocked.push({ id, reason: 'reviewed_record_preserved' });
       continue;
@@ -123,7 +125,7 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 2) });
+  const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 6), maxNew: Number(process.env.TJDFT_MAX_NEW || 24), terms: ['"cartão de crédito consignado"', '"reserva de margem consignável"', 'RMC', 'RCC', '"seguro prestamista"'] });
   console.log(JSON.stringify({
     discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run, ...result.totals,
   }));
