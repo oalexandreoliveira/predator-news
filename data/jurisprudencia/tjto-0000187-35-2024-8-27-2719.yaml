@@ -1,0 +1,64 @@
+id: tjto-0000187-35-2024-8-27-2719
+identificacao:
+  tribunal: TJTO
+  processo: 0000187-35.2024.8.27.2719
+  tipo_decisao: acordao
+  orgao_julgador: 1ª Turma da 1ª Câmara Cível
+  relator: Angela Maria Ribeiro Prudente
+  data_julgamento: 2026-03-04
+  data_publicacao: 2026-03-10
+titulo: Termo de adesão eletrônico mantém a RMC
+questao_juridica: O termo de adesão assinado eletronicamente comprova a contratação
+  do cartão consignado?
+ratio_decidendi: O colegiado concluiu que o termo de adesão identificava o cartão
+  e autorizava o desconto do valor mínimo da fatura, e que não havia prova de fraude
+  ou de erro substancial.
+resumo_predator: O TJTO manteve a contratação do cartão consignado. Negou a conversão
+  em empréstimo consignado, a devolução dos valores e o dano moral.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - contratacao_digital
+    - consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: digital
+provas:
+  - contrato
+  - assinatura
+teses:
+  - slug: validade_contratacao_digital
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjto.jus.br/documento.php?uuid=a42850ebbf8729f386a77dfcc0e85c51
+  url_inteiro_teor: https://jurisprudencia.tjto.jus.br/documento.php?uuid=a42850ebbf8729f386a77dfcc0e85c51
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

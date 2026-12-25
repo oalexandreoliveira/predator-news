@@ -1,0 +1,75 @@
+id: tjpb-0805259-35-2024-8-15-0251
+identificacao:
+  tribunal: TJPB
+  processo: 0805259-35.2024.8.15.0251
+  tipo_decisao: acordao
+  orgao_julgador: 3ª Câmara Cível
+  relator: Maria das Graças Morais Guedes
+  data_julgamento: null
+  data_publicacao: 2025-02-16
+titulo: RMC é convertida e seguro casado volta em dobro
+questao_juridica: O cartão contratado sem transparência pode ser convertido, e o seguro
+  embutido devolvido em dobro?
+ratio_decidendi: O colegiado concluiu que houve vício de consentimento e falta de
+  transparência na contratação do cartão. O seguro incluído foi tratado como venda
+  casada, com má-fé.
+resumo_predator: O TJPB converteu o cartão em empréstimo consignado, mas manteve a
+  taxa de juros original. O seguro volta em dobro. A prescrição, de dez anos, e o
+  dano moral foram afastados.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+    - seguro_prestamista
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: venda_casada
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: prescricao_termo_inicial_rmc
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - conservacao_negocio_com_reequilibrio
+  - liberdade_escolha_seguro
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: dobro
+  dano_moral: indeferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Taxa de juros original mantida após a conversão
+    - Dobra limitada ao seguro
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://pje-jurisprudencia.tjpb.jus.br/jurisprudencia/view/AZUQ_kY-NArRiAwbR7ly
+  url_inteiro_teor: https://pje-jurisprudencia.tjpb.jus.br/jurisprudencia/view/AZUQ_kY-NArRiAwbR7ly
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

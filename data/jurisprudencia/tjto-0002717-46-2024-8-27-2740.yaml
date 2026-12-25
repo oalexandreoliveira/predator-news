@@ -1,0 +1,70 @@
+id: tjto-0002717-46-2024-8-27-2740
+identificacao:
+  tribunal: TJTO
+  processo: 0002717-46.2024.8.27.2740
+  tipo_decisao: acordao
+  orgao_julgador: 5ª Turma Julgadora da 2ª Câmara Cível
+  relator: João Rodrigues Filho
+  data_julgamento: 2025-12-17
+  data_publicacao: 2025-12-18
+titulo: Termo de consentimento reverte condenação em cartão benefício
+questao_juridica: A alegação de erro, sem outra prova, invalida o cartão contratado
+  com termo de consentimento?
+ratio_decidendi: O colegiado concluiu que o contrato digital, a selfie e o termo de
+  consentimento comprovavam a ciência. Idade avançada ou baixa instrução, sozinhas,
+  não invalidam o contrato.
+resumo_predator: O TJTO reformou a sentença e manteve o cartão benefício (RCC). Afastou
+  a conversão em empréstimo consignado, a devolução em dobro e o dano moral fixados
+  na origem.
+contexto:
+  produtos:
+    - rcc
+    - cartao_credito_consignado
+  temas:
+    - contratacao_digital
+    - consentimento
+    - prova_contratacao
+    - saque
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: digital
+provas:
+  - contrato
+  - assinatura
+  - termo_consentimento
+teses:
+  - slug: validade_contratacao_digital
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - rastreabilidade_contratacao_digital
+  - onus_instituicao_provar_contratacao
+  - dever_informacao_qualificado
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso do banco provido e recurso da consumidora prejudicado.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjto.jus.br/documento.php?uuid=05dff8a86d948adba2eb617f84f5a8c1
+  url_inteiro_teor: https://jurisprudencia.tjto.jus.br/documento.php?uuid=05dff8a86d948adba2eb617f84f5a8c1
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

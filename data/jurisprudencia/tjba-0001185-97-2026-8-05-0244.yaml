@@ -1,0 +1,67 @@
+id: tjba-0001185-97-2026-8-05-0244
+identificacao:
+  tribunal: TJBA
+  processo: 0001185-97.2026.8.05.0244
+  tipo_decisao: decisao_monocratica
+  orgao_julgador: Primeira Turma Recursal
+  relator: Sandra Sousa do Nascimento Moreno
+  data_julgamento: 2026-07-09
+  data_publicacao: null
+titulo: Cédulas assinadas e crédito em conta mantêm RMC e RCC
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: A relatora concluiu que as cédulas assinadas, com informação clara,
+  e o crédito na conta comprovavam a contratação. Aplicou a Súmula 41 da uniformização
+  das turmas recursais.
+resumo_predator: A turma recursal da Bahia manteve o cartão consignado. Negou a conversão
+  em empréstimo consignado, a devolução dos valores e o dano moral.
+contexto:
+  produtos:
+    - rmc
+    - rcc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - assinatura
+  - comprovante_transferencia
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: rejeitada
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: credito_saque_como_prova_negocio
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - credito_em_conta_comprova_liberacao
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudenciaws.tjba.jus.br/inteiroTeor/f8ca2ab7-63c4-3285-abd8-01f287b767e5
+  url_inteiro_teor: https://jurisprudenciaws.tjba.jus.br/inteiroTeor/f8ca2ab7-63c4-3285-abd8-01f287b767e5
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

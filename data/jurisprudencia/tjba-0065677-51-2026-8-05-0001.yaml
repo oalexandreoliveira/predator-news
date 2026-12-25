@@ -1,0 +1,63 @@
+id: tjba-0065677-51-2026-8-05-0001
+identificacao:
+  tribunal: TJBA
+  processo: 0065677-51.2026.8.05.0001
+  tipo_decisao: decisao_monocratica
+  orgao_julgador: Terceira Turma Recursal
+  relator: Benício Mascarenhas Neto
+  data_julgamento: null
+  data_publicacao: 2026-05-08
+titulo: RMC é convertida, mas sem situação excepcional não há dano moral
+questao_juridica: A anulação do cartão consignado gera, por si só, indenização por
+  dano moral?
+ratio_decidendi: O relator concluiu que a anulação do contrato e a conversão em crédito
+  consignado resolvem a questão patrimonial, e que não havia situação excepcional
+  que justificasse indenização.
+resumo_predator: A turma recursal da Bahia manteve a sentença que anulou o cartão
+  e o converteu em empréstimo consignado, com liberação da margem e devolução simples.
+  O recurso pedia só dano moral, que foi negado.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - conservacao_negocio_com_reequilibrio
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: simples
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Liberação da margem do cartão
+    - Devolução simples dos encargos de cartão, se existentes
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudenciaws.tjba.jus.br/inteiroTeor/c5d31897-4587-30c5-bf18-33d980e906d4
+  url_inteiro_teor: https://jurisprudenciaws.tjba.jus.br/inteiroTeor/c5d31897-4587-30c5-bf18-33d980e906d4
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

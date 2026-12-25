@@ -1,0 +1,70 @@
+id: tjrr-0832161-13-2025-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0832161-13.2025.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Mozarildo Cavalcanti
+  data_julgamento: 2026-02-27
+  data_publicacao: 2026-02-27
+titulo: RMC é anulada, mas juiz não pode criar outro contrato
+questao_juridica: Anulado o cartão consignado, o juiz pode convertê-lo de forma automática
+  em empréstimo?
+ratio_decidendi: O colegiado concluiu que a contratação não foi comprovada de forma
+  clara e inequívoca. A nulidade leva as partes à situação anterior, sem criação judicial
+  de contrato diferente.
+resumo_predator: O TJRR manteve a nulidade do cartão consignado, a devolução em dobro
+  e o dano moral. Afastou a conversão em empréstimo consignado e determinou a compensação
+  com o valor creditado.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - prova_contratacao
+    - desconto_beneficio
+  fatos_relevantes:
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+provas:
+  - nao_informado
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - credito_comprovado_para_compensacao
+  - desconto_indevido_em_beneficio
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: anulado
+  conversao: indeferida
+  repeticao_indebito: dobro
+  dano_moral: deferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Retorno das partes à situação anterior
+    - Compensação entre valores creditados e descontos
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

@@ -1,0 +1,75 @@
+id: tjrr-0801242-33-2025-8-23-0045
+identificacao:
+  tribunal: TJRR
+  processo: 0801242-33.2025.8.23.0045
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Almiro Padilha
+  data_julgamento: 2026-02-27
+  data_publicacao: 2026-02-27
+titulo: Sem termo de consentimento, RMC é convertida e gera dano moral
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: O colegiado aplicou a tese do IRDR nº 5 do TJRR, que exige conhecimento
+  pleno e inequívoco do consumidor. O banco não provou essa ciência nem juntou termo
+  de consentimento esclarecido.
+resumo_predator: O TJRR converteu o cartão em empréstimo consignado, com compensação
+  dos valores recebidos. A devolução é simples, porque o contrato é anterior à modulação
+  do STJ. O dano moral foi reconhecido.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - vicio_consentimento
+    - prova_contratacao
+  fatos_relevantes:
+    - contrato_diverso
+  meio_contratacao: nao_informado
+  perfis_consumidor:
+    - idoso
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+  - slug: hipervulnerabilidade_consumidor_idoso
+    status: acolhida
+fundamentos:
+  - dever_informacao_qualificado
+  - onus_instituicao_provar_contratacao
+  - conservacao_negocio_com_reequilibrio
+  - credito_comprovado_para_compensacao
+  - restituicao_conforme_boa_fe_objetiva
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: simples
+  dano_moral: deferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Compensação dos valores recebidos
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

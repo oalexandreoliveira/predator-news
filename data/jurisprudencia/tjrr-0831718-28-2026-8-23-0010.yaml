@@ -1,0 +1,72 @@
+id: tjrr-0831718-28-2026-8-23-0010
+identificacao:
+  tribunal: TJRR
+  processo: 0831718-28.2026.8.23.0010
+  tipo_decisao: acordao
+  orgao_julgador: Câmara Cível
+  relator: Tânia Vasconcelos
+  data_julgamento: 2026-12-14
+  data_publicacao: 2026-12-14
+titulo: Seguro renovado sem contrato volta em dobro
+questao_juridica: O seguro prestamista incluído no saque do cartão consignado é venda
+  casada, e como devolver os valores?
+ratio_decidendi: O colegiado viu venda casada no seguro aceito segundos antes da liberação
+  do crédito, sem opção real. A primeira cobrança volta simples, por engano justificável.
+  A renovação sem contrato volta em dobro.
+resumo_predator: O TJRR manteve a nulidade do seguro prestamista e o dano moral de
+  R$ 2.000,00. Decidiu que o caso não se sujeita à suspensão do Tema 1.414 do STJ,
+  pois discute só o seguro.
+contexto:
+  produtos:
+    - seguro_prestamista
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - contratacao_digital
+    - desconto_beneficio
+  fatos_relevantes:
+    - desconto_beneficio
+  meio_contratacao: digital
+  perfis_consumidor:
+    - aposentado_pensionista
+    - hipossuficiente
+provas:
+  - contrato
+  - faturas
+teses:
+  - slug: venda_casada
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: parcialmente_acolhida
+  - slug: dano_moral_desconto_consignado
+    status: acolhida
+fundamentos:
+  - liberdade_escolha_seguro
+  - dever_informacao_qualificado
+  - restituicao_conforme_boa_fe_objetiva
+  - desconto_indevido_em_beneficio
+  - proporcionalidade_do_valor_indenizatorio
+resultado:
+  contrato: anulado
+  conversao: nao_aplicavel
+  repeticao_indebito: mista
+  dano_moral: deferido
+  processual: Recurso do banco parcialmente provido.
+  efeitos_materiais:
+    - Primeira cobrança do seguro devolvida de forma simples
+    - Segunda cobrança devolvida em dobro
+    - Cobrança já estornada excluída da condenação
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjrr.jus.br/
+  url_inteiro_teor: https://jurisprudencia.tjrr.jus.br/
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

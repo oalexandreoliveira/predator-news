@@ -1,0 +1,69 @@
+id: tjpb-0839664-85-2024-8-15-2001
+identificacao:
+  tribunal: TJPB
+  processo: 0839664-85.2024.8.15.2001
+  tipo_decisao: acordao
+  orgao_julgador: 1ª Câmara Cível
+  relator: Maria de Fátima Moraes Bezerra Cavalcanti Maranhão
+  data_julgamento: null
+  data_publicacao: 2025-12-10
+titulo: Saques e compras ao longo do tempo confirmam a RMC
+questao_juridica: O uso continuado do cartão afasta a alegação de desconhecimento
+  do produto?
+ratio_decidendi: O colegiado concluiu que o contrato identificava o cartão e que os
+  saques e compras ao longo do tempo mostravam adesão consciente. O saldo que persiste
+  decorre do crédito rotativo.
+resumo_predator: O TJPB manteve o cartão consignado. Negou a conversão em empréstimo
+  consignado, a devolução dos valores e o dano moral. O cancelamento do cartão é possível,
+  mas não extingue a dívida.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - uso_cartao
+    - saque
+  fatos_relevantes:
+    - contrato_claro
+    - uso_reiterado_cartao
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+  - historico_uso
+teses:
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: uso_reiterado_confirma_contratacao
+    status: acolhida
+  - slug: abusividade_rmc_perpetuidade_divida
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - uso_reiterado_cartao_indicio_consentimento
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://pje-jurisprudencia.tjpb.jus.br/jurisprudencia/view/AZsKhL4om_96_DZmGeI8
+  url_inteiro_teor: https://pje-jurisprudencia.tjpb.jus.br/jurisprudencia/view/AZsKhL4om_96_DZmGeI8
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

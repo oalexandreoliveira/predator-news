@@ -1,0 +1,64 @@
+id: tjpb-0801233-17-2024-8-15-0211
+identificacao:
+  tribunal: TJPB
+  processo: 0801233-17.2024.8.15.0211
+  tipo_decisao: acordao
+  orgao_julgador: 2ª Câmara Cível
+  relator: Carlos Eduardo Leite Lisboa
+  data_julgamento: null
+  data_publicacao: 2025-02-03
+titulo: Consumidor pode cancelar o cartão, mas a dívida continua
+questao_juridica: O consumidor pode cancelar o cartão consignado mesmo com saldo devedor?
+ratio_decidendi: O colegiado concluiu que não havia prova de vício na contratação.
+  Reconheceu, porém, o direito de cancelar o cartão previsto na norma do INSS, sem
+  extinguir a dívida.
+resumo_predator: O TJPB determinou o cancelamento do cartão consignado, com a dívida
+  mantida e as opções de quitação a cargo do banco. A conversão em empréstimo consignado
+  foi negada.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_claro
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: vicio_consentimento_cartao_consignado
+    status: rejeitada
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: rejeitada
+  - slug: repeticao_indebito_descontos
+    status: rejeitada
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - conduta_posterior_como_prova
+resultado:
+  contrato: mantido
+  conversao: indeferida
+  repeticao_indebito: indeferida
+  dano_moral: indeferido
+  processual: Recurso parcialmente provido.
+  efeitos_materiais:
+    - Cancelamento do cartão, com base no art. 17-A da IN INSS/PRES nº 28/2008
+    - Dívida mantida, com quitação conforme as regras do contrato
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://pje-jurisprudencia.tjpb.jus.br/jurisprudencia/view/AZTOC-XQHMQFPCbb6kjt
+  url_inteiro_teor: https://pje-jurisprudencia.tjpb.jus.br/jurisprudencia/view/AZTOC-XQHMQFPCbb6kjt
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

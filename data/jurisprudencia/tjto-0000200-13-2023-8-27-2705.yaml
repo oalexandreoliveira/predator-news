@@ -1,0 +1,69 @@
+id: tjto-0000200-13-2023-8-27-2705
+identificacao:
+  tribunal: TJTO
+  processo: 0000200-13.2023.8.27.2705
+  tipo_decisao: acordao
+  orgao_julgador: 1ª Turma da 1ª Câmara Cível
+  relator: Jacqueline Adorno de La Cruz Barbosa
+  data_julgamento: 2025-08-13
+  data_publicacao: 2025-08-19
+titulo: Sem faturas nem prazo final, RMC é convertida em consignado
+questao_juridica: O banco informou com clareza a natureza e os custos do cartão consignado?
+ratio_decidendi: 'O colegiado concluiu que faltou informação clara: não havia faturas
+  que mostrassem uso do cartão, nem número de prestações, nem prazo para o fim da
+  dívida.'
+resumo_predator: O TJTO manteve a conversão da RMC em empréstimo consignado, com os
+  encargos médios do Banco Central. Os descontos já feitos são compensados de forma
+  simples. A indenização de R$ 5.000,00 foi afastada.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - dever_informacao
+    - consentimento
+    - saque
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_diverso
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: violacao_dever_informacao_transparencia
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - dever_informacao_qualificado
+  - informacao_sobre_amortizacao_e_custo
+  - conservacao_negocio_com_reequilibrio
+  - juros_da_modalidade_reconhecida
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: nao_informado
+  dano_moral: indeferido
+  processual: Recurso da consumidora desprovido e recurso do banco parcialmente provido.
+  efeitos_materiais:
+    - Encargos médios do Banco Central na época da contratação
+    - Compensação simples dos valores já descontados
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjto.jus.br/documento.php?uuid=5523a9d0bfc5d4dbe93cf32a94593c98
+  url_inteiro_teor: https://jurisprudencia.tjto.jus.br/documento.php?uuid=5523a9d0bfc5d4dbe93cf32a94593c98
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null

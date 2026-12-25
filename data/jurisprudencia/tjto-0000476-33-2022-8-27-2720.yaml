@@ -1,0 +1,71 @@
+id: tjto-0000476-33-2022-8-27-2720
+identificacao:
+  tribunal: TJTO
+  processo: 0000476-33.2022.8.27.2720
+  tipo_decisao: acordao
+  orgao_julgador: 4ª Turma Julgadora da 1ª Câmara Cível
+  relator: Adolfo Amaro Mendes
+  data_julgamento: 2026-04-15
+  data_publicacao: 2026-04-22
+titulo: RMC vira consignado, mas dobra exige prova de má-fé
+questao_juridica: A irregularidade na modalidade contratada basta para gerar dano
+  moral?
+ratio_decidendi: O colegiado concluiu que a conversão preserva o negócio, pois a consumidora
+  recebeu o crédito. Sem má-fé, eventual excesso volta de forma simples. Sem repercussão
+  pessoal relevante, não há dano moral.
+resumo_predator: O TJTO manteve a conversão da RMC em empréstimo consignado, com a
+  taxa média do Banco Central na época do contrato. Os descontos são compensados e
+  só eventual excesso é devolvido. O dano moral foi negado.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+  temas:
+    - consentimento
+    - vicio_consentimento
+    - desconto_beneficio
+  fatos_relevantes:
+    - contrato_diverso
+    - desconto_beneficio
+  meio_contratacao: nao_informado
+provas:
+  - contrato
+teses:
+  - slug: vicio_consentimento_cartao_consignado
+    status: acolhida
+  - slug: conversao_cartao_em_emprestimo_consignado
+    status: acolhida
+  - slug: compensacao_do_credito_recebido
+    status: acolhida
+  - slug: repeticao_indebito_descontos
+    status: acolhida
+  - slug: dano_moral_desconto_consignado
+    status: rejeitada
+fundamentos:
+  - conservacao_negocio_com_reequilibrio
+  - juros_da_modalidade_reconhecida
+  - credito_comprovado_para_compensacao
+  - restituicao_conforme_boa_fe_objetiva
+  - dano_moral_exige_repercussao_concreta
+resultado:
+  contrato: convertido
+  conversao: deferida
+  repeticao_indebito: simples
+  dano_moral: indeferido
+  processual: Recurso desprovido.
+  efeitos_materiais:
+    - Recálculo pela taxa média do Banco Central na época da contratação
+    - Devolução simples, se houver excesso após o recálculo
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisprudencia.tjto.jus.br/documento.php?uuid=9085de91300e00f7d9a4fa69ea8f59bd
+  url_inteiro_teor: https://jurisprudencia.tjto.jus.br/documento.php?uuid=9085de91300e00f7d9a4fa69ea8f59bd
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null
