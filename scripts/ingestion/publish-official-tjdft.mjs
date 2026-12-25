@@ -100,7 +100,7 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 1) });
+  const result = await collectAndPublish({ dryRun: process.argv.includes('--dry-run'), refreshExisting: process.argv.includes('--refresh'), pageSize: Number(process.env.TJDFT_PAGE_SIZE || 25), maxPages: Number(process.env.TJDFT_MAX_PAGES || 2) });
   console.log(JSON.stringify({
     discovered: result.discovered, published: result.published.length, blocked: result.blocked.length, dry_run: result.dry_run,
   }));
