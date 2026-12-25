@@ -1,0 +1,65 @@
+id: tjdft-0700915-56-2025-8-07-0003
+identificacao:
+  tribunal: TJDFT
+  processo: 0700915-56.2025.8.07.0003
+  tipo_decisao: acordao
+  orgao_julgador: 6ª TURMA CÍVEL
+  relator: ARQUIBALDO CARNEIRO PORTELA
+  data_julgamento: 2025-11-19
+  data_publicacao: 2025-12-11
+titulo: TJDFT delimita efeitos da contratação bancária discutida
+resumo_predator: O acórdão definiu os efeitos jurídicos da controvérsia. A
+  conclusão decorreu de os registros eletrônicos e a biometria.
+contexto:
+  produtos:
+    - rmc
+    - cartao_credito_consignado
+    - rcc
+    - seguro_prestamista
+  temas:
+    - consentimento
+    - contratacao_digital
+    - prova_contratacao
+    - fraude_bancaria
+  fatos_relevantes:
+    - nao_informado
+  meio_contratacao: digital
+provas:
+  - assinatura
+teses:
+  - slug: vicio_consentimento_cartao_consignado
+    status: resultado_nao_informado
+  - slug: validade_contratacao_digital
+    status: resultado_nao_informado
+  - slug: forca_probatoria_assinatura
+    status: resultado_nao_informado
+  - slug: fraude_inexistencia_contratacao
+    status: resultado_nao_informado
+fundamentos:
+  - autenticidade_nao_equivale_consentimento
+  - rastreabilidade_contratacao_digital
+  - assinatura_como_prova_autoria
+  - onus_instituicao_provar_contratacao
+resultado:
+  contrato: nao_informado
+  conversao: nao_aplicavel
+  repeticao_indebito: nao_informado
+  dano_moral: nao_informado
+fonte:
+  natureza: jurisprudencia_oficial
+  recuperado_via: portal_tribunal
+  url_original: https://jurisdf.tjdft.jus.br/acordaos/2071094/inteiro-teor/de71eaa7-4194-44f4-88c2-b93c44f33e2a
+  url_inteiro_teor: https://jurisdf.tjdft.jus.br/acordaos/2071094/inteiro-teor/de71eaa7-4194-44f4-88c2-b93c44f33e2a
+  consultado_em: 2026-12-25
+autoridade: persuasiva
+status: ativo
+questao_juridica: O colegiado examinou se a contratação foi validamente
+  demonstrada, se os registros digitais comprovavam autoria e consentimento.
+ratio_decidendi: O TJDFT definiu os efeitos jurídicos da controvérsia porque
+  considerou determinantes os registros eletrônicos e a biometria, avaliados em
+  conjunto com a distribuição do ônus da prova e a execução do negócio.
+revisao:
+  status: automatizada_pendente_revisao_humana
+  analisado_em: 2026-12-25
+  revisado_em: null
+  revisor: null
