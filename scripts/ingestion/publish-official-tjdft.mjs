@@ -12,7 +12,7 @@ const DEFAULT_TERMS = ['cartão de crédito consignado', 'RMC', 'RCC', 'reserva 
 const fold = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const today = () => new Date().toISOString().slice(0, 10);
 const excerpt = value => {
-  const clean = String(value ?? '').replace(/<[^>]+>/g, ' ').replace(/\\s+/g, ' ').trim();
+  const clean = String(value ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   const body = clean.split(/\s+(?:I\.|1\.)\s+(?:CASO EM EXAME|No caso|Há duas questões)\b/i)[0].trim();
   const clipped = body.slice(0, 260);
   const boundary = Math.max(clipped.lastIndexOf('. '), clipped.lastIndexOf('; '), clipped.lastIndexOf(' '));

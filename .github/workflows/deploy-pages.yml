@@ -13,6 +13,12 @@ on:
       - "package.json"
       - "package-lock.json"
       - ".github/workflows/deploy-pages.yml"
+  # O push feito pela coleta com o GITHUB_TOKEN não dispara outros workflows.
+  # Sem este gatilho, os acórdãos coletados só iam ao ar no push seguinte de uma pessoa.
+  workflow_run:
+    workflows: ["Coleta oficial de jurisprudência"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -26,6 +32,7 @@ concurrency:
 
 jobs:
   build-and-deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -33,6 +40,8 @@ jobs:
     steps:
       - name: Baixar o projeto
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Preparar o Node.js
         uses: actions/setup-node@v4
