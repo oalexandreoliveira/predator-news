@@ -103,6 +103,7 @@ export async function searchTjdf({ query, termosAcessorios = [], pagina = 0, tam
     if (!response.ok) throw new TjdfPublicApiError('http_error', `TJDFT API returned ${response.status}`, { status: response.status });
     return response.json();
   }, { fetchImpl });
-  const records = (Array.isArray(payload.registros) ? payload.registros : []).filter(record => !hasRestrictedAccess(record));
-  return { endpoint: ENDPOINT, hits: payload.hits ?? 0, pagina, tamanho, agregacoes: payload.agregacoes ?? payload['agregações'] ?? {}, records, candidates: records.map(record => normalizeTjdfRecord(record, { batchId: `tjdft-${Date.now()}` })) };
+  const raw = Array.isArray(payload.registros) ? payload.registros : [];
+  const records = raw.filter(record => !hasRestrictedAccess(record));
+  return { endpoint: ENDPOINT, hits: payload.hits ?? 0, returned: raw.length, pagina, tamanho, agregacoes: payload.agregacoes ?? payload['agregações'] ?? {}, records, candidates: records.map(record => normalizeTjdfRecord(record, { batchId: `tjdft-${Date.now()}` })) };
 }
