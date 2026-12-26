@@ -44,7 +44,8 @@ test('o acervo não tem tese que contrarie o resultado, e a validação bloqueia
 
 test('a coleta descarta consórcio, multa administrativa e processo sem julgamento do mérito', () => {
   const record = { base: 'acordaos', possuiInteiroTeor: true, identificador: '1', uuid: 'u', processo: '0000000-00.2025.8.07.0001', inteiroTeor: 'Seguro prestamista e dever de informação.' };
-  assert.ok(recordToDecision({ ...record, ementa: 'SEGURO PRESTAMISTA. DEVER DE INFORMAÇÃO.' }));
+  const collected = recordToDecision({ ...record, ementa: 'SEGURO PRESTAMISTA. DEVER DE INFORMAÇÃO.' });
+  assert.equal(collected.status, 'em_revisao', 'decisão coletada só entra no site após aprovação humana');
   for (const subject of ['CONTRATO DE CONSÓRCIO.', 'MULTA APLICADA PELO PROCON/DF.', 'EXTINÇÃO DO PROCESSO SEM RESOLUÇÃO DO MÉRITO.']) {
     assert.equal(recordToDecision({ ...record, ementa: `${subject} SEGURO PRESTAMISTA. DEVER DE INFORMAÇÃO.` }), null);
   }

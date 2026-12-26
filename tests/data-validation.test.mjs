@@ -108,3 +108,16 @@ test("fundamento aceita Frase de peça opcional curada", async () => {
   const result = await validateData({ root, data });
   assert.equal(result.valid, true, result.errors.join("\n"));
 });
+
+test('decisões retidas para revisão não aparecem em nenhuma página do site', async () => {
+  const { readdir, readFile } = await import('node:fs/promises');
+  const { loadData } = await import('../scripts/data/load-data.mjs');
+  const { decisions } = await loadData('.');
+  const held = decisions.map(({ value }) => value).filter(value => value.status !== 'ativo');
+  const files = (await readdir('dist', { recursive: true })).filter(name => /\.(html|json|xml|txt|mjs|js)$/.test(name));
+  for (const name of files) {
+    const content = await readFile(`dist/${name}`, 'utf8');
+    for (const { id, identificacao } of held)
+      if (content.includes(id) || content.includes(identificacao.processo)) throw new Error(`${name} mostra decisão retida: ${id}`);
+  }
+});

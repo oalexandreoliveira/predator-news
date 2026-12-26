@@ -18,10 +18,10 @@ jobs:
       - run: npm run ingest:official
       - run: npm run validate:data
       - run: npm run build
-      - name: Publicar alterações coletadas
+      - name: Guardar decisões coletadas para revisão, fora do site
         run: |
           git config user.name "Predator News Bot"
           git config user.email "predator-news-bot@users.noreply.github.com"
           git add data/jurisprudencia
-          git diff --cached --quiet || git commit -m "chore(jurisprudencia): publicar acórdãos oficiais coletados"
+          git diff --cached --quiet || git commit -m "chore(jurisprudencia): guardar acórdãos coletados para revisão"
           git push

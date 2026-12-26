@@ -75,7 +75,9 @@ export function recordToDecision(record, { consultedAt = today() } = {}) {
     contexto: { produtos: products, temas: themes, fatos_relevantes: ['nao_informado'], meio_contratacao: 'nao_informado' },
     provas: ['nao_informado'], teses: [{ slug: 'vicio_consentimento_cartao_consignado', status: 'nao_enfrentada' }], fundamentos: ['dever_informacao_qualificado'],
     resultado: { contrato: 'nao_informado', conversao: 'nao_informado', repeticao_indebito: 'nao_informado', dano_moral: 'nao_informado' },
-    fonte: { natureza: 'jurisprudencia_oficial', recuperado_via: 'portal_tribunal', url_original: url, url_inteiro_teor: url, consultado_em: consultedAt }, autoridade: 'persuasiva', status: 'ativo',
+    fonte: { natureza: 'jurisprudencia_oficial', recuperado_via: 'portal_tribunal', url_original: url, url_inteiro_teor: url, consultado_em: consultedAt }, autoridade: 'persuasiva',
+    // Fica fora do site até a aprovação humana, que muda para ativo.
+    status: 'em_revisao',
   };
 }
 
@@ -113,7 +115,10 @@ export async function collectAndPublish({ terms = DEFAULT_TERMS, pageSize = 25, 
   const newest = [...records].sort(([, a], [, b]) => String(b.decision.identificacao.data_julgamento).localeCompare(String(a.decision.identificacao.data_julgamento)));
   for (const [id, { decision }] of newest) {
     if (published.length >= maxNew) break;
-    if (existing.has(id) && reviewedDecision(YAML.parse(await readFile(join(DATA_DIR, id + '.yaml'), 'utf8')))) {
+    const current = existing.has(id) ? YAML.parse(await readFile(join(DATA_DIR, id + '.yaml'), 'utf8')) : null;
+    // Reler uma ficha não publica nem retira do site.
+    if (current) decision.status = current.status;
+    if (current && reviewedDecision(current)) {
       blocked.push({ id, reason: 'reviewed_record_preserved' });
       continue;
     }

@@ -84,7 +84,7 @@ let unconfirmed = 0;
 for (const file of (await readdir(directory)).filter((name) => name.startsWith("tjdft-") && name.endsWith(".yaml"))) {
   const path = join(directory, file);
   const decision = YAML.parse(await readFile(path, "utf8"));
-  if (reviewedDecision(decision) || decision.status !== "ativo" || decision.revisao?.analisado_em) continue;
+  if (reviewedDecision(decision) || decision.status === "arquivado" || decision.revisao?.analisado_em) continue;
   if (decision.fonte?.recuperado_via !== "portal_tribunal" || (decision.ratio_decidendi && !decision.provas?.includes("nao_informado"))) continue;
   const response = await searchTjdf({ query: decision.identificacao.processo, tamanho: 5 });
   const record = response.records.find((item) => item.processo === decision.identificacao.processo
