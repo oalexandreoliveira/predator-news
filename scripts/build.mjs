@@ -549,10 +549,11 @@ const home = shell({
   content: `<main class="lt-home">
     ${cover(extractNews(latest.body))}
     <section class="lt-paper about" id="diagnostico">
-      <p class="signal">Litigante Diagnóstico · INSS</p>
+      <p class="signal">Litigante Diagnóstico · Crédito</p>
       <h2><a href="${BASE}/diagnostico/">É desconto ou reserva de margem? ${icon("arrow-up-right", 22)}</a></h2>
       <p>Confira os códigos 217, 322, 268 e 383 do extrato do benefício e veja quais documentos reunir. Sem cadastro ou envio de dados.</p>
       <p><a href="${BASE}/calculadora/"><strong>Calcular pagamentos e simular o saldo do cartão consignado ↗</strong></a></p>
+      <p><a href="${BASE}/comparador/"><strong>Comparar juros de empréstimos e veículos com a média do Banco Central ↗</strong></a></p>
     </section>
     ${renderApplication(latest)}
     <section class="lt-paper archive" id="edicoes">
@@ -565,6 +566,8 @@ const home = shell({
     </section>
     <section class="lt-paper about" id="sobre"><p class="signal">Sobre o Litigante</p><h2>Direito em perspectiva para a vida real.</h2><p>Litigante traduz decisões, notícias e mudanças jurídicas em informação clara, contextualizada e útil para a vida real. Atenção especial às relações bancárias, aos consignados e a RMC/RCC.</p></section></main>`,
 });
+await mkdir(join(DIST, "comparador"), { recursive: true });
+await cp(join(ROOT, "src", "comparador.html"), join(DIST, "comparador", "index.html"));
 await mkdir(join(DIST, "calculadora"), { recursive: true });
 await cp(join(ROOT, "src", "calculadora.html"), join(DIST, "calculadora", "index.html"));
 await mkdir(join(DIST, "diagnostico"), { recursive: true });
