@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Organizador de provas e documentos bancários | Litigante</title><meta name="description" content="Monte a cronologia do seu caso bancário, identifique documentos pendentes e salve o resumo em PDF sem enviar arquivos."><style>
+*{box-sizing:border-box}body{margin:auto;width:min(1080px,92%);background:#faf8f2;color:#201e19;font:17px/1.48 system-ui,sans-serif}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:4px double;padding:16px 0}a{color:#992912}header a:first-child,h1,h2,strong{font:bold 34px/1.08 Georgia,serif;letter-spacing:-.04em;color:inherit;text-decoration:none}
+h1{font-size:clamp(40px,5.5vw,72px);max-width:920px;margin:14px 0}em,small{color:#aa2c16}small{font:bold 13px system-ui;letter-spacing:.09em;text-transform:uppercase}
+main{padding:36px 0}h2{margin:8px 0 16px;font-size:30px}p{max-width:770px;margin:10px 0 20px}
+
+section{background:#fffef9;padding:clamp(16px,3vw,32px);border:1px solid #cecac0;border-top:3px solid #aa3018;min-width:0}
+
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:28px 0;align-items:start}
+footer{border-top:1px solid #cecac0;padding:18px 0;font-size:15px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}header a+a{font-size:15px}main{padding:22px 0}}
+
+input,textarea,select,button{font:inherit;color:inherit;background:white;padding:10px;border:1px solid #9f998c;border-radius:4px;max-width:100%;min-width:0}
+input,textarea,select{width:100%;margin:4px 0 12px}select{max-width:100%}textarea{resize:vertical}
+button{cursor:pointer;color:#992912}button:hover{background:#eeeae0}.primary{background:#a52d17;color:white}.primary:hover{background:#812510}
+fieldset{min-width:0;padding:12px;margin:18px 0;border:1px solid #cecac0}legend,label{font-size:16px;font-weight:600}
+fieldset button{font-size:15px;border:0;padding:5px}#checks label{display:block;border-bottom:1px solid #dedbd3;padding:10px 0}#checks select{font-weight:400;margin-bottom:0}
+#report{overflow-wrap:anywhere}#report li{white-space:pre-wrap;margin:10px 0}#report h3{font: bold 23px Georgia,serif;border-bottom:1px solid #cecac0;padding-bottom:8px}
+#report ul,#report ol{padding-left:23px}.note{background:#eeeae0;padding:16px;font-size:16px}
+@media print{header,#editor,button,main>p,main>small,h1,nav{display:none}.grid{display:block}body{width:100%;font-size:13px}main,section{padding:0;border:0}li{break-inside:avoid}h3{break-after:avoid}}
+</style>
+<header><a href="../">Litigante</a><a href="../ferramentas/">Central de ferramentas ↗</a></header>
+<main><small>Organizador de provas</small><h1>Seu caso, <em>em ordem.</em></h1>
+<p>Registre o que aconteceu e indique quais documentos já tem. O resumo é atualizado enquanto você escreve. Os arquivos originais ficam com você e não são anexados ao PDF.</p>
+<p class="note">Use descrições curtas, sem CPF, senhas ou números completos de conta. Nada é enviado ao site. Salve o resumo antes de sair ou recarregar, pois não há salvamento automático.</p>
+<div id="editor" autocomplete="off">
+<label for="topic">Qual é a situação?</label>
+<select id="topic"><option>Descontos no INSS ou cartão consignado</option><option>Golpe ou Pix não reconhecido</option><option>Juros ou parcelas de empréstimo</option><option>Outra questão bancária</option></select>
+<p id="urgent" hidden>Se suspeita de fraude, avise o banco agora. <a href="../pix/" target="_blank" rel="noopener">Abrir o guia do Pix em outra aba ↗</a></p>
+<div class="grid">
+<section><small>01 / Acontecimentos</small><h2>O que aconteceu?</h2>
+<p>Use uma ficha por fato. Se não souber a data, deixe em branco e indique o período aproximado na descrição.</p>
+<div id="events"></div><button id="add">+ Adicionar acontecimento</button></section>
+<section><small>02 / Documentos</small><h2>O que já reuniu?</h2>
+<p>Confira as sugestões. Marque “Não se aplica” quando um item não fizer sentido para o seu caso.</p>
+<div id="checks"></div></section>
+</div></div>
+<section id="report"><small>Litigante · Resumo do caso</small><h2 id="subject"></h2>
+<h3>Linha do tempo</h3><ol id="timeline"></ol>
+<p id="progress" aria-live="polite"></p>
+<div class="grid"><div><h3>Já reunidos</h3><ul id="ready"></ul></div><div><h3>Pendentes de conferir</h3><ul id="pending"></ul></div></div>
+<p class="note">Resumo preenchido pelo leitor. Itens marcados como “Não se aplica” ficam fora das listas. Guarde os originais separadamente e confira o conteúdo antes de compartilhar.</p>
+<nav><button class="primary" id="print">Imprimir ou salvar PDF</button><button id="clear">Limpar tudo</button></nav>
+</section></main><footer>Alexandre Oliveira · Litigante · Organização pessoal de documentos</footer>
+<template id="card"><fieldset><legend></legend>
+<label>Data, se conhecida<input type="date"></label>
+<label>Descrição<textarea rows="3" maxlength="1500" placeholder="Ex.: identifiquei um desconto no extrato."></textarea></label>
+<label>Documento ou protocolo relacionado<input type="text" maxlength="180" placeholder="Ex.: extrato de abril, página 2"></label>
+<button type="button">Remover este fato</button></fieldset></template>
+<script>
+const $=id=>document.getElementById(id)
+const common=['Protocolos de atendimento e respostas do banco','Mensagens, e-mails ou registros de chamadas']
+const lists=[
+ ['Extrato de pagamento do benefício','Extrato de empréstimos consignados','Contrato e autorização de desconto','Faturas do cartão e comprovantes de pagamento'],
+ ['Comprovantes de cada Pix e identificadores das transações','Extrato do período e alertas de acesso','Registro da contestação e resposta sobre o MED','Boletim de ocorrência'],
+ ['Contrato e proposta com a taxa de juros','Planilha de parcelas e custo efetivo total','Comprovantes das parcelas pagas','Demonstrativo atualizado do saldo devedor'],
+ ['Contrato ou termos do serviço','Extratos com os lançamentos em questão','Comprovantes das operações']
+].map(items=>items.concat(common))
+const topic=()=>$('topic').selectedIndex
+let states={}
+function checks(){
+ $('urgent').hidden=topic()!==1
+ $('checks').replaceChildren()
+ lists[topic()].forEach((item,i)=>{
+  const label=document.createElement('label'),select=document.createElement('select')
+  label.textContent=item
+  for(const name of ['Pendente','Já reuni','Não se aplica'])select.add(new Option(name))
+  const key=topic()+'-'+i
+  select.selectedIndex=states[key]||0
+  select.onchange=()=>{states[key]=select.selectedIndex;render()}
+  label.append(select);$('checks').append(label)
+ })
+ render()
+}
+function add(){
+ const row=$('card').content.firstElementChild.cloneNode(true)
+ row.querySelector('button').onclick=()=>{
+  if([...row.querySelectorAll('input,textarea')].some(el=>el.value)&&!confirm('Remover este acontecimento do resumo?'))return
+  row.remove();render()
+ }
+ $('events').append(row);render();return row
+}
+function line(id,text){
+ const li=document.createElement('li');li.textContent=text;$(id).append(li)
+}
+function render(){
+ $('subject').textContent=$('topic').selectedOptions[0].text
+ for(const id of ['timeline','pending','ready'])$(id).replaceChildren()
+ const events=[]
+ document.querySelectorAll('fieldset').forEach((row,i)=>{
+  row.querySelector('legend').textContent='Fato '+(i+1)
+  const [date,desc,ref]=[...row.querySelectorAll('input,textarea')].map(el=>el.value.trim())
+  if(date||desc||ref)events.push({date,desc,ref})
+ })
+ events.sort((a,b)=>(a.date||'z').localeCompare(b.date||'z'))
+ for(const {date,desc,ref} of events)line('timeline',(date?date.split('-').reverse().join('/'):'Sem data')+' — '+(desc||'Descrição pendente')+(ref?'\nReferência: '+ref:''))
+ if(!events.length)line('timeline','Nenhum fato registrado.')
+ lists[topic()].forEach((item,i)=>{
+  const status=states[topic()+'-'+i]||0
+  if(status!==2)line(status?'ready':'pending',item)
+ })
+ const r=$('ready').childElementCount,p=$('pending').childElementCount
+ $('progress').textContent='Documentos reunidos: '+r+' de '+(r+p)+' · Pendentes: '+p
+ if(!r)line('ready','Nenhum item marcado como reunido.')
+ if(!p)line('pending','Nenhum item pendente nesta lista.')
+}
+$('events').oninput=render
+$('topic').onchange=checks
+$('add').onclick=()=>add().querySelector('input').focus()
+$('print').onclick=()=>{for(const el of document.querySelectorAll('input[type=date]'))if(!el.reportValidity())return;render();window.print()}
+$('clear').onclick=()=>{if(confirm('Apagar todos os fatos e marcações de todas as categorias?')){states={};$('events').replaceChildren();$('topic').selectedIndex=0;checks();add();$('topic').focus()}}
+$('topic').selectedIndex=0;checks();add()
+</script></html>
