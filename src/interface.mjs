@@ -35,7 +35,11 @@ export function createInterface({ base, latest, editions, metrics }) {
   function navigation(section, expanded = false) {
     const counts = { "Edições": editions.length, "Jurisprudência": metrics.decisions, "Teses": metrics.theses, "Fundamentos": metrics.foundations };
     const items = [...links];
-    if (expanded) items.splice(1, 0, ["Na prática", home + "#na-pratica"]);
+    if (expanded) items.splice(1, 0,
+      ["Para consumidores", home + "#consumidor"], ["Para advogados", home + "#advocacia"],
+      ["Na prática", home + "#na-pratica"], ["Ferramentas", home + "ferramentas/"],
+      ["Litigante Explica", home + "explica/"], ["Litigante Radar", home + "radar/"],
+      ["Litigante Alerta", home + "alerta/"]);
     return items.map(([label, href]) => `<a class="lt-nav-item" href="${html(href)}"${section === label ? ' aria-current="page"' : ""}>${html(label)}${expanded && counts[label] != null ? `<small>${counts[label]}</small>` : ""}</a>`).join("");
   }
 
@@ -49,8 +53,8 @@ export function createInterface({ base, latest, editions, metrics }) {
 <link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg?v=aspas">
 <link rel="preload" href="${assets}/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${assets}/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${html(home)}assets/style.css?v=imprensa-3">
-<script defer src="${assets}/site.js"></script></head>
+<link rel="stylesheet" href="${html(home)}assets/style.css?v=capa-4">
+<script defer src="${assets}/site.js?v=capa-4"></script></head>
 <body id="inicio">
 <a class="lt-skip" href="#conteudo">Ir para o conteúdo</a>
 <header class="lt-top">

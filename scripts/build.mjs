@@ -546,24 +546,46 @@ const cards = editions.map((edition) => `<article class="edition-card" data-cate
   <div><div class="edition-meta"><span class="lt-compact-number">Nº ${escapeHtml(edition.numero)} · </span>${dateLabel(edition.data)} · ${escapeHtml(edition.categoria)}</div><h3>${escapeHtml(edition.titulo)}</h3><p>${escapeHtml(edition.resumo)}</p></div>
   <a class="edition-link" href="${BASE}/edicoes/${edition.slug}/" aria-label="Ler ${escapeHtml(edition.titulo)}">${icon("arrow-up-right")}</a></article>`).join("\n");
 
+const readerLinks = [
+  ["pix", "shield-alert", "Caí em um golpe no Pix", "Conteste a transação e confira o prazo do MED."],
+  ["alerta", "compass", "Recebi uma mensagem suspeita", "Reconheça sinais de fraude e avise outras pessoas."],
+  ["diagnostico", "search", "Não reconheço um desconto do INSS", "Identifique os códigos de reserva e desconto no extrato."],
+  ["calculadora", "layout-dashboard", "Pago o cartão e a dívida continua", "Some os pagamentos e simule o saldo do cartão consignado."],
+  ["comparador", "scale", "Quero comparar os juros", "Consulte a média do Banco Central para o mês do contrato."],
+  ["radar", "landmark", "Quero reclamar do meu banco", "Consulte os indicadores e os canais de atendimento."],
+  ["provas", "file-check-2", "Preciso organizar meus documentos", "Reúna datas, protocolos e pendências em um resumo em PDF."],
+  ["explica", "layers", "Tenho outra dúvida bancária", "Explore os guias sobre empréstimos, benefícios e Pix."],
+];
+
 const home = shell({
   title: "Litigante — Direito Bancário no Radar",
   description: "Informação jurídica clara sobre direitos, decisões e mudanças que afetam a vida real, com atenção a Direito Bancário e RMC/RCC.",
   content: `<main class="lt-home">
+    <nav class="lt-routes" aria-label="Acesso por público">
+      <a href="#consumidor">${icon("compass",21)}<span>Para consumidores</span>${icon("chevron-down",16)}</a>
+      <a href="#advocacia">${icon("scale",21)}<span>Para advogados</span>${icon("chevron-down",16)}</a>
+      <a href="${BASE}/pix/">Golpe no Pix? Veja como agir ${icon("arrow-up-right",16)}</a>
+    </nav>
     ${cover(extractNews(latest.body))}
-    <section class="lt-paper about" id="alerta"><p class="signal">Litigante Alerta</p><h2><a href="${BASE}/alerta/">Recebeu uma mensagem suspeita? ${icon("arrow-up-right",22)}</a></h2><p>Reconheça oito golpes, confira como agir e compartilhe alertas com a família.</p></section>
-    <section class="lt-paper about" id="radar"><p class="signal">Litigante Radar</p><h2><a href="${BASE}/radar/">Como está o índice de reclamações do seu banco? ${icon("arrow-up-right",22)}</a></h2><p>Consulte 17 grupos financeiros, o histórico trimestral e os canais de atendimento.</p></section>
-    <section class="lt-paper about" id="explica"><p class="signal">Litigante Explica</p><h2><a href="${BASE}/explica/">Dúvidas sobre INSS, juros ou Pix? ${icon("arrow-up-right",22)}</a></h2><p>Consulte 15 guias com exemplos e documentos para conferir.</p></section>
-    <section class="lt-paper about" id="diagnostico">
-      <p class="signal"><a href="${BASE}/ferramentas/">Central de ferramentas ↗</a></p>
-      <p><a href="${BASE}/provas/"><strong>Organizar fatos e documentos em PDF ↗</strong></a></p>
-      <h2><a href="${BASE}/diagnostico/">É desconto ou reserva de margem? ${icon("arrow-up-right", 22)}</a></h2>
-      <p>Confira os códigos 217, 322, 268 e 383 do extrato do benefício e veja quais documentos reunir. Sem cadastro ou envio de dados.</p>
-      <p><a href="${BASE}/calculadora/"><strong>Calcular pagamentos e simular o saldo do cartão consignado ↗</strong></a></p>
-      <p><a href="${BASE}/comparador/"><strong>Comparar juros de empréstimos e veículos com a média do Banco Central ↗</strong></a></p>
+    <section id="consumidor" aria-labelledby="consumer-heading">
+      <div class="lt-section-head">
+        <div><p class="signal">Para consumidores</p><h2 id="consumer-heading">O que aconteceu?</h2></div>
+        <a href="${BASE}/ferramentas/">Central de ferramentas ${icon("arrow-up-right",17)}</a>
+      </div>
+      <div class="lt-situations">${readerLinks.map(([slug,glyph,title,detail]) => `<a id="${slug}" href="${BASE}/${slug}/">
+        ${icon(glyph,23)}<span><strong>${escapeHtml(title)}</strong><span>${escapeHtml(detail)}</span></span>${icon("arrow-up-right",18)}</a>`).join("")}</div>
     </section>
-    <section class="lt-paper about" id="pix"><p class="signal">Segurança bancária</p><h2><a href="${BASE}/pix/">Golpe no Pix. O que fazer agora? ${icon("arrow-up-right",22)}</a></h2><p>Veja como contestar a transferência, pedir o MED e guardar provas.</p></section>
-    ${renderApplication(latest)}
+    <section id="advocacia" aria-labelledby="legal-heading">
+      <div class="lt-section-head">
+        <div><p class="signal">Para advogados</p><h2 id="legal-heading">Pesquisa e prática jurídica</h2></div>
+        <nav aria-label="Pesquisa jurídica">
+          <a href="${BASE}/jurisprudencia/">Jurisprudência ${icon("arrow-up-right",15)}</a>
+          <a href="${BASE}/teses/">Teses ${icon("arrow-up-right",15)}</a>
+          <a href="${BASE}/fundamentos/">Fundamentos ${icon("arrow-up-right",15)}</a>
+        </nav>
+      </div>
+      ${renderApplication(latest)}
+    </section>
     <section class="lt-paper archive" id="edicoes">
       <div class="lt-row-title"><span>${icon("archive")}</span><h2>Arquivo de edições</h2><small id="archive-count" aria-live="polite">${editions.length} edições</small></div>
       <div class="lt-filters">
@@ -571,8 +593,9 @@ const home = shell({
         <label>${icon("sliders-horizontal",17)}<select id="category" aria-label="Categoria"><option value="">Todas as categorias</option>${categories.map((category) => `<option>${escapeHtml(category)}</option>`).join("")}</select></label>
       </div>
       <div id="edition-list">${cards}</div><p id="empty" hidden>Nenhuma edição encontrada.</p>
+      <button type="button" id="more-editions" class="lt-btn" aria-controls="edition-list" hidden>Mostrar mais edições</button>
     </section>
-    <section class="lt-paper about" id="sobre"><p class="signal">Sobre o Litigante</p><h2>Direito em perspectiva para a vida real.</h2><p>Litigante traduz decisões, notícias e mudanças jurídicas em informação clara, contextualizada e útil para a vida real. Atenção especial às relações bancárias, aos consignados e a RMC/RCC.</p></section></main>`,
+    <section class="lt-paper about" id="sobre"><p class="signal">Sobre o Litigante</p><h2>Quem escreve o Litigante</h2><p>Alexandre Oliveira, advogado inscrito na OAB/MA sob o nº 32.892, reúne aqui notícias, decisões e ferramentas para entender as relações entre bancos e consumidores.</p><p class="lt-profile-links"><a href="${BASE}/explica/">Guias do consumidor</a> · <a href="https://alexandreoliveiraadv.com.br/?utm_source=litigante&amp;utm_medium=referral&amp;utm_campaign=capa" rel="noreferrer">Site do escritório ${icon("arrow-up-right",16)}</a></p></section></main>`,
 });
 const SITE_URL = "https://oalexandreoliveira.github.io/predator-news";
 const toolAlert = precedentAlert.ativo

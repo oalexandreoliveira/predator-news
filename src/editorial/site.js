@@ -31,22 +31,38 @@
   if (search) {
     const category = one("#category");
     const cards = all(".edition-card");
+    const more = one("#more-editions");
+    const pageSize = 6;
+    let limit = pageSize;
     function apply() {
       const term = search.value.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
         .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       let count = 0;
       cards.forEach((card) => {
-        card.hidden = Boolean((category.value && card.dataset.category !== category.value)
+        const excluded = Boolean((category.value && card.dataset.category !== category.value)
           || (term && !card.dataset.search.includes(term)));
-        if (!card.hidden) count++;
+        card.hidden = excluded || (more && count >= limit);
+        if (!excluded) count++;
       });
-      one("#archive-count").textContent = count === 1 ? "1 edição" : count + " edições";
+      if (more) {
+        more.hidden = count <= limit;
+        more.textContent = "Mostrar mais edições (" + Math.max(0, count - limit) + " restantes)";
+      }
+      one("#archive-count").textContent = more && limit < count ? limit + " de " + count + " edições" : count === 1 ? "1 edição" : count + " edições";
       one("#empty").hidden = count !== 0;
     }
-    search.addEventListener("input", apply);
-    category.addEventListener("change", apply);
+    const reset = () => { limit = pageSize; apply(); };
+    search.addEventListener("input", reset);
+    category.addEventListener("change", reset);
+    more?.addEventListener("click", () => {
+      const next = cards.filter(card => !card.hidden).length;
+      limit += pageSize;
+      apply();
+      cards.filter(card => !card.hidden)[next]?.querySelector("a")?.focus();
+    });
+    apply();
     window.addEventListener("pageshow", apply);
-    const sections = ["edicao-atual", "na-pratica", "edicoes", "sobre"].map(id => document.getElementById(id));
+    const sections = ["edicao-atual", "consumidor", "advocacia", "na-pratica", "edicoes", "sobre"].map(id => document.getElementById(id)).filter(Boolean);
     const navigation = all(".lt-nav-item").filter(a => a.hash);
     function markCurrent() {
       const current = (scrollY + innerHeight >= document.documentElement.scrollHeight - 4)

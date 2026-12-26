@@ -371,3 +371,40 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
   h1,h2,h3,.edition-news-head{break-after:avoid}
   .legal-card,.entity-card,.editorial-statement,.decision-review-notice{break-inside:avoid}
 }
+
+/* Capa e navegação por público */
+.lt-home{padding-top:0}
+.lt-routes,.lt-routes a,.lt-section-head,.lt-section-head nav{display:flex;align-items:center}
+.lt-routes{border-bottom:1px solid var(--rule);gap:clamp(20px,3vw,44px)}
+.lt-routes a{min-height:54px;gap:9px;font-weight:600}
+.lt-routes a:first-child svg:first-child,.lt-routes a:nth-child(2) svg:first-child,.lt-routes a:last-child,.lt-section-head a,.lt-profile-links a{color:var(--signal)}
+.lt-routes a:last-child{margin-left:auto}
+.lt-routes a:hover span,.lt-section-head a:hover,.lt-profile-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.lt-section-head{justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:22px}
+.lt-section-head h2{font-size:clamp(34px,3.6vw,52px);margin-top:8px;line-height:1.04}
+.lt-section-head nav{flex-wrap:wrap;gap:10px 22px}
+.lt-section-head a{font-weight:600}
+.lt-situations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap)}
+.lt-situations a{display:grid;grid-template-columns:23px minmax(0,1fr) 18px;align-items:start;gap:15px;padding:22px 0;border-top:1px solid var(--rule)}
+.lt-situations a svg:first-child{color:var(--signal)}
+.lt-situations strong{display:block;font:560 clamp(22px,1.9vw,28px)/1.13 var(--serif);letter-spacing:-.022em}
+.lt-situations span span{display:block;color:var(--muted);font-size:16px;line-height:1.35;margin-top:6px}
+#advocacia{border-top:1px solid var(--ink);padding-top:var(--gap)}
+#advocacia .lt-notes{margin-top:var(--gap)}
+#more-editions{display:flex;margin:24px auto 0}
+.lt-profile-links{margin-top:14px}
+@media(max-width:800px){
+ .lt-situations{grid-template-columns:1fr}
+ .lt-situations a{gap:12px;padding:17px 0}
+ .lt-routes{display:grid;grid-template-columns:1fr 1fr;gap:0;font-size:16px}
+ .lt-routes a{min-height:45px;justify-content:center;gap:5px}
+ .lt-routes a:last-child{grid-column:1/-1;margin:0;border-top:1px solid var(--rule);min-height:38px}
+ .lt-section-head nav{gap:8px 15px;font-size:16px}
+}
+@media(max-width:490px){
+ .lt-routes a:not(:last-child) svg:first-child{display:none}
+ .lt-routes a{font-size:15px;gap:2px}
+ .lt-routes a:first-child{justify-content:start}
+ .lt-routes a:nth-child(2){justify-content:end}
+}
+@media(max-width:355px){.lt-routes svg{display:none}}
