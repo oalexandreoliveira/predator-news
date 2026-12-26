@@ -1,3 +1,4 @@
+import { buildAlerta } from "./alerta.mjs";
 import { buildRadar } from "./radar.mjs";
 import { buildExplica } from "./explica.mjs";
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
@@ -550,6 +551,7 @@ const home = shell({
   description: "Informação jurídica clara sobre direitos, decisões e mudanças que afetam a vida real, com atenção a Direito Bancário e RMC/RCC.",
   content: `<main class="lt-home">
     ${cover(extractNews(latest.body))}
+    <section class="lt-paper about" id="alerta"><p class="signal">Litigante Alerta</p><h2><a href="${BASE}/alerta/">Recebeu uma mensagem suspeita? ${icon("arrow-up-right",22)}</a></h2><p>Reconheça oito golpes, confira como agir e compartilhe alertas com a família.</p></section>
     <section class="lt-paper about" id="radar"><p class="signal">Litigante Radar</p><h2><a href="${BASE}/radar/">Como está o índice de reclamações do seu banco? ${icon("arrow-up-right",22)}</a></h2><p>Consulte 17 grupos financeiros, o histórico trimestral e os canais de atendimento.</p></section>
     <section class="lt-paper about" id="explica"><p class="signal">Litigante Explica</p><h2><a href="${BASE}/explica/">Dúvidas sobre INSS, juros ou Pix? ${icon("arrow-up-right",22)}</a></h2><p>Consulte 15 guias com exemplos e documentos para conferir.</p></section>
     <section class="lt-paper about" id="diagnostico">
@@ -584,6 +586,7 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
     html = html.replace("<footer>", '<footer><a href="../ferramentas/">Central de ferramentas ↗</a> ');
   }
   html = html.replace("<footer>", '<footer><a href="../explica/">Litigante Explica ↗</a> ');
+  if (tool === "pix" || tool === "ferramentas") html = html.replace("<footer>", '<footer><a href="../alerta/">Alertas de golpes ↗</a> ');
   html = html.replace("<!--tema-1414-->", toolAlert);
   const pageTitle = html.match(/<title>([^<]+)<\/title>/)[1];
   const pageDescription = html.match(/<meta name="description" content="([^"]+)">/)[1];
@@ -592,6 +595,7 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Litigante"><meta property="og:title" content="${pageTitle}"><meta property="og:description" content="${pageDescription}"><meta property="og:url" content="${SITE_URL}/${tool}/"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">`);
   await writeFile(join(directory, "index.html"), html);
 }
+await buildAlerta({ DIST, BASE, SITE_URL, escapeHtml });
 await buildRadar({ DIST, BASE, SITE_URL, decisions, editions, extractNews, escapeHtml });
 await buildExplica({ DIST, BASE, SITE_URL, toolAlert, thesisLabels, escapeHtml });
 await writeFile(join(DIST, "index.html"), home);
