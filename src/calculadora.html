@@ -18,8 +18,8 @@ nav,footer{margin:20px 0}output[hidden]{display:none}output{display:block;backgr
 #result{margin-top:20px}#chart{width:100%;height:150px;display:block;background:#f8f5ed}
 .scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px;border-bottom:1px solid #ddd6c9;white-space:nowrap}th:first-child,td:first-child{text-align:left}
 footer{font-size:15px;border-top:1px solid #cecac0;padding:18px 0}#warning{color:#922612;font-weight:bold}
-@media(max-width:800px){.grid,.metrics{grid-template-columns:1fr}.fields{gap:12px}label{display:flex;flex-direction:column;justify-content:space-between}main{padding:20px 0}td,th{font-size:14px}}
-@media print{button,nav,header a+a,#chart{display:none}.grid{display:block}section{border:none;padding:6px}h1{font-size:29px}.scroll{overflow:visible}td,th{font-size:12px;padding:4px}tr{break-inside:avoid}}
+@media(max-width:800px){.grid,.metrics{grid-template-columns:1fr}.fields{gap:12px}label{display:flex;flex-direction:column;justify-content:space-between}main{padding:20px 0}td,th{font-size:13px;padding:8px 3px}}
+@media print{::placeholder{color:transparent}section:has(#paid[hidden]):has(#groups>div:first-child input:placeholder-shown){display:none}button,nav,header a+a,#chart{display:none}.grid{display:block}section{border:none;padding:6px}h1{font-size:29px}.scroll{overflow:visible}td,th{font-size:12px;padding:4px}tr{break-inside:avoid}}
 </style>
 <header><a href="../">Litigante</a><a href="../diagnostico/">Entenda seu extrato ↗</a></header>
 <main><small>Cartão consignado · RMC e RCC</small>
@@ -44,7 +44,9 @@ footer{font-size:15px;border-top:1px solid #cecac0;padding:18px 0}#warning{color
 <div class="line"><span>Saldo inicial</span><span id="end"></span></div>
 <nav><h2>Mês a mês</h2><button onclick="window.print()">Imprimir ou salvar PDF</button></nav>
 <div class="scroll" tabindex="0"><table><thead><tr><th>Mês</th><th>Juros</th><th>Pagamento</th><th>Saldo final</th></tr></thead><tbody></tbody></table></div></section>
-<p>Seu contrato é de empréstimo ou financiamento de veículo? <a href="../comparador/">Compare os juros com a média do Banco Central</a>.</p></main><footer>Alexandre Oliveira · Litigante · Simulação educativa. Confira os encargos e o saldo com a instituição financeira. <a href="https://www.bcb.gov.br/meubc/faqs/s/cartao">Banco Central · Cartão de crédito</a></footer>
+<p>Seu contrato é de empréstimo ou financiamento de veículo? <a href="../comparador/">Compare os juros com a média do Banco Central</a>.</p>
+<!--tema-1414-->
+</main><footer>Alexandre Oliveira · Litigante · Simulação educativa. Confira os encargos e o saldo com a instituição financeira. <a href="https://www.bcb.gov.br/meubc/faqs/s/cartao">Banco Central · Cartão de crédito</a></footer>
 <script>
 const $=id=>document.getElementById(id)
 const money=c=> (c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})
@@ -80,6 +82,18 @@ $('past').onsubmit=e=>{
  total+=v*n}
  $('paid').innerHTML='Total já pago<strong>'+money(total)+'</strong>';$('paid').hidden=false
 }
+// Valores em centavos e taxa em centésimos de ponto percentual.
+function simulate(initial,rate,monthly,months){
+ let balance=initial,interest=0,paid=0
+ const rows=[]
+ for(let m=1;m<=months&&balance;m++){
+  const fee=Math.floor((balance*rate+5000)/10000)
+  if(balance+fee>90000000000)return null
+  const pay=Math.min(balance+fee,monthly)
+  balance+=fee-pay;interest+=fee;paid+=pay;rows.push([m,fee,pay,balance])
+ }
+ return {balance,interest,paid,rows}
+}
 const inputs=['balance','rate','payment','extra'].map($)
 inputs.forEach(el=>setup(el))
 $('future').oninput=$('future').onreset=()=>{$('result').hidden=true;inputs.forEach(el=>el.setCustomValidity(''))}
@@ -88,14 +102,10 @@ $('future').onsubmit=e=>{
  e.preventDefault()
  const vals=inputs.map(el=>value(el));if(vals.includes(null))return
  const [initial,rate,disc,extra]=vals
- let balance=initial,interest=0,paid=0,rows='',points=[balance]
- for(let m=1;m<=Number($('months').value)&&balance;m++){
- const fee=Math.floor((balance*rate+5000)/10000)
- if(balance+fee>90000000000){alert('O saldo projetado excede o limite desta ferramenta. Reduza o período ou confira a taxa.');return}
- const pay=Math.min(balance+fee,disc+extra)
- balance+=fee-pay;interest+=fee;paid+=pay;points.push(balance)
- rows+='<tr><td>'+m+'</td><td>'+money(fee)+'</td><td>'+money(pay)+'</td><td>'+money(balance)+'</td></tr>'
- }
+ const sim=simulate(initial,rate,disc+extra,Number($('months').value))
+ if(!sim){alert('O saldo projetado excede o limite desta ferramenta. Reduza o período ou confira a taxa.');return}
+ const {balance,interest,paid}=sim,points=[initial,...sim.rows.map(r=>r[3])]
+ const rows=sim.rows.map(([m,...v])=>'<tr><td>'+m+'</td>'+v.map(x=>'<td>'+money(x)+'</td>').join('')+'</tr>').join('')
  const n=points.length-1
  $('headline').textContent=balance?'Saldo após '+n+(n===1?' mês':' meses'):'Saldo zerado no mês '+n
  $('metrics').innerHTML=['Saldo final','Juros acumulados','Pagamentos projetados'].map((name,i)=>'<div>'+name+'<strong>'+money([balance,interest,paid][i])+'</strong></div>').join('')

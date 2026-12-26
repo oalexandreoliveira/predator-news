@@ -568,6 +568,10 @@ const home = shell({
     </section>
     <section class="lt-paper about" id="sobre"><p class="signal">Sobre o Litigante</p><h2>Direito em perspectiva para a vida real.</h2><p>Litigante traduz decisões, notícias e mudanças jurídicas em informação clara, contextualizada e útil para a vida real. Atenção especial às relações bancárias, aos consignados e a RMC/RCC.</p></section></main>`,
 });
+const SITE_URL = "https://oalexandreoliveira.github.io/predator-news";
+const toolAlert = precedentAlert.ativo
+  ? `<div class="precedent-notice" style="background:#f2e6db;border-left:4px solid #aa3018;padding:18px;margin:24px 0;font-size:16px"><b>${escapeHtml(precedentAlert.titulo)}</b><p style="margin:8px 0">${escapeHtml(precedentAlert.texto_ferramentas)}</p><p style="margin:0">Situação conferida em ${escapeHtml(displayDate(precedentAlert.conferido_em))}. <a href="${escapeHtml(precedentAlert.fonte)}" target="_blank" rel="noopener">Consultar o tema no STJ</a></p></div>`
+  : "";
 for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas", "ferramentas"]) {
   const directory = join(DIST, tool);
   await mkdir(directory, { recursive: true });
@@ -575,6 +579,12 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
   if (!["provas", "ferramentas"].includes(tool)) {
     html = html.replace("<footer>", '<footer><a href="../ferramentas/">Central de ferramentas ↗</a> ');
   }
+  html = html.replace("<!--tema-1414-->", toolAlert);
+  const pageTitle = html.match(/<title>([^<]+)<\/title>/)[1];
+  const pageDescription = html.match(/<meta name="description" content="([^"]+)">/)[1];
+  html = html.replace("</title>", `</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg?v=aspas"><link rel="canonical" href="${SITE_URL}/${tool}/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Litigante"><meta property="og:title" content="${pageTitle}"><meta property="og:description" content="${pageDescription}"><meta property="og:url" content="${SITE_URL}/${tool}/"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">`);
   await writeFile(join(directory, "index.html"), html);
 }
 await writeFile(join(DIST, "index.html"), home);

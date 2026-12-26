@@ -113,5 +113,8 @@ $('topic').onchange=checks
 $('add').onclick=()=>add().querySelector('input').focus()
 $('print').onclick=()=>{for(const el of document.querySelectorAll('input[type=date]'))if(!el.reportValidity())return;render();window.print()}
 $('clear').onclick=()=>{if(confirm('Apagar todos os fatos e marcações de todas as categorias?')){states={};$('events').replaceChildren();$('topic').selectedIndex=0;checks();add();$('topic').focus()}}
+// Pede confirmação antes de sair com dados preenchidos. Nada é gravado no aparelho.
+const filled=()=>Object.values(states).some(Boolean)||[...document.querySelectorAll('#events input,#events textarea')].some(el=>el.value)
+window.addEventListener('beforeunload',e=>{if(filled()){e.preventDefault();e.returnValue=''}})
 $('topic').selectedIndex=0;checks();add()
 </script></html>

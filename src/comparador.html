@@ -16,7 +16,7 @@ button{background:#aa3018;color:white;cursor:pointer;margin:16px 0 0}button:hove
 button[type=button]{background:none;color:#942a16;border:0;text-decoration:underline;margin:0}
 h2{font-size:31px;margin:12px 0}strong{font-size:24px}.bar{background:#eeeae0;margin:8px 0 24px}.bar div{height:14px;background:#aa3018}
 #benchmark{background:#215642}aside{background:#eeeae0;padding:16px;margin-top:22px}footer{border-top:1px solid #cecac0;padding:20px 0;font-size:15px}
-#scope,aside,#note{font-size:16px}#scope{margin:6px 0}#source{overflow-wrap:anywhere}
+#scope,aside,#note{font-size:16px}#check{background:#f2e6db;border-left:4px solid #aa3018;padding:12px;font-weight:600}#scope{margin:6px 0}#source{overflow-wrap:anywhere}
 @media(max-width:780px){.grid{grid-template-columns:1fr}header a+a{font-size:15px}main{padding:18px 0}}
 @media print{body{font-size:13px}h2{font-size:22px}aside,.grid,p,label,footer{margin:5px 0;padding:4px}button,header a+a{display:none}main{padding:0}h1{font-size:34px}.grid{display:block}section{padding:10px}input,select{padding:3px}.bar{print-color-adjust:exact}}
 </style>
@@ -36,7 +36,7 @@ h2{font-size:31px;margin:12px 0}strong{font-size:24px}.bar{background:#eeeae0;ma
 <div id="intro"><h2>Compare créditos da mesma modalidade</h2>
 <p>A média do Banco Central considera novas operações, com peso maior para contratos de maior valor. O prazo, as garantias e o perfil do cliente podem influenciar a taxa individual.</p>
 <aside>Se o seu contrato é de <b>cartão consignado (RMC ou RCC)</b>, a série de empréstimo consignado não se aplica. <a href="../calculadora/">Simule o saldo do cartão</a>.</aside></div>
-<div id="result" hidden tabindex="-1" aria-live="polite"><h2 id="headline"></h2><p id="caption"></p>
+<div id="result" hidden tabindex="-1" aria-live="polite"><h2 id="headline"></h2><p id="caption"></p><p id="check" hidden>Esta taxa é pelo menos o triplo da média. Confira no contrato se ela é mesmo mensal, e não anual ou o CET.</p>
 <div class="line">Seu contrato<strong id="actual"></strong></div><div class="bar"><div id="userbar"></div></div>
 <div class="line">Média do Banco Central<strong id="avg"></strong></div><div class="bar"><div id="benchmark"></div></div>
 <p id="diff"></p><a id="source"></a><aside>A média é uma referência estatística. A diferença, por si só, não demonstra irregularidade nem indica valor a devolver. Confira modalidade, prazo e garantias antes de tirar conclusões.</aside>
@@ -70,6 +70,7 @@ $('form').onsubmit=e=>{
  $('caption').textContent=$('kind').selectedOptions[0].text+' · '+month(i)
  $('actual').textContent=fmt(a/10000)+'% a.m.'
  $('avg').textContent=fmt(b/10000)+'% a.m.'
+ $('check').hidden=a<3*b
  $('userbar').style.width=100*a/Math.max(a,b)+'%'
  $('benchmark').style.width=100*b/Math.max(a,b)+'%'
  $('diff').textContent='Diferença em pontos percentuais (p.p.) = taxa do contrato menos a média mensal. As barras começam em zero.'

@@ -25,7 +25,7 @@ footer,details,.note{font-size:15px}footer,details{border-top:1px solid #cecac0;
 <main><small>Segurança bancária</small><h1>Golpe no Pix. <em>E agora?</em></h1>
 <aside><b>Se houve fraude, avise seu banco agora.</b><p>Em um aparelho seguro, abra a transação no aplicativo oficial e procure a opção de contestar o Pix. Se não conseguir, use o telefone oficial do banco. Não espere pelo boletim de ocorrência nem pelo fim deste guia.</p><p>Se alguém tiver acesso à sua conta, peça o bloqueio imediato. Não forneça senhas ou códigos.</p></aside>
 <div class="grid"><form id="guide"><section><small>01 / Sua situação</small><h2>O que aconteceu?</h2>
-<select id="kind" aria-label="O que aconteceu?"><option value="scam">Fiz um Pix por causa de um golpe</option><option value="unknown">Não reconheço o Pix que saiu</option><option value="mistake">Enviei ao destinatário errado</option><option value="trade">Tenho um desacordo com a loja</option><option value="return">Pediram que eu devolvesse um Pix</option></select>
+<select id="kind" aria-label="O que aconteceu?"><option value="scam">Fiz um Pix por causa de um golpe</option><option value="unknown">Não reconheço o Pix que saiu</option><option value="mistake">Enviei ao destinatário errado</option><option value="trade">Tenho um desacordo com a loja</option><option value="return">Pediram que eu devolvesse um Pix</option><option value="refunded">Recebi um Pix e o valor foi bloqueado ou devolvido</option></select>
 <div id="fraud"><b>Quando o Pix saiu da conta?</b>
 <select id="when" aria-label="Quando o Pix saiu da conta?"><option value="unsure">Ainda não conferi a data</option><option value="now">Hoje</option><option value="within">Há 1 a 79 dias</option><option value="last">Há 80 dias</option><option value="late">Há mais de 80 dias</option></select>
 <b>Já pediu a devolução pelo MED?</b>
@@ -33,9 +33,10 @@ footer,details,.note{font-size:15px}footer,details{border-top:1px solid #cecac0;
 <button>Ver meus próximos passos ↓</button>
 <p class="note">O guia não envia pedidos ao banco. As respostas e marcações ficam só nesta página. Salve o resultado antes de sair ou alterar uma resposta.</p></section></form>
 <section id="answer" tabindex="-1" aria-live="polite"></section></div>
-<details><summary>O que é o MED e qual é o prazo?</summary><p>O Mecanismo Especial de Devolução é um procedimento do Pix para casos como golpe ou fraude. Solicite ao seu banco em até 80 dias da transação. A devolução depende da análise e dos recursos disponíveis. Pode ser parcial ou não acontecer.</p><p>Erro ao digitar uma chave e mero desacordo comercial não são fraude. Se houver indícios de loja falsa, informe o banco imediatamente.</p></details>
+<details><summary>O que é o MED e qual é o prazo?</summary><p>O Mecanismo Especial de Devolução é um procedimento do Pix para casos como golpe ou fraude. Solicite ao seu banco em até 80 dias da transação. A devolução depende da análise e dos recursos disponíveis. Pode ser parcial ou não acontecer.</p><p>O banco de quem recebeu tem até 7 dias corridos para analisar a suspeita de fraude. Terminada a análise, o banco de quem pagou tem até 72 horas para iniciar a devolução. O dinheiro só volta se a fraude for aceita e houver saldo. O pedido pode seguir para outras contas por onde o dinheiro passou.</p><p>Quem recebeu um Pix legítimo e teve o valor devolvido por suspeita de fraude também pode contestar, em até 80 dias contados da devolução.</p><p>Erro ao digitar uma chave e mero desacordo comercial não são fraude. Se houver indícios de loja falsa, informe o banco imediatamente.</p></details>
 </main><footer>Alexandre Oliveira · Litigante · Guia informativo revisado em 26/12/2026<br>
 <a href="https://bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med">Banco Central · MED</a>
+<a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/Guia_MED-versao4-4.pdf">Banco Central · Guia do MED 4.4 (prazos)</a>
 <a href="https://bcb.gov.br/meubc/faqs/p/vitima-fez-um-pix-e-caiu-em-um-golpe">Banco Central · Golpes e erros no Pix</a>
 <a href="https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora/cai-no-golpe-do-falso-pix">Ministério da Justiça · Provas e ocorrência</a></footer>
 <script>
@@ -45,16 +46,16 @@ function reset(){
  $('fraud').hidden=!['scam','unknown'].includes($('kind').value)
  $('answer').innerHTML=intro
 }
-reset()
-$('guide').onchange=reset
-$('guide').onsubmit=e=>{
- e.preventDefault()
- const k=$('kind').value,w=$('when').value,s=$('status').value
+function plan(k,w,s){
  let title,info,tasks
  if(k==='return'){
  title='Confira o extrato antes de devolver'
  info='Um comprovante recebido por mensagem pode ser falso. Não faça um novo Pix para uma chave indicada por quem entrou em contato.'
  tasks=['Abrir o aplicativo oficial e verificar se o crédito realmente entrou. Se não entrou, não enviar dinheiro.','Se o crédito indevido for confirmado, usar a função Devolver da própria transação, conferindo o valor. Em dúvida, consultar o banco antes.','Guardar o extrato e as mensagens. Se já enviou dinheiro sob engano, avisar o banco e seguir o roteiro de golpe para o Pix enviado.']
+ }else if(k==='refunded'){
+ title='Conteste a devolução no seu banco'
+ info='Se o Pix era legítimo e o valor foi devolvido por suspeita de fraude, você pode contestar em até 80 dias contados da devolução, e não do Pix original. O resultado depende da análise.'
+ tasks=['Conferir no aplicativo oficial se o valor está só bloqueado ou se já foi devolvido, e anotar a data.','Se estiver bloqueado, pedir ao seu banco o motivo e entregar logo as provas de que o recebimento foi legítimo.','Se já foi devolvido, pedir ao seu banco a contestação da devolução por fraude e guardar o protocolo.','Reunir pedido, nota fiscal, comprovante de entrega ou do serviço e conversas com quem pagou.','Se o banco não resolver, levar o protocolo à ouvidoria e avaliar reclamação no Banco Central ou no Procon.']
  }else if(k==='mistake'){
  title='Peça ajuda ao banco de origem'
  info='O MED não cobre o envio por engano a uma chave errada. A transferência concluída não pode ser cancelada unilateralmente.'
@@ -69,10 +70,17 @@ $('guide').onsubmit=e=>{
  info=(late?'Pela data indicada, o prazo de 80 dias para um novo pedido pelo MED já passou. Isso não encerra um pedido feito no prazo.':w==='unsure'?'Confira a data no comprovante sem adiar o contato. O prazo para solicitar o MED é de até 80 dias da transação.':'O pedido pelo MED pode ser feito em até 80 dias da transação. Esse prazo é para solicitar, não para receber.')+' A recuperação depende da análise e do saldo disponível.'
  tasks=[]
  if(k==='unknown')tasks.push('Pedir bloqueio de acessos suspeitos pelo canal oficial e trocar as senhas em aparelho seguro. Conferir outras movimentações.')
- tasks.push({no:late?'Comunicar a fraude ao banco, confirmar se já existe protocolo e pedir avaliação das outras medidas disponíveis.':'No aplicativo oficial ou pelo canal do banco, contestar cada Pix e solicitar o MED. Confirmar a abertura e guardar o protocolo.',open:'Consultar o andamento no banco, anotar o protocolo e conferir se faltam documentos e qual a previsão de resposta.',denied:'Solicitar a justificativa por escrito e reunir o protocolo original. Se houver falha, levar a documentação à ouvidoria do banco.',partial:'Conferir o valor creditado, guardar o extrato e perguntar ao banco se o monitoramento do saldo restante continua ativo.'}[s])
+ tasks.push({no:late?'Comunicar a fraude ao banco, confirmar se já existe protocolo e pedir avaliação das outras medidas disponíveis.':'No aplicativo oficial ou pelo canal do banco, contestar cada Pix e solicitar o MED. Confirmar a abertura e guardar o protocolo.',open:'Consultar o andamento no banco (a análise da suspeita leva até 7 dias corridos), anotar o protocolo e conferir se faltam documentos e qual a previsão de resposta.',denied:'Solicitar a justificativa por escrito e reunir o protocolo original. Se houver falha, levar a documentação à ouvidoria do banco.',partial:'Conferir o valor creditado, guardar o extrato e perguntar ao banco se o monitoramento do saldo restante continua ativo.'}[s])
  tasks.push('Guardar comprovantes com data, hora, valor, destinatário e identificador de cada transação. Registrar a hora do aviso ao banco.',k==='unknown'?'Preservar alertas de acesso, mensagens e registros de dispositivos desconhecidos.':'Preservar conversas originais, links, anúncios, números de telefone e registros de chamadas.','Registrar boletim de ocorrência na Polícia Civil ou na delegacia virtual do estado. Guardar uma cópia e informar o banco pelo canal oficial.')
  if(s!=='no'||late)tasks.push('Se entender que houve falha no atendimento, guardar a resposta da ouvidoria e avaliar reclamação no Banco Central ou no Procon.')
  }
+ return {title,info,tasks}
+}
+reset()
+$('guide').onchange=reset
+$('guide').onsubmit=e=>{
+ e.preventDefault()
+ const {title,info,tasks}=plan($('kind').value,$('when').value,$('status').value)
  const summary=['kind',...($('fraud').hidden?[]:['when','status'])].map(id=>$(id).selectedOptions[0].text).join(' · ')
  $('answer').innerHTML='<small>Litigante / Pix</small><h2>'+title+'</h2><p class="note">'+summary+'</p><p>'+info+'</p><b id="count"></b>'+tasks.map(t=>'<label><input type="checkbox">'+t+'</label>').join('')+'<button onclick="window.print()">Imprimir ou salvar PDF</button>'
  const count=()=>{$('count').textContent=document.querySelectorAll('#answer input:checked').length+' de '+tasks.length+' providências concluídas'}
