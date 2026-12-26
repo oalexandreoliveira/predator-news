@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { applyUpdate, parseSeries } from '../scripts/data/update-bcb-rates.mjs';
 import { readYaml } from '../scripts/data/load-data.mjs';
 
 const tools = ['ferramentas', 'diagnostico', 'calculadora', 'comparador', 'pix', 'provas'];
@@ -47,10 +48,9 @@ test('o comparador traz séries completas e avisa sobre taxa improvável', async
   const series = JSON.parse(html.match(/const series=(\{.*?\]\})/)[1]);
   assert.deepEqual(Object.keys(series), ['25464', '25466', '25467', '25468', '25471']);
   for (const values of Object.values(series)) {
-    assert.equal(values.length, 118); // 01/2017 a 10/2026
-    assert.ok(values.every(v => Number.isInteger(v) && v > 100 && v < 1000));
+    assert.ok(values.length >= 118); // 01/2017 a 10/2026, ao menos
+    assert.ok(values.every(v => Number.isInteger(v) && v >= 10 && v <= 3000));
   }
-  assert.deepEqual(Object.values(series).map(v => v.at(-1)), [654, 372, 177, 176, 197]);
   assert.match(html, /\$\('check'\)\.hidden=a<3\*b/);
 });
 
@@ -69,4 +69,17 @@ test('o guia do Pix responde a todas as combinações', async () => {
 
 test('o organizador pede confirmação antes de perder o que foi preenchido', async () => {
   assert.match(await page('provas'), /addEventListener\('beforeunload',e=>\{if\(filled\(\)\)/);
+});
+
+test('a atualização das médias aceita mês novo e recusa dado estranho', () => {
+  const rows = values => values.map((valor, i) => ({ data: `01/${String(i + 1).padStart(2, '0')}/2017`, valor }));
+  const html = 'const series={"1":[226,224]}\nBase incorporada em 01/01/2026.';
+  const update = values => applyUpdate(html, { 1: parseSeries('1', rows(values)) }, '03/02/2026');
+  assert.equal(update(['2.26', '2.24']), html);
+  assert.equal(update(['2.26', '2.25', '2.10']), 'const series={"1":[226,225,210]}\nBase incorporada em 03/02/2026.');
+  assert.throws(() => update(['2.26']), /menos meses/);
+  assert.throws(() => update(['2.26', '3.90']), /Confira/);
+  assert.throws(() => update(['2.26', '']), /inválido/);
+  assert.throws(() => parseSeries('1', [{ data: '01/02/2017', valor: '2.26' }]), /esperado/);
+  assert.throws(() => parseSeries('1', []), /vazia/);
 });

@@ -17,6 +17,7 @@
     "simulate:controlled-promotion": "node scripts/ingestion/run-controlled-promotion.mjs",
     "search:official": "node scripts/ingestion/search-official.mjs",
     "ingest:official": "node scripts/ingestion/publish-official-tjdft.mjs && node scripts/data/enrich-official-tjdft.mjs",
+    "update:bcb-rates": "node scripts/data/update-bcb-rates.mjs",
     "analyze:catalog": "node scripts/data/analyze-catalog.mjs",
     "test": "node scripts/test.mjs",
     "build": "npm run validate:data && npm run analyze:catalog && node scripts/build.mjs && node scripts/validate-build-links.mjs",
