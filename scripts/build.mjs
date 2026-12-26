@@ -548,6 +548,11 @@ const home = shell({
   description: "Informação jurídica clara sobre direitos, decisões e mudanças que afetam a vida real, com atenção a Direito Bancário e RMC/RCC.",
   content: `<main class="lt-home">
     ${cover(extractNews(latest.body))}
+    <section class="lt-paper about" id="diagnostico">
+      <p class="signal">Litigante Diagnóstico · INSS</p>
+      <h2><a href="${BASE}/diagnostico/">É desconto ou reserva de margem? ${icon("arrow-up-right", 22)}</a></h2>
+      <p>Confira os códigos 217, 322, 268 e 383 do extrato do benefício e veja quais documentos reunir. Sem cadastro ou envio de dados.</p>
+    </section>
     ${renderApplication(latest)}
     <section class="lt-paper archive" id="edicoes">
       <div class="lt-row-title"><span>${icon("archive")}</span><h2>Arquivo de edições</h2><small id="archive-count" aria-live="polite">${editions.length} edições</small></div>
@@ -559,5 +564,7 @@ const home = shell({
     </section>
     <section class="lt-paper about" id="sobre"><p class="signal">Sobre o Litigante</p><h2>Direito em perspectiva para a vida real.</h2><p>Litigante traduz decisões, notícias e mudanças jurídicas em informação clara, contextualizada e útil para a vida real. Atenção especial às relações bancárias, aos consignados e a RMC/RCC.</p></section></main>`,
 });
+await mkdir(join(DIST, "diagnostico"), { recursive: true });
+await cp(join(ROOT, "src", "diagnostico.html"), join(DIST, "diagnostico", "index.html"));
 await writeFile(join(DIST, "index.html"), home);
 console.log(`Litigante: ${editions.length} edição(ões) gerada(s).`);
