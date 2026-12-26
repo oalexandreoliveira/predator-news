@@ -1,3 +1,4 @@
+import { buildExplica } from "./explica.mjs";
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -548,6 +549,7 @@ const home = shell({
   description: "Informação jurídica clara sobre direitos, decisões e mudanças que afetam a vida real, com atenção a Direito Bancário e RMC/RCC.",
   content: `<main class="lt-home">
     ${cover(extractNews(latest.body))}
+    <section class="lt-paper about" id="explica"><p class="signal">Litigante Explica</p><h2><a href="${BASE}/explica/">Dúvidas sobre INSS, juros ou Pix? ${icon("arrow-up-right",22)}</a></h2><p>Consulte 15 guias com exemplos e documentos para conferir.</p></section>
     <section class="lt-paper about" id="diagnostico">
       <p class="signal"><a href="${BASE}/ferramentas/">Central de ferramentas ↗</a></p>
       <p><a href="${BASE}/provas/"><strong>Organizar fatos e documentos em PDF ↗</strong></a></p>
@@ -579,6 +581,7 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
   if (!["provas", "ferramentas"].includes(tool)) {
     html = html.replace("<footer>", '<footer><a href="../ferramentas/">Central de ferramentas ↗</a> ');
   }
+  html = html.replace("<footer>", '<footer><a href="../explica/">Litigante Explica ↗</a> ');
   html = html.replace("<!--tema-1414-->", toolAlert);
   const pageTitle = html.match(/<title>([^<]+)<\/title>/)[1];
   const pageDescription = html.match(/<meta name="description" content="([^"]+)">/)[1];
@@ -587,5 +590,6 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Litigante"><meta property="og:title" content="${pageTitle}"><meta property="og:description" content="${pageDescription}"><meta property="og:url" content="${SITE_URL}/${tool}/"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">`);
   await writeFile(join(directory, "index.html"), html);
 }
+await buildExplica({ DIST, BASE, SITE_URL, toolAlert, thesisLabels, escapeHtml });
 await writeFile(join(DIST, "index.html"), home);
 console.log(`Litigante: ${editions.length} edição(ões) gerada(s).`);
