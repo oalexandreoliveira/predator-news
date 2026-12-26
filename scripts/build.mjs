@@ -552,7 +552,7 @@ const readerLinks = [
   ["diagnostico", "search", "Não reconheço um desconto do INSS", "Identifique os códigos de reserva e desconto no extrato."],
   ["calculadora", "layout-dashboard", "Pago o cartão e a dívida continua", "Some os pagamentos e simule o saldo do cartão consignado."],
   ["comparador", "scale", "Quero comparar os juros", "Consulte a média do Banco Central para o mês do contrato."],
-  ["radar", "landmark", "Quero reclamar do meu banco", "Consulte os indicadores e os canais de atendimento."],
+  ["radar", "landmark", "Consultar reclamações por banco", "Veja os indicadores do Banco Central e os canais de atendimento."],
   ["provas", "file-check-2", "Preciso organizar meus documentos", "Reúna datas, protocolos e pendências em um resumo em PDF."],
   ["explica", "layers", "Tenho outra dúvida bancária", "Explore os guias sobre empréstimos, benefícios e Pix."],
 ];

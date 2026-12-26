@@ -3,12 +3,12 @@ import {join} from 'node:path'
 const alerts=[
 ["falsa-central","Falsa central bancária","O banco ligou pedindo um Pix de segurança?","Desligue. Procure o banco pelo aplicativo oficial ou pelo número do cartão.","A pessoa cita uma compra suspeita e pede que você transfira o saldo para uma conta “segura” ou compartilhe a tela. Mesmo que saiba seu nome, interrompa a ligação.","Se compartilhou a tela ou instalou um aplicativo, interrompa a conexão do aparelho. Em outro dispositivo seguro, peça o bloqueio dos acessos e conteste as transações.","Número que ligou, horário, nome do aplicativo e alertas de movimentação.","Polícia Civil de Santa Catarina","ligação senha acesso remoto celular","https://pc.sc.gov.br/?p=33183"],
 ["falso-familiar","Falso familiar","Um parente mudou de número e precisa de dinheiro?","Ligue para o contato antigo antes de transferir. A foto do perfil pode ser copiada.","A mensagem chega com uma foto conhecida, pede para salvar um número novo e traz uma conta urgente em nome de outra pessoa.","Avise seu banco imediatamente se pagou. Fale com o familiar por outro canal e alerte os demais contatos sem expor dados bancários.","Conversa completa, número novo, chave informada e comprovante.","Governo Digital e CERT.br","whatsapp filho mãe amigo número novo","https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/centro-de-excelencia-em-privacidade-e-seguranca/cert.br/fascilucos/fasciculo-golpes-evite-fraudes-digital-govbr.pdf/%40%40download/file#page=12"],
-["falso-advogado","Falso advogado","Pediram um Pix para liberar dinheiro de um processo?","Confirme com seu advogado pelo contato que você já usava antes da mensagem.","A mensagem pode trazer seu nome, um número de processo e uma foto do advogado. Esses dados não confirmam quem está escrevendo.","Se pagou, avise o banco imediatamente. Informe o escritório verdadeiro e registre a ocorrência. Consulte o ConfirmADV da OAB como verificação adicional.","Número usado, mensagens, documento recebido, dados do favorecido e comprovante.","Conselho Federal da OAB","alvará indenização taxa custas justiça whatsapp","https://www.oab.org.br/noticia/63063/oab-lanca-campanha-nacional-e-plataforma-de-verificacao-contra-golpe-do-falso-advogado?argumentoPesquisa=golpe"],
+["falso-advogado","Falso advogado","Pediram um Pix para liberar dinheiro de um processo?","Confirme com seu advogado pelo contato que você já usava antes da mensagem.","A mensagem pode trazer seu nome, um número de processo e uma foto do advogado. Esses dados não confirmam quem está escrevendo.","Se pagou, avise o banco imediatamente. Informe o escritório verdadeiro e registre a ocorrência.","Número usado, mensagens, documento recebido, dados do favorecido e comprovante.","Conselho Federal da OAB","alvará indenização taxa custas justiça whatsapp","https://www.oab.org.br/noticia/63063/oab-lanca-campanha-nacional-e-plataforma-de-verificacao-contra-golpe-do-falso-advogado?argumentoPesquisa=golpe"],
 ["falsa-prova-de-vida","Falsa prova de vida","Ameaçaram bloquear sua aposentadoria hoje?","Não envie selfie ou documento por mensagem. Confira a situação pelo Meu INSS ou pelo 135.","Alguém diz que seu benefício será suspenso se você não mostrar o rosto em uma chamada ou enviar uma foto do documento imediatamente.","Se entregou dados, confira acessos e empréstimos no Meu INSS. Se informou senha, troque-a pelo canal oficial em aparelho seguro. Conteste operações desconhecidas no banco.","Telefone do contato, horário, mensagens e extratos com eventuais lançamentos novos.","INSS","biometria benefício pensão aposentado selfie","https://www.gov.br/inss/pt-br/assuntos/noticias/inss-alerta-aposentados-sao-vitimas-de-golpe-envolvendo-falsa-prova-de-vida"],
 ["falso-emprestimo","Falso empréstimo","Querem um depósito antes de liberar o crédito?","Não pague a taxa antecipada. Confira a proposta diretamente com a instituição.","O suposto agente diz que o crédito foi aprovado, mas exige um Pix de cadastro, imposto ou seguro antes de depositar o empréstimo.","Não faça um segundo pagamento para “desbloquear” o primeiro. Comunique o banco que enviou o dinheiro e avise a instituição cujo nome foi usado.","Proposta, anúncio, mensagens com a exigência de pagamento e recibos de cada transferência.","Banco Central","consignado depósito taxa crédito seguro","https://www.bcb.gov.br/detalhenoticia/15352/nota"],
 ["falsa-devolucao-pix","Falsa devolução de Pix","Alguém pediu que você devolva um Pix para outra chave?","Confira o extrato. Se recebeu por engano, use Devolver na transação original.","A pessoa envia uma imagem de comprovante e insiste em receber em outra conta. A imagem pode ser falsa, e até um crédito real exige conferir a origem.","Se já enviou um novo Pix e suspeita de fraude, conteste essa saída no banco. Identifique separadamente o crédito recebido e o pagamento enviado.","Extrato, comprovantes das duas operações, se houver, e mensagens com a chave solicitada.","Banco Central","comprovante falso transferência engano estorno","https://bcb.gov.br/meubc/faqs/p/vitima-fez-um-pix-e-caiu-em-um-golpe"],
 ["boleto-falso","Boleto falso","O nome de quem vai receber o boleto mudou?","Pause o pagamento e confirme o beneficiário pelo canal oficial do credor.","Um boleto chega por e-mail ou mensagem com aparência familiar. Na confirmação do banco, o beneficiário é diferente do esperado. A divergência merece conferência.","Se pagou por boleto, comunique o banco imediatamente e pergunte se ainda é possível impedir o repasse. Avise o credor. Se o comprovante indicar Pix, conteste o Pix.","Arquivo original, mensagem de envio, linha digitável e comprovante com o beneficiário.","Banco Central","fatura código de barras segunda via qr code","https://www.bcb.gov.br/meubc/faqs/p/vitima-pagou-um-boleto-e-caiu-em-um-golpe"],
-["falso-motoboy","Falso motoboy","Mandaram alguém buscar seu cartão em casa?","Não entregue o cartão, mesmo cortado. Desligue e procure o banco por um canal oficial.","Após uma ligação sobre clonagem, o suposto atendente pede a senha e anuncia que um funcionário vai recolher o cartão para análise.","Se entregou o cartão, bloqueie-o imediatamente pelo aplicativo ou pelo telefone oficial do banco. Confira compras e saques e conteste os que não reconhece.","Registro da chamada, horário da coleta, alertas do aplicativo e fatura.","Banco Central","cartão clonado entrega senha coleta","https://bcb.gov.br/meubc/faqs/p/vitima-caiu-no-golpe-do-falso-entregador-motoboy"]
+["falso-motoboy","Falso motoboy","Mandaram alguém buscar seu cartão em casa?","Não entregue o cartão, mesmo cortado. Desligue e procure o banco por um canal oficial.","Após uma ligação sobre clonagem, o suposto atendente pede a senha e anuncia que um funcionário vai recolher o cartão para análise.","Se entregou o cartão, bloqueie-o imediatamente pelo aplicativo ou pelo telefone oficial do banco. Confira compras e saques e conteste os que não reconhece.","Registro da chamada, horário da coleta, alertas do aplicativo e fatura.","Banco Central","cartão clonado clonaram clonagem entrega entregador motoqueiro moto buscar recolher senha coleta","https://bcb.gov.br/meubc/faqs/p/vitima-caiu-no-golpe-do-falso-entregador-motoboy"]
 ]
 const css=`@font-face{font-family:News;src:url('BASE/assets/editorial/newsreader.woff2') format('woff2');font-display:swap}
 *{box-sizing:border-box}body{margin:auto;width:min(1080px,92%);color:#201e19;background:#faf8f2;font:18px/1.55 system-ui,sans-serif}
@@ -71,7 +71,8 @@ function sharing(){
   ctx.fillStyle=red;ctx.fillRect(78,786,125,10)
   wrap($('advice').textContent,890,53,'sans-serif',5,red)
   ctx.fillStyle=ink;ctx.fillRect(78,1190,920,2)
-  type('Fonte · '+$('source').textContent,1258,'32px sans-serif',ink)
+  type('Fonte · '+$('source').textContent,1246,'32px sans-serif',ink)
+  type('Veja o que fazer em '+c.dataset.site,1302,'bold 28px sans-serif',red)
  }
  $('size').onchange=draw
  draw()
@@ -106,8 +107,10 @@ export async function buildAlerta({BASE,SITE_URL,DIST,brand,brandStyle,escapeHtm
  <div class="grid">${alerts.map(([slug,tag,q,tip,,,,,keys])=>`<a class="item" href="${root}${slug}/" data-keys="${keys}"><small>${tag}</small><h2>${q}</h2><p>${tip}</p><b>Ver orientações e compartilhar ↗</b></a>`).join('')}</div>
  <script>
  const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')
+ // Palavras de ligação e genéricas não eliminam resultados.
+ const ignore=new Set('a o e as os um uma de do da dos das em no na nos nas me meu minha meus minhas que com por para pra foi golpe fraude'.split(' '))
  function filter(){
-  const terms=clean(document.querySelector('#q').value.trim()).split(/\\s+/)
+  const terms=clean(document.querySelector('#q').value).split(/[^a-z0-9]+/).filter(t=>t&&!ignore.has(t))
   let n=0
   for(const item of document.querySelectorAll('.item')){
    const text=clean(item.textContent+' '+item.dataset.keys)
@@ -124,15 +127,16 @@ export async function buildAlerta({BASE,SITE_URL,DIST,brand,brandStyle,escapeHtm
   <small id="tag">${tag}</small><h1 id="question">${q}</h1><p class="tip" id="advice">${tip}</p>
   <h2>Se já aconteceu</h2><p>${after}</p>${urgent}
   <h2>Como reconhecer</h2><p>${story}</p>
+  ${slug==='falso-advogado'?'<h2>Como confirmar com a OAB</h2><p>No <a href="https://confirmadv.oab.org.br/">ConfirmADV</a>, informe o número da OAB, o estado e o e-mail do advogado. Ele recebe o pedido e tem 5 minutos para confirmar. Use os dados que você já tinha, não os da mensagem suspeita. Se a confirmação não chegar, não pague e ligue para o contato antigo.</p>':''}
   <h2>O que guardar</h2><p>${proof}</p>
   <p>Preserve os originais e os protocolos de atendimento. Registre a ocorrência na Polícia Civil. <a href="${BASE}/provas/">Montar uma linha do tempo</a>.</p>
-  <p>Fonte · <a id="source" href="${esc(href)}">${source}</a>${slug==='falso-advogado'?' · <a href="https://confirmadv.oab.org.br/">ConfirmADV</a>':''}</p>
+  <p>Fonte · <a id="source" href="${esc(href)}">${source}</a></p>
   <a href="${root}">← Todos os alertas</a></article>
   <section class="share"><small>Para compartilhar</small><h2>Avise quem precisa</h2>
   <a class="wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=${encodeURIComponent(message)}">Compartilhar pelo WhatsApp ↗</a>
   <p class="fine">O WhatsApp abre com o texto e o link. Você escolhe o destinatário e confirma o envio.</p>
   <label for="size">Formato da imagem</label><select id="size"><option value="1350">Feed · 1080 × 1350</option><option value="1920">Stories · 1080 × 1920</option></select>
-  <canvas id="card" data-slug="${slug}" role="img" aria-label="${esc(q+' '+tip)}"></canvas>
+  <canvas id="card" data-slug="${slug}" data-site="${(SITE_URL+root.slice(BASE.length)).replace('https://','')}" role="img" aria-label="${esc(q+' '+tip)}"></canvas>
   <button id="download">Baixar cartão em PNG</button>
   <label for="caption">Legenda sugerida</label><textarea id="caption" rows="6" readonly>${esc(message)}</textarea>
   <button id="copy">Copiar legenda</button><div role="status" id="feedback"></div>

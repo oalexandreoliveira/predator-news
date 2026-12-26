@@ -50,6 +50,7 @@ export function createInterface({ base, latest, editions, metrics }) {
     return `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${html(title)}</title><meta name="description" content="${html(description)}">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Litigante"><meta property="og:title" content="${html(title)}"><meta property="og:description" content="${html(description)}"><meta property="og:image" content="https://oalexandreoliveira.github.io/predator-news/assets/editorial/capa.webp">
 <script>try{const t=localStorage.getItem('litigante-theme')||localStorage.getItem('predator-theme');if(t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
 <link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg?v=aspas">
 <link rel="preload" href="${assets}/newsreader.woff2" as="font" type="font/woff2" crossorigin>

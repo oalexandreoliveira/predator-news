@@ -51,7 +51,7 @@ async function page(slug,title,desc,body){
  const schema={'@context':'https://schema.org','@type':slug?'WebPage':'CollectionPage',name:title,url,description:desc,inLanguage:'pt-BR'}
  await writeFile(join(dir,'index.html'),`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | Litigante Radar</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><link rel="icon" href="${BASE}/favicon.svg">
-<meta property="og:title" content="${esc(title)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">
 <script type="application/ld+json">${JSON.stringify(schema)}</script><style>${css.replace('../assets/',BASE+'/assets/')}</style>${brandStyle}</head>
 <body><header>${brand}<nav><a href="${root}">Radar</a><a href="${BASE}/explica/">Explica</a><a href="${BASE}/ferramentas/">Ferramentas</a></nav></header>
 <main><small>Litigante Radar · 3º trimestre de 2026</small><h1>${esc(title)}</h1><p>${esc(desc)}</p>${body}
@@ -61,29 +61,38 @@ async function page(slug,title,desc,body){
 <a href="https://www.bcb.gov.br/meubc/faqs/s/ranking-de-reclamacoes">Metodologia do BC</a> · <a href="https://dadosabertos.bcb.gov.br/dataset/ranking-de-instituicoes-por-indice-de-reclamacoes">Dados abertos</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>
 <p>Arquivos do BC em CSV · 2026 · ${[1,2,3].map(q=>'<a href="'+source(q)+'">'+q+'º trimestre</a>').join(' · ')}</p>
 Dados consultados em 26/12/2026. Atualização manual.</section></main>
-<footer>Alexandre Oliveira · Advogado · OAB/MA 32.892<a href="https://alexandreoliveiraadv.com.br/?utm_source=litigante&amp;utm_medium=referral&amp;utm_campaign=radar" referrerpolicy="no-referrer">Site do escritório</a></footer></body></html>`)
+<footer>Alexandre Oliveira · Advogado · OAB/MA 32.892<span>Conteúdo informativo</span></footer></body></html>`)
 }
 const scale=Math.max(...banks.map(b=>b.v[2][0]))
 function group(other){
- return '<section data-group><h2>'+(other?'Outros grupos selecionados':'Categoria Top 15 do BC')+'</h2><div class="grid">'+banks.filter(b=>b.other===other).map(b=>`<a class="bank" data-search="${clean(b.name+' '+b.bc+' '+b.terms)}" data-rate="${b.v[2][0]}" href="${root}${b.slug}/"><span>${b.name} ↗</span><strong>${fmt(b.v[2][0])}</strong><span aria-hidden="true" class="track"><i style="width:${100*b.v[2][0]/scale}%"></i></span></a>`).join('')+'</div></section>'
+ return '<section data-group="'+(other?'outros':'top')+'"><h2>'+(other?'Outros grupos selecionados':'Categoria Top 15 do BC')+'</h2><div class="grid">'+banks.filter(b=>b.other===other).map(b=>`<a class="bank" data-search="${clean(b.name+' '+b.bc+' '+b.terms)}" data-other="${b.other}" data-rate="${b.v[2][0]}" href="${root}${b.slug}/"><span>${b.name} ↗</span><strong>${fmt(b.v[2][0])}</strong><span aria-hidden="true" class="track"><i style="width:${100*b.v[2][0]/scale}%"></i></span></a>`).join('')+'</div></section>'
 }
 await page('','Reclamações por instituição','Consulte 17 conglomerados financeiros. Abra uma ficha para ver a evolução do índice, os canais de atendimento e o acervo do Litigante.',`
-<div class="box"><div class="row"><input type="search" id="query" aria-label="Buscar instituição" placeholder="Busque por nome, como BMG"><select id="order" aria-label="Ordenação por categoria"><option value="az">Ordem alfabética</option><option value="desc">Maior índice primeiro</option><option value="asc">Menor índice primeiro</option></select></div><p id="count" aria-live="polite"></p>
+<div class="box"><div class="row"><input type="search" id="query" aria-label="Buscar instituição" placeholder="Busque por nome, como BMG"><select id="order" aria-label="Ordenar instituições"><option value="az">Ordem alfabética</option><option value="desc">Maior índice primeiro</option><option value="asc">Menor índice primeiro</option></select></div><p id="count" aria-live="polite"></p>
 Índice por milhão de clientes · julho a setembro de 2026 · <a href="#metodo">Entenda o cálculo</a></div>
-<p>As barras usam a mesma escala, de zero a ${fmt(scale)}. A categoria Top 15 é definida pelo BC. BMG e Agibank aparecem à parte pelo interesse dos leitores em consignado.</p>
+<p>As barras usam a mesma escala, de zero a ${fmt(scale)}. A categoria Top 15 é definida pelo BC. BMG e Agibank entraram pelo interesse dos leitores em consignado e aparecem à parte na ordem alfabética. Na ordem por índice, a lista é única.</p>
 ${group(false)}${group(true)}
 <script>
+function matches(text,query){
+ const words=query.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().split(/[^a-z0-9]+/).filter(w=>w&&w!=='banco')
+ return words.every(w=>text.includes(w))
+}
 function update(){
- const term=document.querySelector('#query').value.trim().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()
+ const query=document.querySelector('#query').value
  const mode=document.querySelector('#order').value
+ const [top,others]=document.querySelectorAll('[data-group]')
+ const items=[...document.querySelectorAll('.bank')].sort((a,b)=>mode==='az'?a.textContent.localeCompare(b.textContent,'pt-BR'):(a.dataset.rate-b.dataset.rate)*(mode==='asc'?1:-1))
  let total=0
- for(const section of document.querySelectorAll('[data-group]')){
- const grid=section.querySelector('.grid')
- const list=[...grid.children].sort((a,b)=>mode==='az'?a.textContent.localeCompare(b.textContent,'pt-BR'):(a.dataset.rate-b.dataset.rate)*(mode==='asc'?1:-1))
- for(const a of list){a.hidden=!a.dataset.search.includes(term);grid.append(a);if(!a.hidden)total++}
- section.hidden=list.every(a=>a.hidden)
+ for(const a of items){
+  // Na ordem por índice, todos ficam em uma lista só.
+  const section=mode==='az'&&a.dataset.other==='true'?others:top
+  a.hidden=!matches(a.dataset.search,query)
+  section.querySelector('.grid').append(a)
+  if(!a.hidden)total++
  }
- document.querySelector('#count').textContent=total?'Grupos encontrados: '+total:'Nenhum resultado. Tente outro nome ou uma sigla.'
+ top.querySelector('h2').textContent=mode==='az'?'Categoria Top 15 do BC':'Todas as instituições do Radar'
+ for(const section of [top,others])section.hidden=![...section.querySelectorAll('.bank')].some(a=>!a.hidden)
+ document.querySelector('#count').textContent=total?'Grupos encontrados: '+total:'Nenhum resultado. O Radar reúne ${banks.length} grupos e não cobre todos os bancos. Tente outro nome ou uma sigla.'
 }
 document.querySelector('#query').oninput=update
 document.querySelector('#order').onchange=update
