@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparador de juros bancários | Litigante</title>
+<meta name="description" content="Compare a taxa mensal do contrato com a média do Banco Central no mesmo mês e na mesma modalidade de crédito.">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1080px,92%);background:#faf8f2;color:#201e19;font:17px/1.48 system-ui,sans-serif}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:4px double;padding:16px 0}a{color:#992912}header a:first-child,h1,h2,strong{font:bold 34px/1.08 Georgia,serif;letter-spacing:-.04em;color:inherit;text-decoration:none}
+h1{font-size:clamp(40px,5.5vw,72px);max-width:920px;margin:14px 0}em,small{color:#aa2c16}small{font:bold 13px system-ui;letter-spacing:.09em;text-transform:uppercase}
+main{padding:36px 0}h2{margin:8px 0 16px;font-size:30px}p{max-width:770px;margin:10px 0 20px}
+
+section{background:#fffef9;padding:clamp(16px,3vw,32px);border:1px solid #cecac0;border-top:3px solid #aa3018;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;margin:26px 0}
+label{display:block;font-weight:600;margin:16px 0 6px}input,select,button{font:inherit;padding:12px;border:1px solid #978d81;border-radius:4px;width:100%;background:white;color:inherit}
+button{background:#aa3018;color:white;cursor:pointer;margin:16px 0 0}button:hover{background:#802410}
+button[type=button]{background:none;color:#942a16;border:0;text-decoration:underline;margin:0}
+h2{font-size:31px;margin:12px 0}strong{font-size:24px}.bar{background:#eeeae0;margin:8px 0 24px}.bar div{height:14px;background:#aa3018}
+#benchmark{background:#215642}aside{background:#eeeae0;padding:16px;margin-top:22px}footer{border-top:1px solid #cecac0;padding:20px 0;font-size:15px}
+#scope,aside,#note{font-size:16px}#scope{margin:6px 0}#source{overflow-wrap:anywhere}
+@media(max-width:780px){.grid{grid-template-columns:1fr}header a+a{font-size:15px}main{padding:18px 0}}
+@media print{body{font-size:13px}h2{font-size:22px}aside,.grid,p,label,footer{margin:5px 0;padding:4px}button,header a+a{display:none}main{padding:0}h1{font-size:34px}.grid{display:block}section{padding:10px}input,select{padding:3px}.bar{print-color-adjust:exact}}
+</style>
+<header><a href="../">Litigante</a><a href="../diagnostico/">Entenda seu extrato ↗</a></header>
+<main><small>Crédito para pessoas físicas</small><h1>Como os seus juros se comparam <em>à média?</em></h1>
+<p>Escolha a modalidade e o mês em que você contratou o crédito. Use a taxa de juros mensal do contrato, sem incluir o custo efetivo total (CET).</p>
+<div class="grid"><section><small>01 / Seu contrato</small>
+<form id="form"><label for="kind">Modalidade</label>
+<select id="kind" required><option value="">Escolha uma opção</option>
+<option value="25468">Consignado INSS</option><option value="25467">Consignado do setor público</option><option value="25466">Consignado do setor privado</option><option value="25464">Crédito pessoal não consignado</option><option value="25471">Aquisição de veículos</option></select>
+<label for="date">Mês da contratação</label><select id="date" required></select>
+<p id="scope"></p>
+<label for="rate">Juros mensais do contrato (%)</label><input id="rate" inputmode="decimal" placeholder="Exemplo: 2,15" required maxlength="9" pattern="[0-9]{1,4}([.,][0-9]{1,4})?" title="Informe a taxa mensal em números, por exemplo 2,15.">
+<button>Comparar juros ↓</button><button type="button" id="example">Ver exemplo preenchido</button></form>
+</section>
+<section><small>02 / Comparação</small>
+<div id="intro"><h2>Compare créditos da mesma modalidade</h2>
+<p>A média do Banco Central considera novas operações, com peso maior para contratos de maior valor. O prazo, as garantias e o perfil do cliente podem influenciar a taxa individual.</p>
+<aside>Se o seu contrato é de <b>cartão consignado (RMC ou RCC)</b>, a série de empréstimo consignado não se aplica. <a href="../calculadora/">Simule o saldo do cartão</a>.</aside></div>
+<div id="result" hidden tabindex="-1" aria-live="polite"><h2 id="headline"></h2><p id="caption"></p>
+<div class="line">Seu contrato<strong id="actual"></strong></div><div class="bar"><div id="userbar"></div></div>
+<div class="line">Média do Banco Central<strong id="avg"></strong></div><div class="bar"><div id="benchmark"></div></div>
+<p id="diff"></p><a id="source"></a><aside>A média é uma referência estatística. A diferença, por si só, não demonstra irregularidade nem indica valor a devolver. Confira modalidade, prazo e garantias antes de tirar conclusões.</aside>
+<button onclick="window.print()">Imprimir ou salvar PDF</button></div></section></div>
+<p id="note">Apenas empréstimos e financiamento de veículos. Não use taxas anuais, CET ou taxas de cartão. Nenhum dado do seu contrato é enviado ao banco ou ao Litigante.</p>
+</main><footer>Alexandre Oliveira · Litigante · Dados do Banco Central do Brasil, SGS · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> · Base incorporada em 26/12/2026. <a href="https://dadosabertos.bcb.gov.br/">Consultar o portal oficial</a></footer>
+<script>
+// Valores em centésimos de ponto percentual, desde janeiro de 2017.
+const series={"25464":[760,764,738,715,729,699,731,720,708,727,703,652,689,702,699,699,658,658,674,685,688,704,691,627,664,689,694,707,679,680,676,665,650,588,605,570,610,623,571,532,533,526,513,454,450,488,503,469,525,523,527,532,505,501,487,501,489,519,523,527,501,518,540,522,532,537,533,527,510,519,532,511,522,534,540,561,556,555,561,561,555,547,567,568,550,558,578,576,575,574,591,574,569,582,592,609,594,622,618,620,613,631,615,612,599,600,644,665,671,647,667,699,663,647,642,639,642,654],"25466":[307,307,306,304,298,295,297,292,295,289,281,283,288,292,292,289,285,283,279,277,277,275,267,267,269,274,270,266,262,259,254,253,253,248,241,239,247,246,238,215,219,217,212,213,222,221,210,219,219,223,220,213,217,217,218,220,226,236,240,250,256,261,263,265,265,261,265,268,269,325,311,280,280,282,280,279,278,278,275,274,272,268,267,273,275,276,272,275,277,276,275,273,274,276,279,289,291,290,309,394,375,379,375,379,391,394,384,379,385,396,382,378,366,366,366,378,375,372],"25467":[205,204,203,199,195,193,193,192,190,187,184,182,183,184,183,180,179,176,176,172,172,171,172,170,169,168,164,163,163,160,159,157,148,145,142,140,145,144,145,141,140,137,133,132,126,129,124,124,126,126,127,130,128,126,129,130,131,138,142,147,155,156,157,159,161,170,174,173,175,196,180,185,184,184,186,185,185,188,183,180,177,176,175,177,176,173,172,172,171,174,173,172,173,175,176,180,188,191,193,193,191,190,187,186,184,185,179,179,179,180,179,180,178,180,181,182,182,177],"25468":[226,226,224,210,207,206,206,205,204,203,200,200,200,201,200,198,196,193,191,190,189,188,188,190,190,190,188,185,184,181,180,178,176,173,172,169,176,178,172,164,163,162,156,156,155,165,163,160,163,162,162,166,161,160,157,156,156,157,162,173,191,187,196,201,199,197,196,198,200,201,201,202,206,204,197,191,190,188,186,181,184,183,182,178,178,173,170,168,165,163,163,164,164,164,165,166,175,178,180,181,183,183,182,181,181,180,180,180,181,182,181,180,182,183,182,182,176,176],"25471":[196,193,186,184,183,181,179,176,174,171,168,169,172,170,165,164,164,167,169,168,168,170,165,165,170,167,163,162,161,159,155,154,152,151,148,147,151,149,151,156,149,146,145,145,143,145,146,147,155,153,158,162,162,164,167,172,180,186,204,200,200,198,202,203,202,204,205,204,202,203,206,212,215,214,212,211,208,200,195,196,194,196,194,191,195,193,191,191,191,191,191,193,191,194,197,205,218,215,212,208,205,205,203,203,203,204,201,197,206,203,198,199,197,197,198,197,196,197]}
+const $=id=>document.getElementById(id)
+const month=i=>String(i%12+1).padStart(2,'0')+'/'+(2017+Math.floor(i/12))
+const fmt=x=>x.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:4})
+const hide=()=>{$('result').hidden=true;$('intro').hidden=false}
+function dates(){
+ const count=series[$('kind').value]?.length||0
+ $('date').replaceChildren(new Option('Escolha o mês',''))
+ $('date').disabled=!count
+ for(let i=count-1;i>=0;i--)$('date').add(new Option(month(i),String(i)))
+ $('scope').textContent=count?'Dados de 01/2017 a '+month(count-1)+'. Se o mês não aparecer, não substitua por outro.':'Selecione a modalidade primeiro.'
+ hide()
+}
+dates()
+$('kind').onchange=dates
+$('form').oninput=hide
+$('example').onclick=()=>{$('kind').value='25471';dates();$('date').value='117';$('rate').value='2,15';$('form').requestSubmit()}
+$('form').onsubmit=e=>{
+ e.preventDefault()
+ const k=$('kind').value,i=Number($('date').value)
+ const a=Math.round(Number($('rate').value.replace(',','.'))*10000),b=series[k][i]*100,d=a-b
+ $('headline').textContent=d===0?'Taxa igual à média':fmt(Math.abs(d)/10000)+' p.p. '+(d>0?'acima':'abaixo')+' da média'
+ $('caption').textContent=$('kind').selectedOptions[0].text+' · '+month(i)
+ $('actual').textContent=fmt(a/10000)+'% a.m.'
+ $('avg').textContent=fmt(b/10000)+'% a.m.'
+ $('userbar').style.width=100*a/Math.max(a,b)+'%'
+ $('benchmark').style.width=100*b/Math.max(a,b)+'%'
+ $('diff').textContent='Diferença em pontos percentuais (p.p.) = taxa do contrato menos a média mensal. As barras começam em zero.'
+ $('source').href='https://dadosabertos.bcb.gov.br/dataset/'+k+'-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---'+(k==='25471'?'a':'c')
+ $('source').textContent='Banco Central · Série SGS '+k+' ↗'
+ $('intro').hidden=true;$('result').hidden=false;$('result').focus();$('result').scrollIntoView({block:'nearest'})
+}
+</script></html>
