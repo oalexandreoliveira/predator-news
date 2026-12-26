@@ -1,5 +1,4 @@
 /* Litigante · jornal de direito bancário */
-@font-face{font-family:Newsreader;src:url("editorial/newsreader.woff2") format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:"Source Sans 3";src:url("editorial/source-sans-3.woff2") format("woff2");font-weight:200 900;font-display:swap}
 :root{
   --serif:Newsreader,Georgia,serif;--sans:"Source Sans 3","Segoe UI",sans-serif;
@@ -35,7 +34,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .lt-skip:focus-visible{transform:none}
 .lt-width{width:min(1280px,100% - 2 * var(--gutter));margin-inline:auto}
 #conteudo{outline:none;overflow-wrap:anywhere}
-.lt-actions,.lt-brand,.lt-masthead,.lt-masthead nav,.lt-read,.lt-read span,.lt-meta,.lt-issue,.lt-edition-head,.lt-row-title,.lt-practice summary,.lt-quantities a,.lt-filters label,.back,.lt-tools,.legal-card-meta,.legal-results-head,.editorial-statement-head,.lt-question .application-label,.lt-total,.lt-bottom,.lt-copy,.lt-menu-head{display:flex;align-items:center;gap:10px}
+.lt-actions,.lt-masthead,.lt-masthead nav,.lt-read,.lt-read span,.lt-meta,.lt-issue,.lt-edition-head,.lt-row-title,.lt-practice summary,.lt-quantities a,.lt-filters label,.back,.lt-tools,.legal-card-meta,.legal-results-head,.editorial-statement-head,.lt-question .application-label,.lt-total,.lt-bottom,.lt-copy,.lt-menu-head{display:flex;align-items:center;gap:10px}
 .lt-actions>*,.lt-round,.lt-close,.edition-link,.lt-bottom>a:last-child,.lt-tools button{display:grid;place-items:center;flex:none;width:40px;height:42px}
 .lt-btn,.legal-search-row button,.decision-source>a,.copy-quote{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:var(--button);color:var(--ink-on-button);border:1px solid transparent;border-radius:3px;padding:11px 21px;min-height:46px;font-weight:600;font-size:16px;line-height:1.25;text-align:center}
 .lt-btn:hover,.legal-search-row button:hover,.decision-source>a:hover,.copy-quote:hover{background:var(--hover);color:var(--ink-on-button)}
@@ -46,9 +45,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 /* Marca e navegação */
 .lt-top{background:var(--paper);border-bottom:1px solid var(--ink);position:sticky;top:0;z-index:10}
 .lt-masthead{justify-content:space-between;height:var(--header)}
-.lt-brand{font:660 44px/.94 var(--serif);letter-spacing:-.054em;gap:.18em;padding-top:.14em;flex:none}
-.lt-brand:hover{color:inherit}
-.lt-brand svg{color:var(--signal);width:.89em;height:.7em;transform:translateY(-.1em)}
 .lt-masthead nav{gap:clamp(20px,2.35vw,38px);font-size:16px;font-weight:550}
 .lt-masthead .lt-nav-item{position:relative;padding:10px 0}
 .lt-masthead .lt-nav-item[aria-current]:after{content:"";position:absolute;inset:auto 0 2px;background:var(--signal);height:2px}
@@ -61,7 +57,6 @@ html:has(#navigation[open]){overflow:hidden}
 #navigation{color:var(--ink);background:var(--paper);margin:0 0 0 auto;border:0;width:min(420px,100%);max-width:none;height:100dvh;max-height:none;padding:24px clamp(22px,4vw,38px);overscroll-behavior:contain}
 #navigation::backdrop{background:rgb(15 13 9/.48)}
 .lt-menu-head{justify-content:space-between;border-bottom:1px solid;padding-bottom:18px}
-.lt-menu-head .lt-brand,.lt-bottom .lt-brand{font-size:34px}
 #navigation nav{margin:12px 0 30px}
 #navigation .lt-nav-item,.lt-recent{display:flex;align-items:center;gap:15px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:18px;font-weight:550}
 #navigation .lt-nav-item[aria-current]{color:var(--signal)}
@@ -271,7 +266,6 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
 .edition-body .editorial-statement,.decision-section .editorial-statement{background:var(--soft);margin-top:12px}
 @media(max-width:1120px){
   .lt-masthead nav{gap:17px;font-size:15px}
-  .lt-brand{font-size:39px}
   .lt-feature{grid-template-columns:1fr 1fr}
   .lt-lead h1{font-size:4.7vw}
   .lt-news{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -290,7 +284,6 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
 }
 @media(max-width:800px){
   :root{--header:64px;--gutter:clamp(18px,5vw,38px)}
-  .lt-brand{font-size:35px}
   .lt-actions{gap:0}
   .lt-feature,.lt-lead{display:contents}
   .lt-cover{display:flex;flex-direction:column}
@@ -349,7 +342,6 @@ a.legal-pill{color:var(--ink);border:1px solid var(--rule);font-size:15px}
   .edition-summary{font-size:19px}
 }
 @media(max-width:365px){
-  .lt-brand{font-size:30px}
   .lt-actions>*{width:36px}
   .lt-issue:before,.lt-read span svg{display:none}
   .lt-lead h1{font-size:35px}

@@ -14,7 +14,7 @@ const css=`@font-face{font-family:News;src:url('BASE/assets/editorial/newsreader
 *{box-sizing:border-box}body{margin:auto;width:min(1080px,92%);color:#201e19;background:#faf8f2;font:18px/1.55 system-ui,sans-serif}
 header,nav,footer{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between}
 header{padding:16px 0;border-bottom:4px double}a{color:#972d19;text-underline-offset:4px}
-header>a,h1,h2{font:650 38px/1.08 News,Georgia,serif;color:inherit;letter-spacing:-.03em;text-decoration:none}
+h1,h2{font:650 38px/1.08 News,Georgia,serif;color:inherit;letter-spacing:-.03em;text-decoration:none}
 h1{font-size:clamp(42px,5.5vw,70px);margin:12px 0 20px}h2{font-size:31px;margin:26px 0 12px}
 main{margin:34px 0}small{font:bold 14px system-ui;letter-spacing:.08em;text-transform:uppercase;color:#a02c16}
 p{max-width:810px}.tip{font-size:22px;color:#922511;font-weight:600}
@@ -82,7 +82,7 @@ function sharing(){
   link.click()
  }
 }
-export async function buildAlerta({BASE,SITE_URL,DIST,escapeHtml:esc}){
+export async function buildAlerta({BASE,SITE_URL,DIST,brand,brandStyle,escapeHtml:esc}){
  const root=BASE+'/alerta/'
  const urls=[]
  async function page(slug,title,desc,body){
@@ -94,8 +94,8 @@ export async function buildAlerta({BASE,SITE_URL,DIST,escapeHtml:esc}){
   await writeFile(join(dir,'index.html'),`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} | Litigante Alerta</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><link rel="icon" href="${BASE}/favicon.svg">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">
-<script type="application/ld+json">${JSON.stringify(schema)}</script><style>${css.replace('BASE',BASE)}</style></head>
-<body><header><a href="${BASE}/">Litigante</a><nav><a href="${root}">Alertas</a><a href="${BASE}/pix/">Ajuda com Pix</a><a href="${BASE}/provas/">Organizar provas</a></nav></header>
+<script type="application/ld+json">${JSON.stringify(schema)}</script><style>${css.replace('BASE',BASE)}</style>${brandStyle}</head>
+<body><header>${brand}<nav><a href="${root}">Alertas</a><a href="${BASE}/pix/">Ajuda com Pix</a><a href="${BASE}/provas/">Organizar provas</a></nav></header>
 <main>${body}</main><footer>Alexandre Oliveira · Advogado · OAB/MA 32.892<span>Revisado em 26/12/2026</span><a href="${BASE}/explica/">Litigante Explica ↗</a></footer></body></html>`)
  }
  const urgent=`<aside><b>Enviou dinheiro ou perdeu acesso à conta?</b> Fale agora com o banco por um canal oficial em aparelho seguro. Peça o bloqueio dos acessos comprometidos e conteste as operações. Se foi Pix, solicite a análise pelo MED sem esperar pelo boletim de ocorrência. <a href="${BASE}/pix/">Ver passos para o Pix ↗</a></aside>`

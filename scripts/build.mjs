@@ -450,7 +450,7 @@ const foundationLabels = new Map(legalData.foundations.map(({ value }) => [value
 const decisionsById = new Map(decisions.map((decision) => [decision.id, decision]));
 const editionsByDecision = buildEditorialRelations(editions, decisions);
 const latest = editions[0];
-const { shell, icon, cover, collection, latestUrl } = createInterface({
+const { brand, brandStyle, shell, icon, cover, collection, latestUrl } = createInterface({
   base: BASE, latest, editions, metrics: legalHomeMetrics(decisions, activeTheses, activeFoundations),
 });
 
@@ -605,6 +605,9 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
   const directory = join(DIST, tool);
   await mkdir(directory, { recursive: true });
   let html = await readFile(join(ROOT, "src", tool + ".html"), "utf8");
+  // Mantém os HTMLs de origem utilizáveis sem a etapa de publicação.
+  html = html.replace(/<header><a [^>]*>(?:<strong>)?Litigante(?:<\/strong>)?<\/a>/, `<header>${brand}`)
+    .replace("</style>", `</style>${brandStyle}`);
   if (!["provas", "ferramentas"].includes(tool)) {
     html = html.replace("<footer>", '<footer><a href="../ferramentas/">Central de ferramentas ↗</a> ');
   }
@@ -618,8 +621,8 @@ for (const tool of ["pix", "comparador", "calculadora", "diagnostico", "provas",
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Litigante"><meta property="og:title" content="${pageTitle}"><meta property="og:description" content="${pageDescription}"><meta property="og:url" content="${SITE_URL}/${tool}/"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">`);
   await writeFile(join(directory, "index.html"), html);
 }
-await buildAlerta({ DIST, BASE, SITE_URL, escapeHtml });
-await buildRadar({ DIST, BASE, SITE_URL, decisions, editions, extractNews, escapeHtml });
-await buildExplica({ DIST, BASE, SITE_URL, toolAlert, thesisLabels, escapeHtml });
+await buildAlerta({ DIST, BASE, SITE_URL, brand, brandStyle, escapeHtml });
+await buildRadar({ DIST, BASE, SITE_URL, brand, brandStyle, decisions, editions, extractNews, escapeHtml });
+await buildExplica({ DIST, BASE, SITE_URL, brand, brandStyle, toolAlert, thesisLabels, escapeHtml });
 await writeFile(join(DIST, "index.html"), home);
 console.log(`Litigante: ${editions.length} edição(ões) gerada(s).`);

@@ -29,7 +29,7 @@ const css=`
 *{box-sizing:border-box}body{margin:auto;width:min(1060px,92%);color:#201e19;background:#faf8f2;font:17px/1.55 system-ui,sans-serif}
 header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header{border-bottom:4px double;padding:16px 0}a{color:#992911;text-underline-offset:4px}
-header>a,h1,h2,strong{font:650 36px/1.08 News,Georgia,serif;letter-spacing:-.035em;color:inherit;text-decoration:none}
+h1,h2,strong{font:650 36px/1.08 News,Georgia,serif;letter-spacing:-.035em;color:inherit;text-decoration:none}
 main{margin:36px auto}h1{font-size:clamp(42px,6vw,74px);margin:12px 0}h2{font-size:30px;margin:32px 0 14px}strong{font-size:27px}
 small{color:#a52d17;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
 p{max-width:800px}input,select{font:inherit;background:white;color:inherit;padding:11px;border:1px solid #a7a295;border-radius:4px;max-width:100%;min-width:0}
@@ -40,7 +40,7 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,t
 .scroll{overflow:auto}li{margin:10px 0}footer{font-size:15px;border-top:1px solid #cecac0;padding:18px 0}
 [hidden]{display:none!important}@media(max-width:760px){.grid{grid-template-columns:1fr;gap:4px}nav{font-size:15px}.box{padding:14px}th,td{font-size:14px;padding:7px}main{margin:22px auto}}
 `
-export async function buildRadar({DIST,BASE,SITE_URL,decisions,editions,extractNews,escapeHtml:esc}){
+export async function buildRadar({DIST,BASE,SITE_URL,decisions,editions,extractNews,brand,brandStyle,escapeHtml:esc}){
 const root=BASE+'/radar/'
 const urls=[]
 async function page(slug,title,desc,body){
@@ -52,8 +52,8 @@ async function page(slug,title,desc,body){
  await writeFile(join(dir,'index.html'),`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | Litigante Radar</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><link rel="icon" href="${BASE}/favicon.svg">
 <meta property="og:title" content="${esc(title)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE_URL}/assets/editorial/capa.webp">
-<script type="application/ld+json">${JSON.stringify(schema)}</script><style>${css.replace('../assets/',BASE+'/assets/')}</style></head>
-<body><header><a href="${BASE}/">Litigante</a><nav><a href="${root}">Radar</a><a href="${BASE}/explica/">Explica</a><a href="${BASE}/ferramentas/">Ferramentas</a></nav></header>
+<script type="application/ld+json">${JSON.stringify(schema)}</script><style>${css.replace('../assets/',BASE+'/assets/')}</style>${brandStyle}</head>
+<body><header>${brand}<nav><a href="${root}">Radar</a><a href="${BASE}/explica/">Explica</a><a href="${BASE}/ferramentas/">Ferramentas</a></nav></header>
 <main><small>Litigante Radar · 3º trimestre de 2026</small><h1>${esc(title)}</h1><p>${esc(desc)}</p>${body}
 <section class="box" id="metodo"><b>Como interpretar o índice</b>
 <p>O Banco Central estima quantas reclamações seriam procedentes no conjunto das respondidas a partir dos casos analisados. O índice expressa essa estimativa por milhão de clientes. Usamos o valor publicado pelo BC, que pode diferir de um cálculo feito com os totais arredondados.</p>

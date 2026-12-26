@@ -33,7 +33,7 @@ provas-fraude-bancaria|Quais provas guardar depois de uma fraude bancária?|Avis
 import {mkdir,writeFile} from 'node:fs/promises'
 import {join} from 'node:path'
 
-export async function buildExplica({DIST,BASE,SITE_URL,toolAlert,thesisLabels,escapeHtml:esc}) {
+export async function buildExplica({DIST,BASE,SITE_URL,toolAlert,thesisLabels,brand,brandStyle,escapeHtml:esc}) {
  const author='Alexandre Oliveira'
  const office='https://alexandreoliveiraadv.com.br/'
  const path=BASE+'/explica/'
@@ -53,7 +53,7 @@ export async function buildExplica({DIST,BASE,SITE_URL,toolAlert,thesisLabels,es
 @font-face{font-family:News;src:url('${BASE}/assets/editorial/newsreader.woff2') format('woff2');font-display:swap}
 *{box-sizing:border-box}body{background:#faf8f2;margin:auto;width:min(1080px,92%);color:#201e19;font:18px/1.56 system-ui,sans-serif}
 a{color:#982d18;text-underline-offset:4px}a:hover{color:#612212}header,nav,footer{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-header{justify-content:space-between;border-bottom:4px double;padding:16px 0}header>a,h1,h2{font:650 38px/1.08 News,Georgia,serif;letter-spacing:-.035em;color:inherit;text-decoration:none}
+header{justify-content:space-between;border-bottom:4px double;padding:16px 0}h1,h2{font:650 38px/1.08 News,Georgia,serif;letter-spacing:-.035em;color:inherit;text-decoration:none}
 main{margin:44px auto}article{max-width:760px;margin:auto}h1{font-size:clamp(40px,5.4vw,70px);margin:14px 0}h2{font-size:32px;margin:34px 0 14px}
 small{font-size:13px;letter-spacing:.09em;color:#982d18;text-transform:uppercase;font-weight:700}
 .lead{font-size:clamp(19px,2vw,23px);max-width:780px}aside{padding:20px;background:#eeeae0;border-left:4px solid #a82e16}aside b{display:block;margin-bottom:6px}
@@ -61,7 +61,7 @@ li{padding:6px 0}li::marker{color:#982d18;font-weight:700}.go{background:#a52d17
 .list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.list section{border-top:3px solid #a52d17}.list a{display:block;padding:16px 0;border-top:1px solid #cecac0;text-decoration:none;color:inherit}.list a:hover{text-decoration:underline}
 footer,nav,.by{font-size:16px}footer{border-top:1px solid #cecac0;padding:22px 0}
 @media(max-width:820px){.list{grid-template-columns:1fr}main{margin:26px auto}nav{gap:12px}header{gap:8px}}
-</style></head><body><header><a href="${BASE}/">Litigante</a><nav><a href="${path}">Explica</a><a href="${BASE}/ferramentas/">Ferramentas</a><a href="${BASE}/jurisprudencia/">Jurisprudência</a></nav></header>
+</style>${brandStyle}</head><body><header>${brand}<nav><a href="${path}">Explica</a><a href="${BASE}/ferramentas/">Ferramentas</a><a href="${BASE}/jurisprudencia/">Jurisprudência</a></nav></header>
 <main>${body}</main><footer>Alexandre Oliveira · Advogado · OAB/MA 32.892
 <a referrerpolicy="no-referrer" href="${office}?utm_source=litigante&amp;utm_medium=referral&amp;utm_campaign=explica">Site do escritório</a>
 <span>Conteúdo informativo. A análise de um caso depende dos documentos e das circunstâncias.</span></footer></body></html>`

@@ -29,6 +29,7 @@ export function createInterface({ base, latest, editions, metrics }) {
   const latestUrl = `${base}/edicoes/${latest.slug}/`;
   const home = `${base}/`;
 
+  const brandStyle = `<link rel="stylesheet" href="${assets}/brand.css?v=1">`;
   const brand = `<a class="lt-brand" aria-label="Litigante, início" href="${html(home)}">
     <svg viewBox="0 0 40 31" aria-hidden="true" width="40" height="31"><path d="${quotes}" fill="currentColor"/></svg>Litigante</a>`;
 
@@ -53,7 +54,8 @@ export function createInterface({ base, latest, editions, metrics }) {
 <link rel="icon" type="image/svg+xml" href="${html(home)}favicon.svg?v=aspas">
 <link rel="preload" href="${assets}/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${assets}/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${html(home)}assets/style.css?v=capa-4">
+<link rel="stylesheet" href="${html(home)}assets/style.css?v=capa-5">
+${brandStyle}
 <script defer src="${assets}/site.js?v=capa-4"></script></head>
 <body id="inicio">
 <a class="lt-skip" href="#conteudo">Ir para o conteúdo</a>
@@ -141,5 +143,5 @@ ${script}</body></html>`;
     </section>`;
   }
 
-  return { shell, icon, cover, collection, latestUrl };
+  return { brand, brandStyle, shell, icon, cover, collection, latestUrl };
 }

@@ -17,9 +17,17 @@ async function files(directory) {
 
 const htmlFiles = (await files(root)).filter((path) => extname(path) === ".html");
 const missing = [];
+const home = await readFile(join(root, "index.html"), "utf8");
+const brand = home.match(/<a class="lt-brand"[^>]*>[\s\S]*?<\/a>/)?.[0];
+const style = home.match(/<link rel="stylesheet" href="[^"]*\/brand\.css[^"]*">/)?.[0];
+if (!brand || !style) throw new Error("Marca ausente na página inicial.");
 
 for (const file of htmlFiles) {
   const html = await readFile(file, "utf8");
+  const header = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/)?.[0];
+  if (!header?.includes(brand) || !html.includes(style)) {
+    throw new Error(`Marca divergente em ${relative(root, file)}`);
+  }
   for (const match of html.matchAll(/href="([^"]+)"/g)) {
     const href = match[1];
     if (!href.startsWith(base)) continue;
