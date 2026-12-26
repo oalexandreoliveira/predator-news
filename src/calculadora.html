@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de cartão consignado | Litigante</title>
+<meta name="description" content="Some descontos de RMC e RCC e simule mês a mês o efeito dos juros e dos pagamentos no saldo do cartão consignado.">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1080px,92%);background:#faf8f2;color:#201e19;font:17px/1.48 system-ui,sans-serif}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:4px double;padding:16px 0}a{color:#992912}header a:first-child,h1,h2,strong{font:bold 34px/1.08 Georgia,serif;letter-spacing:-.04em;color:inherit;text-decoration:none}
+h1{font-size:clamp(40px,5.5vw,72px);max-width:920px;margin:14px 0}em,small{color:#aa2c16}small{font:bold 13px system-ui;letter-spacing:.09em;text-transform:uppercase}
+main{padding:36px 0}h2{margin:8px 0 16px;font-size:30px}p{max-width:770px;margin:10px 0 20px}
+.grid,.fields,.metrics{display:grid;gap:20px;grid-template-columns:1fr 1fr}.grid{grid-template-columns:2fr 3fr;align-items:start}
+section{min-width:0;border:1px solid #cecac0;border-top:3px solid #ac3119;background:#fffef9;padding:clamp(16px,2vw,28px)}
+input,button,select{font:inherit;padding:11px;border:1px solid #988f81;border-radius:4px;background:white;color:inherit}
+input,select{width:100%;margin-top:5px;min-width:0}label{font-size:16px;font-weight:600;min-width:0;display:block}
+button{cursor:pointer}button:hover{border-color:#a32c17}button[type=submit]{background:#aa3018;color:white;border-color:#aa3018}
+nav,footer{margin:20px 0}output[hidden]{display:none}output{display:block;background:#eeeae0;padding:14px;margin-top:20px}strong{display:block;font-size:clamp(23px,2.2vw,32px);overflow-wrap:anywhere}
+.metrics{grid-template-columns:repeat(3,1fr);margin:22px 0}.metrics div{border-top:1px solid #cecac0;padding-top:10px;min-width:0}
+#result{margin-top:20px}#chart{width:100%;height:150px;display:block;background:#f8f5ed}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px;border-bottom:1px solid #ddd6c9;white-space:nowrap}th:first-child,td:first-child{text-align:left}
+footer{font-size:15px;border-top:1px solid #cecac0;padding:18px 0}#warning{color:#922612;font-weight:bold}
+@media(max-width:800px){.grid,.metrics{grid-template-columns:1fr}.fields{gap:12px}label{display:flex;flex-direction:column;justify-content:space-between}main{padding:20px 0}td,th{font-size:14px}}
+@media print{button,nav,header a+a,#chart{display:none}.grid{display:block}section{border:none;padding:6px}h1{font-size:29px}.scroll{overflow:visible}td,th{font-size:12px;padding:4px}tr{break-inside:avoid}}
+</style>
+<header><a href="../">Litigante</a><a href="../diagnostico/">Entenda seu extrato ↗</a></header>
+<main><small>Cartão consignado · RMC e RCC</small>
+<h1>Quanto já paguei e <em>quanto ainda devo?</em></h1>
+<p>Some os pagamentos do extrato e simule os próximos meses com o saldo da fatura. Você pode usar cada parte separadamente. Os valores ficam neste navegador até sair ou limpar a página.</p>
+<div class="grid"><section><small>01 / Histórico</small><h2>Quanto já saiu do bolso?</h2>
+<p>Inclua só pagamentos efetivos. Não some reservas de margem nem repita descontos que já constam na fatura.</p>
+<form id="past"><div id="groups"></div><nav><button type="button" id="add">+ Outro valor</button><button type="submit">Somar</button></nav>
+<output id="paid" hidden></output></form></section>
+<section><small>02 / Projeção</small><h2>Como o saldo pode mudar?</h2>
+<p>Use o saldo devedor atualizado após o último pagamento. O total histórico não será descontado de novo.</p>
+<form id="future"><div class="fields">
+<label>Saldo atual (R$)<input id="balance" placeholder="2.000,00"></label>
+<label>Juros ao mês (%)<input id="rate" placeholder="2,50"></label>
+<label>Desconto mensal (R$)<input id="payment" placeholder="80,00"></label>
+<label>Extra mensal (R$)<input id="extra" value="0"></label>
+<label>Prazo da simulação<select id="months"><option value="1" >1 mês</option><option value="3" >3 meses</option><option value="6" >6 meses</option><option value="12" selected>12 meses</option><option value="24" >24 meses</option><option value="36" >36 meses</option><option value="48" >48 meses</option><option value="60" >60 meses</option></select></label>
+</div><nav><button type="submit">Simular saldo ↓</button><button type="button" id="example">Usar exemplo</button><button type="reset">Limpar projeção</button></nav></form>
+<p>Modelo hipotético com juros fixos sobre o saldo inicial de cada mês e pagamento ao final. Sem compras, tarifas, IOF, mudança de taxa, limites legais ou regras específicas de parcelamento. Não representa o rotativo contínuo nem o valor de quitação do banco.</p></section></div>
+<section hidden id="result" tabindex="-1"><small>Resultado da simulação</small><h2 id="headline"></h2><div class="metrics" id="metrics"></div><p id="warning"></p>
+<svg id="chart" viewBox="0 0 600 150" preserveAspectRatio="none" role="img" aria-label="Evolução do saldo detalhada na tabela abaixo"></svg>
+<div class="line"><span>Saldo inicial</span><span id="end"></span></div>
+<nav><h2>Mês a mês</h2><button onclick="window.print()">Imprimir ou salvar PDF</button></nav>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Mês</th><th>Juros</th><th>Pagamento</th><th>Saldo final</th></tr></thead><tbody></tbody></table></div></section>
+</main><footer>Alexandre Oliveira · Litigante · Simulação educativa. Confira os encargos e o saldo com a instituição financeira. <a href="https://www.bcb.gov.br/meubc/faqs/s/cartao">Banco Central · Cartão de crédito</a></footer>
+<script>
+const $=id=>document.getElementById(id)
+const money=c=> (c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})
+function setup(el,count=false){
+ el.required=true
+ el.inputMode=count?'numeric':'decimal'
+ el.maxLength=16
+ el.oninput=()=>el.setCustomValidity('')
+}
+function value(el,count=false){
+ const s=el.value.trim()
+ const valid=count?/^[0-9]+$/.test(s):/^(?:[0-9]{1,7}|[0-9]{1,3}(?:\.[0-9]{3}){1,2})(?:,[0-9]{1,2})?$|^[0-9]{1,7}\.[0-9]{1,2}$/.test(s)
+ const n=Math.round(Number((s.includes(',')||/\.\d{3}$/.test(s)?s.replaceAll('.',''):s).replace(',','.'))*(count?1:100))
+ if(!valid || (count?(n<1||n>1200):el.id==='rate'?n>10000:n>999999999||(!n&&el.id==='balance'))){
+ el.setCustomValidity(count?'Informe de 1 a 1200 pagamentos.':el.id==='rate'?'Use uma taxa de 0 a 100, com até duas casas decimais.':'Confira o valor em reais, por exemplo 1.234,56. Saldo inicial deve ser positivo.')
+ el.reportValidity();return null}
+ return n
+}
+function add(){
+ const row=document.createElement('div')
+ row.innerHTML='<div class="fields"><label>Valor pago (R$)<input placeholder="80,00"></label><label>Quantas vezes?<input value="1"></label></div>'
+ row.querySelectorAll('input').forEach((el,i)=>setup(el,i===1))
+ if($('groups').children.length){const btn=document.createElement('button');btn.type='button';btn.textContent='Remover';btn.onclick=()=>{row.remove();$('paid').hidden=true};row.append(btn)}
+ $('groups').append(row);$('paid').hidden=true
+}
+add();$('add').onclick=add
+$('past').oninput=()=>$('paid').hidden=true
+$('past').onsubmit=e=>{
+ e.preventDefault();let total=0
+ for(const row of $('groups').children){
+ const [a,b]=row.querySelectorAll('input'),v=value(a);if(v===null)return
+ const n=value(b,true);if(n===null)return
+ total+=v*n}
+ $('paid').innerHTML='Total já pago<strong>'+money(total)+'</strong>';$('paid').hidden=false
+}
+const inputs=['balance','rate','payment','extra'].map($)
+inputs.forEach(el=>setup(el))
+$('future').oninput=$('future').onreset=()=>{$('result').hidden=true;inputs.forEach(el=>el.setCustomValidity(''))}
+$('example').onclick=()=>{$('future').reset();inputs.forEach((el,i)=>el.value=['2.000,00','2,50','80','0'][i]);$('future').requestSubmit()}
+$('future').onsubmit=e=>{
+ e.preventDefault()
+ const vals=inputs.map(el=>value(el));if(vals.includes(null))return
+ const [initial,rate,disc,extra]=vals
+ let balance=initial,interest=0,paid=0,rows='',points=[balance]
+ for(let m=1;m<=Number($('months').value)&&balance;m++){
+ const fee=Math.floor((balance*rate+5000)/10000)
+ if(balance+fee>90000000000){alert('O saldo projetado excede o limite desta ferramenta. Reduza o período ou confira a taxa.');return}
+ const pay=Math.min(balance+fee,disc+extra)
+ balance+=fee-pay;interest+=fee;paid+=pay;points.push(balance)
+ rows+='<tr><td>'+m+'</td><td>'+money(fee)+'</td><td>'+money(pay)+'</td><td>'+money(balance)+'</td></tr>'
+ }
+ const n=points.length-1
+ $('headline').textContent=balance?'Saldo após '+n+(n===1?' mês':' meses'):'Saldo zerado no mês '+n
+ $('metrics').innerHTML=['Saldo final','Juros acumulados','Pagamentos projetados'].map((name,i)=>'<div>'+name+'<strong>'+money([balance,interest,paid][i])+'</strong></div>').join('')
+ $('warning').textContent=balance>initial?'O pagamento não cobre os juros. O saldo cresce neste cenário.':balance===initial?'O saldo permanece igual. Não houve redução da dívida.':'Redução do saldo neste cenário de '+money(initial-balance)+'.'
+ const max=Math.max(...points)
+ $('chart').innerHTML='<polyline fill="none" stroke="#aa3018" stroke-width="3" vector-effect="non-scaling-stroke" points="'+points.map((p,i)=>[600*i/n,142-134*p/max].join(',')).join(' ')+'"/>'
+ $('end').textContent='Mês '+n
+ document.querySelector('tbody').innerHTML=rows
+ $('result').hidden=false;$('result').focus();$('result').scrollIntoView()
+}
+</script></html>
