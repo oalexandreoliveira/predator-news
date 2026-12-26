@@ -111,6 +111,12 @@ for(const b of banks){
  <h2>No acervo do Litigante</h2><p>As referências abaixo são independentes do ranking. Uma menção ao grupo não indica responsabilidade nem vínculo com as reclamações do trimestre.</p>
  <div class="grid"><section><b>Notícias</b>${hits.length?'<ul>'+hits.map(n=>'<li><a href="'+BASE+'/edicoes/'+esc(n.slug)+'/">'+esc(n.title)+'</a></li>').join('')+'</ul>':'<p>Sem menções identificadas nos títulos e resumos.</p>'}<a href="${BASE}/#edicoes">Todas as edições</a></section>
  <section><b>Jurisprudência</b>${rulings.length?'<ul>'+rulings.map(d=>'<li><a href="'+BASE+'/jurisprudencia/'+esc(d.id)+'/">'+esc(d.titulo)+'</a></li>').join('')+'</ul>':'<p>Sem menções identificadas nos textos pesquisados.</p>'}<a href="${BASE}/jurisprudencia/">Consultar o acervo geral</a></section></div>
+ <section class="box"><b>Jurisprudência por assunto</b>
+ <p>Estes temas reúnem decisões do acervo geral. A seleção não indica que o grupo participou dos processos.</p>
+ <ul><li><a href="${BASE}/teses/fraude_inexistencia_contratacao/">Fraude e contratação não reconhecida</a></li>
+ <li><a href="${BASE}/teses/validade_contratacao_digital/">Validade de contratos digitais</a></li>
+ <li><a href="${BASE}/teses/prova_vinculada_a_operacao/">Provas específicas de cada operação</a></li>
+ <li><a href="${BASE}/teses/vicio_consentimento_cartao_consignado/">Consentimento no cartão consignado</a></li></ul></section>
  <p><a href="${root}">← Voltar às instituições</a></p>`)
 }
 await writeFile(join(DIST,'radar','sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(url=>'<url><loc>'+url+'</loc></url>').join('')+'</urlset>')
